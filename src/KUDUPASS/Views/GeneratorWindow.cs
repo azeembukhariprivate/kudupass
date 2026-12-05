@@ -25,6 +25,9 @@ namespace Kudupass.Views
         public string Made => _result.Text;
         /// <summary>Makes another (for the self-test).</summary>
         public void MakeAnother() => Make();
+        /// <summary>Chooses words, as a click on its chip does (for the self-test).</summary>
+        public void ChooseWords() => _words.IsChecked = true;
+        private RadioButton _words;
 
         public GeneratorWindow(Window owner, string current)
         {
@@ -59,6 +62,7 @@ namespace Kudupass.Views
             words.Checked += (s, e) => { _o.Words = true; Make(); };
             kinds.Children.Add(chars);
             kinds.Children.Add(words);
+            _words = words;
             p.Children.Add(kinds);
 
             _charOptions.Children.Add(SliderRow("Length", Generator.MinLength, 64, _o.Length, v => _o.Length = v));

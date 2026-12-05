@@ -56,7 +56,13 @@ namespace Kudupass.Views
                 "Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass",
                 "Locks itself when you leave the PC"
             })
-                p.Children.Add(Ui.Row(Ui.Icon("IconCheck", 14).Margin(0, 2, 8, 0), Ui.Text(line, 13, wrap: true)).Margin(0, 0, 0, 8));
+            {
+                // A grid, not a row, so a long line wraps instead of running off the page.
+                var g = Ui.Columns(Ui.Auto, Ui.Star());
+                g.Children.Add(Ui.Icon("IconCheck", 14).Margin(0, 2, 8, 0).At(0, 0));
+                g.Children.Add(Ui.Text(line, 13, wrap: true).At(0, 1));
+                p.Children.Add(g.Margin(0, 0, 0, 8));
+            }
             var make = Ui.Button("Make a new password file", "IconPlus", "PrimaryButton", (s, e) => ShowNewFile());
             var open = Ui.Button("Open a password file…", "IconFolder", "SecondaryButton", (s, e) => OpenOther());
             p.Children.Add(Ui.Row(make, open.Margin(10, 0, 0, 0)).Margin(0, 18, 0, 0));

@@ -68,17 +68,17 @@ namespace Kudupass.Views
                 root.Children.Add(Ui.Subtle("Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.", 12).Margin(26, 0, 0, 0));
 
                 root.Children.Add(Ui.Heading("Master password and emergency sheet", 14).Margin(0, 18, 0, 8));
-                root.Children.Add(Ui.Row(
+                root.Children.Add(Buttons(
                     Ui.Button("Change the master password…", "IconKey", "SecondaryButton", (s, e) => ChangePassword()),
-                    Ui.Button("Print a new emergency sheet…", "IconPrint", "SecondaryButton", (s, e) => NewSheet()).Margin(8, 0, 0, 0)));
-                root.Children.Add(Ui.Subtle(Store.Keys.UsesKeyFile ? "This file also needs its key file." : "The file is locked with the master password only (a key file can be added when changing it).", 12).Margin(0, 6, 0, 0));
+                    Ui.Button("Print a new emergency sheet…", "IconPrint", "SecondaryButton", (s, e) => NewSheet())));
+                root.Children.Add(Ui.Subtle(Store.Keys.UsesKeyFile ? "This file also needs its key file." : "The file is locked with the master password only (a key file can be added when changing it).", 12));
 
                 root.Children.Add(Ui.Heading("Bring in and save out", 14).Margin(0, 18, 0, 8));
-                root.Children.Add(Ui.Row(
+                root.Children.Add(Buttons(
                     Ui.Button("Bring in passwords…", "IconImport", "SecondaryButton", (s, e) => ImportFrom(this)),
-                    Ui.Button("Save a copy for KeePass…", "IconExport", "SecondaryButton", (s, e) => SaveKeePass()).Margin(8, 0, 0, 0),
-                    Ui.Button("Save as a CSV file…", "IconExport", "SecondaryButton", (s, e) => SaveCsv()).Margin(8, 0, 0, 0)));
-                root.Children.Add(Ui.Subtle("Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.", 12).Margin(0, 6, 0, 0));
+                    Ui.Button("Save a copy for KeePass…", "IconExport", "SecondaryButton", (s, e) => SaveKeePass()),
+                    Ui.Button("Save as a CSV file…", "IconExport", "SecondaryButton", (s, e) => SaveCsv())));
+                root.Children.Add(Ui.Subtle("Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.", 12));
 
                 root.Children.Add(Ui.Heading("Spare copies", 14).Margin(0, 18, 0, 6));
                 var spares = Store.Spares();
@@ -297,7 +297,21 @@ namespace Kudupass.Views
             }
         }
 
-        private static UIElement Step(string text) => Ui.Row(Ui.Text("•", 12.5).Margin(4, 0, 8, 0), Ui.Text(text, 12.5, wrap: true)).Margin(0, 0, 0, 4);
+        private static UIElement Step(string text)
+        {
+            var g = Ui.Columns(Ui.Auto, Ui.Star());
+            g.Children.Add(Ui.Text("•", 12.5).Margin(4, 0, 8, 0).At(0, 0));
+            g.Children.Add(Ui.Text(text, 12.5, wrap: true).At(0, 1));
+            return g.Margin(0, 0, 0, 4);
+        }
+
+        /// <summary>Buttons side by side, going onto the next line when the window is too narrow (or the words long).</summary>
+        private static UIElement Buttons(params FrameworkElement[] buttons)
+        {
+            var w = new WrapPanel();
+            foreach (var b in buttons) w.Children.Add(b.Margin(0, 0, 8, 8));
+            return w;
+        }
 
         private void SaveKeePass()
         {

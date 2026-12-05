@@ -186,10 +186,11 @@ namespace Kudupass.Views
                 g.Show();
                 Pump();
                 Expect(g.Made.Length >= 8, "a password is made");
-                g.Options.Words = true;
-                g.MakeAnother();
-                Expect(g.Made.Split('-').Length >= 3, "words: " + g.Made);
                 Screenshots.One(g, "Password maker");
+                g.ChooseWords();
+                Pump();
+                Expect(g.Options.Words && g.Made.Split('-').Length >= 3, "words: " + g.Made);
+                Screenshots.One(g, "Password maker (words)");
                 g.Close();
             });
             Step("Settings and About", () =>

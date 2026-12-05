@@ -1,0 +1,313 @@
+KUDUPASS can't start: its encryption part (libsodium) couldn't be loaded.\n\n{0}	KUDUPASS തുടങ്ങാനാവില്ല: അതിന്റെ എൻക്രിപ്ഷൻ ഭാഗം (libsodium) ലോഡ് ചെയ്യാനായില്ല.\n\n{0}
+Something went wrong:	എന്തോ പിശക് സംഭവിച്ചു:
+Azeem Bukhari	Azeem Bukhari
+less than a second	ഒരു സെക്കൻഡിൽ താഴെ
+{0} h {1} min	{0} മണി {1} മിനിറ്റ്
+{0} min {1} s	{0} മിനിറ്റ് {1} സെ
+This file doesn't have the columns of a passwords file (such as name, url, username and password).	ഈ ഫയലിൽ ഒരു പാസ്‌വേഡ് ഫയലിന്റെ കോളങ്ങൾ (name, url, username, password പോലുള്ളവ) ഇല്ല.
+Very weak	വളരെ ദുർബലം
+Weak	ദുർബലം
+Fair	ശരാശരി
+Strong	ശക്തം
+Very strong	വളരെ ശക്തം
+The master password needs at least 10 characters.	മാസ്റ്റർ പാസ്‌വേഡിന് കുറഞ്ഞത് 10 അക്ഷരങ്ങൾ വേണം.
+That master password would be too easy to guess. Four or more random words make a strong one that's easy to remember.	ആ മാസ്റ്റർ പാസ്‌വേഡ് ഊഹിക്കാൻ വളരെ എളുപ്പമാണ്. നാലോ അതിലധികമോ ക്രമമില്ലാത്ത വാക്കുകൾ ഓർക്കാൻ എളുപ്പമുള്ള ശക്തമായ ഒന്നാകും.
+Missing theme resource {0}	Missing theme resource {0}
+Light	ലൈറ്റ്
+Styles	Styles
+Dark	ഡാർക്ക്
+Application	Application
+An empty file can't be a key file.	ശൂന്യമായ ഫയൽ ഒരു കീ ഫയലാകില്ല.
+This isn't a KUDUPASS password file.	ഇത് ഒരു KUDUPASS പാസ്‌വേഡ് ഫയലല്ല.
+This file was made by a newer KUDUPASS. Update KUDUPASS to open it.	ഈ ഫയൽ പുതിയ ഒരു KUDUPASS ഉണ്ടാക്കിയതാണ്. ഇത് തുറക്കാൻ KUDUPASS പുതുക്കുക.
+This password file is damaged.	ഈ പാസ്‌വേഡ് ഫയൽ കേടായിരിക്കുന്നു.
+This file also needs its key file.	ഈ ഫയലിന് അതിന്റെ കീ ഫയലും വേണം.
+That isn't the master password, or not the right key file.	അത് മാസ്റ്റർ പാസ്‌വേഡല്ല, അല്ലെങ്കിൽ ശരിയായ കീ ഫയലല്ല.
+That isn't the master password.	അത് മാസ്റ്റർ പാസ്‌വേഡല്ല.
+The master password was changed. Type it in.	മാസ്റ്റർ പാസ്‌വേഡ് മാറ്റിയിരിക്കുന്നു. അത് ടൈപ്പ് ചെയ്യുക.
+That emergency key doesn't open this file.	ആ എമർജൻസി കീ ഈ ഫയൽ തുറക്കുന്നില്ല.
+This password file is damaged or was changed by something other than KUDUPASS. Use a spare copy.	ഈ പാസ്‌വേഡ് ഫയൽ കേടായി, അല്ലെങ്കിൽ KUDUPASS അല്ലാത്ത എന്തോ മാറ്റിയിരിക്കുന്നു. ഒരു സ്പെയർ കോപ്പി ഉപയോഗിക്കുക.
+This password file is damaged. Use a spare copy.	ഈ പാസ്‌വേഡ് ഫയൽ കേടായിരിക്കുന്നു. ഒരു സ്പെയർ കോപ്പി ഉപയോഗിക്കുക.
+There's already a file with that name.	ആ പേരിൽ ഇതിനകം ഒരു ഫയലുണ്ട്.
+Choose a new master password first.	ആദ്യം ഒരു പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക.
+Error message shown: {0}	Error message shown: {0}
+All files	എല്ലാ ഫയലുകളും
+Save	സേവ് ചെയ്യുക
+Cancel	റദ്ദാക്കുക
+If you ever forget the master password, this key opens the file instead. Nobody else has it, not even KUDUPASS: print it or write it down now and keep it somewhere safe, like with your passport.	മാസ്റ്റർ പാസ്‌വേഡ് എപ്പോഴെങ്കിലും മറന്നാൽ, ഈ കീ പകരം ഫയൽ തുറക്കും. മറ്റാർക്കും ഇതില്ല, KUDUPASS-നു പോലും: ഇപ്പോൾ തന്നെ ഇത് പ്രിന്റ് ചെയ്യുകയോ എഴുതിവെക്കുകയോ ചെയ്ത്, പാസ്‌പോർട്ടിനൊപ്പം പോലെ സുരക്ഷിതമായ ഒരിടത്ത് സൂക്ഷിക്കുക.
+For the password file: {0}	പാസ്‌വേഡ് ഫയൽ: {0}
+Anyone with this key and your password file can open it, so keep it out of sight. Don't save it in a file on this PC or take a photo of it.	ഈ കീയും നിങ്ങളുടെ പാസ്‌വേഡ് ഫയലും ഉള്ള ആർക്കും അത് തുറക്കാം, അതിനാൽ ഇത് ആരും കാണാതെ സൂക്ഷിക്കുക. ഈ PC-യിൽ ഒരു ഫയലായി സേവ് ചെയ്യുകയോ ഫോട്ടോ എടുക്കുകയോ ചെയ്യരുത്.
+Print the sheet	ഷീറ്റ് പ്രിന്റ് ചെയ്യുക
+I've printed it or written it down, and kept it somewhere safe	ഞാൻ ഇത് പ്രിന്റ് ചെയ്യുകയോ എഴുതിവെക്കുകയോ ചെയ്ത് സുരക്ഷിതമായി സൂക്ഷിച്ചു
+Continue	തുടരുക
+KUDUPASS emergency sheet	KUDUPASS എമർജൻസി ഷീറ്റ്
+Made on {0}	ഉണ്ടാക്കിയത് {0}
+If you forget your master password	മാസ്റ്റർ പാസ്‌വേഡ് മറന്നാൽ
+Open KUDUPASS, choose “Forgot it? Use the emergency sheet”, and type the key above. Then choose a new master password.	KUDUPASS തുറന്ന്, “മറന്നോ? എമർജൻസി ഷീറ്റ് ഉപയോഗിക്കുക” തിരഞ്ഞെടുത്ത്, മുകളിലെ കീ ടൈപ്പ് ചെയ്യുക. പിന്നെ ഒരു പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക.
+Keep this sheet safe	ഈ ഷീറ്റ് സുരക്ഷിതമായി സൂക്ഷിക്കുക
+Anyone with this sheet and your password file can open it. Keep it somewhere safe and private, like with your passport. Making a new sheet in KUDUPASS's Settings stops this one working.	ഈ ഷീറ്റും നിങ്ങളുടെ പാസ്‌വേഡ് ഫയലും ഉള്ള ആർക്കും അത് തുറക്കാം. പാസ്‌പോർട്ടിനൊപ്പം പോലെ സുരക്ഷിതവും സ്വകാര്യവുമായ ഒരിടത്ത് സൂക്ഷിക്കുക. KUDUPASS-ന്റെ ക്രമീകരണങ്ങളിൽ പുതിയ ഷീറ്റ് ഉണ്ടാക്കിയാൽ ഇത് പ്രവർത്തിക്കാതാകും.
+card	കാർഡ്
+note	കുറിപ്പ്
+login	ലോഗിൻ
+New {0}	പുതിയ {0}
+Change {0}	{0} മാറ്റുക
+Name (such as the website's name)	പേര് (വെബ്സൈറ്റിന്റെ പേര് പോലെ)
+Name	പേര്
+User name or email	യൂസർ നെയിം അല്ലെങ്കിൽ ഇമെയിൽ
+Password	പാസ്‌വേഡ്
+Strength: {0}	ശക്തി: {0}
+Make a strong password	ശക്തമായ ഒരു പാസ്‌വേഡ് ഉണ്ടാക്കുക
+Website	വെബ്സൈറ്റ്
+Sign-in code key (optional)	സൈൻ-ഇൻ കോഡ് കീ (വേണമെങ്കിൽ)
+For two-step sign-in: the setup key the website shows (or its otpauth:// link) when you choose an authenticator app. KUDUPASS then shows the 6-digit codes.	രണ്ട്-ഘട്ട സൈൻ-ഇന്നിന്: ഒരു ഓതന്റിക്കേറ്റർ ആപ്പ് തിരഞ്ഞെടുക്കുമ്പോൾ വെബ്സൈറ്റ് കാണിക്കുന്ന സെറ്റപ്പ് കീ (അല്ലെങ്കിൽ അതിന്റെ otpauth:// ലിങ്ക്). അപ്പോൾ KUDUPASS 6 അക്ക കോഡുകൾ കാണിക്കും.
+Name on card	കാർഡിലെ പേര്
+Card number	കാർഡ് നമ്പർ
+Expires (MM/YY)	കാലാവധി (MM/YY)
+Security code	സുരക്ഷാ കോഡ്
+PIN	PIN
+Note	കുറിപ്പ്
+Notes	കുറിപ്പുകൾ
+Folder (optional)	ഫോൾഡർ (വേണമെങ്കിൽ)
+Favourite (shown first)	പ്രിയപ്പെട്ടത് (ആദ്യം കാണിക്കും)
+That sign-in code key isn't one KUDUPASS can read. Copy the setup key the website shows, or leave it empty.	ആ സൈൻ-ഇൻ കോഡ് കീ KUDUPASS-ന് വായിക്കാനാവില്ല. വെബ്സൈറ്റ് കാണിക്കുന്ന സെറ്റപ്പ് കീ കോപ്പി ചെയ്യുക, അല്ലെങ്കിൽ ശൂന്യമായി വിടുക.
+Give it a name first.	ആദ്യം ഇതിന് ഒരു പേര് നൽകുക.
+Password maker	പാസ്‌വേഡ് മേക്കർ
+Make another	മറ്റൊന്ന് ഉണ്ടാക്കുക
+Copied. It's taken off the clipboard in {0} seconds.	കോപ്പി ചെയ്തു. {0} സെക്കൻഡിനുള്ളിൽ ഇത് ക്ലിപ്ബോർഡിൽ നിന്ന് മാറ്റും.
+Copy	പകർത്തുക
+Letters, numbers and symbols	അക്ഷരങ്ങൾ, അക്കങ്ങൾ, ചിഹ്നങ്ങൾ
+Words (easy to type)	വാക്കുകൾ (ടൈപ്പ് ചെയ്യാൻ എളുപ്പം)
+Length	ദൈർഘ്യം
+Small letters (a-z)	ചെറിയ അക്ഷരങ്ങൾ (a-z)
+Capital letters (A-Z)	വലിയ അക്ഷരങ്ങൾ (A-Z)
+Numbers (0-9)	അക്കങ്ങൾ (0-9)
+Symbols (!@#…)	ചിഹ്നങ്ങൾ (!@#…)
+Leave out look-alikes (l, I, 1, O, 0)	ഒരുപോലെ തോന്നുന്നവ ഒഴിവാക്കുക (l, I, 1, O, 0)
+Words	വാക്കുകൾ
+Capital first letters	ആദ്യ അക്ഷരം വലുതാക്കുക
+Add a number	ഒരു അക്കം ചേർക്കുക
+Close	അടയ്ക്കുക
+Use this	ഇത് ഉപയോഗിക്കുക
+Windows Hello isn't set up on this PC. Set it up in Windows' Settings › Accounts › Sign-in options.	ഈ PC-യിൽ Windows Hello സജ്ജമാക്കിയിട്ടില്ല. Windows-ന്റെ Settings › Accounts › Sign-in options-ൽ അത് സജ്ജമാക്കുക.
+Windows Hello didn't confirm it was you.	അത് നിങ്ങളാണെന്ന് Windows Hello ഉറപ്പിച്ചില്ല.
+Windows Hello was cancelled.	Windows Hello റദ്ദാക്കി.
+Windows Hello didn't work: {0}	Windows Hello പ്രവർത്തിച്ചില്ല: {0}
+Search	തിരയുക
+Search (Ctrl+F)	തിരയുക (Ctrl+F)
+New	പുതിയത്
+Login	ലോഗിൻ
+Bring in passwords from another app…	മറ്റൊരു ആപ്പിൽ നിന്ന് പാസ്‌വേഡുകൾ കൊണ്ടുവരിക…
+All items	എല്ലാ ഇനങ്ങളും
+Favourites	പ്രിയപ്പെട്ടവ
+Logins	ലോഗിനുകൾ
+Cards	കാർഡുകൾ
+Password check	പാസ്‌വേഡ് പരിശോധന
+Deleted	ഡിലീറ്റ് ചെയ്തവ
+Folders	ഫോൾഡറുകൾ
+(no name)	(പേരില്ല)
+Items moved to Deleted stay here for 30 days.	ഡിലീറ്റ് ചെയ്തവയിലേക്ക് മാറ്റിയവ 30 ദിവസം ഇവിടെ ഉണ്ടാകും.
+Nothing matches.	ഒന്നും യോജിക്കുന്നില്ല.
+No passwords yet	ഇതുവരെ പാസ്‌വേഡുകളില്ല
+Add your first login with New, or bring in the passwords you have in your browser or another password app.	"പുതിയത്" ഉപയോഗിച്ച് ആദ്യ ലോഗിൻ ചേർക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ ബ്രൗസറിലോ മറ്റൊരു പാസ്‌വേഡ് ആപ്പിലോ ഉള്ള പാസ്‌വേഡുകൾ കൊണ്ടുവരിക.
+New login	പുതിയ ലോഗിൻ
+Bring in passwords…	പാസ്‌വേഡുകൾ കൊണ്ടുവരിക…
+Take off Favourites	പ്രിയപ്പെട്ടവയിൽ നിന്ന് മാറ്റുക
+Add to Favourites	പ്രിയപ്പെട്ടവയിൽ ചേർക്കുക
+User name	യൂസർ നെയിം
+Sign-in code	സൈൻ-ഇൻ കോഡ്
+The sign-in code key isn't one KUDUPASS can read.	സൈൻ-ഇൻ കോഡ് കീ KUDUPASS-ന് വായിക്കാനാവില്ല.
+Expires	കാലാവധി
+Folder	ഫോൾഡർ
+Used until {0}	{0} വരെ ഉപയോഗിച്ചു
+Old passwords ({0})	പഴയ പാസ്‌വേഡുകൾ ({0})
+Made {0} · changed {1}	ഉണ്ടാക്കിയത് {0} · മാറ്റിയത് {1}
+Edit	എഡിറ്റ് ചെയ്യുക
+Type it in	ടൈപ്പ് ചെയ്യുക
+Goes back to the window you were in, and types the user name, Tab, the password and Enter	നിങ്ങൾ ഉണ്ടായിരുന്ന വിൻഡോയിലേക്ക് തിരികെ പോയി യൂസർ നെയിം, Tab, പാസ്‌വേഡ്, Enter എന്നിവ ടൈപ്പ് ചെയ്യുന്നു
+Move to Deleted	ഡിലീറ്റ് ചെയ്തവയിലേക്ക് മാറ്റുക
+Put back	തിരികെ വയ്ക്കുക
+Put back.	തിരികെ വെച്ചു.
+Delete for good	എന്നേക്കുമായി ഡിലീറ്റ് ചെയ്യുക
+Delete “{0}” for good? This can't be undone.	“{0}” എന്നേക്കുമായി ഡിലീറ്റ് ചെയ്യണോ? ഇത് തിരിച്ചെടുക്കാനാവില്ല.
+In Deleted since {0}. It goes for good after 30 days.	{0} മുതൽ ഡിലീറ്റ് ചെയ്തവയിൽ. 30 ദിവസത്തിനു ശേഷം എന്നേക്കുമായി പോകും.
+Hide	മറയ്ക്കുക
+Show	കാണിക്കുക
+Saved.	സേവ് ചെയ്തു.
+Moved to Deleted. It can be put back for 30 days.	ഡിലീറ്റ് ചെയ്തവയിലേക്ക് മാറ്റി. 30 ദിവസത്തേക്ക് തിരികെ വെക്കാം.
+There was no other window to type into. Click in the login box of the other window first, then come back and try again.	ടൈപ്പ് ചെയ്യാൻ മറ്റൊരു വിൻഡോ ഉണ്ടായിരുന്നില്ല. ആദ്യം മറ്റേ വിൻഡോയിലെ ലോഗിൻ ബോക്സിൽ ക്ലിക്ക് ചെയ്ത്, തിരികെ വന്ന് വീണ്ടും ശ്രമിക്കുക.
+Typed into “{0}”.	“{0}”-ൽ ടൈപ്പ് ചെയ്തു.
+Your passwords, locked on your own PC	നിങ്ങളുടെ പാസ്‌വേഡുകൾ, നിങ്ങളുടെ സ്വന്തം PC-യിൽ പൂട്ടി
+KUDUPASS keeps your passwords, sign-in codes, cards and notes in one file, locked with a master password only you know. No account, no server: nothing is ever sent anywhere.	KUDUPASS നിങ്ങളുടെ പാസ്‌വേഡുകൾ, സൈൻ-ഇൻ കോഡുകൾ, കാർഡുകൾ, കുറിപ്പുകൾ എന്നിവ ഒരു ഫയലിൽ, നിങ്ങൾക്ക് മാത്രം അറിയുന്ന ഒരു മാസ്റ്റർ പാസ്‌വേഡ് കൊണ്ട് പൂട്ടി സൂക്ഷിക്കുന്നു. അക്കൗണ്ടില്ല, സെർവറില്ല: ഒന്നും എവിടേക്കും അയക്കുന്നില്ല.
+Locked with the strongest kind of encryption there is today, safe even against future quantum computers	ഇന്നുള്ളതിൽ ഏറ്റവും ശക്തമായ എൻക്രിപ്ഷൻ കൊണ്ട് പൂട്ടിയത്, ഭാവിയിലെ ക്വാണ്ടം കമ്പ്യൂട്ടറുകൾക്കെതിരെ പോലും സുരക്ഷിതം
+Keep the file in your OneDrive folder to have it on all your PCs	എല്ലാ PC-കളിലും ലഭിക്കാൻ ഫയൽ നിങ്ങളുടെ OneDrive ഫോൾഡറിൽ സൂക്ഷിക്കുക
+Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass	Chrome, Edge, Firefox, Bitwarden, KeePass എന്നിവയിൽ നിന്ന് പാസ്‌വേഡുകൾ കൊണ്ടുവരിക
+Locks itself when you leave the PC	നിങ്ങൾ PC വിട്ടുപോകുമ്പോൾ സ്വയം പൂട്ടുന്നു
+Make a new password file	ഒരു പുതിയ പാസ്‌വേഡ് ഫയൽ ഉണ്ടാക്കുക
+Open a password file…	ഒരു പാസ്‌വേഡ് ഫയൽ തുറക്കുക…
+Open a password file	ഒരു പാസ്‌വേഡ് ഫയൽ തുറക്കുക
+KUDUPASS password files|*{0}	KUDUPASS പാസ്‌വേഡ് ഫയലുകൾ|*{0}
+Couldn't open {0}: {1}	{0} തുറക്കാനായില്ല: {1}
+Master password	മാസ്റ്റർ പാസ്‌വേഡ്
+No key file chosen	കീ ഫയൽ തിരഞ്ഞെടുത്തിട്ടില്ല
+Key file	കീ ഫയൽ
+Choose the key file…	കീ ഫയൽ തിരഞ്ഞെടുക്കുക…
+Choose the key file	കീ ഫയൽ തിരഞ്ഞെടുക്കുക
+Unlock	തുറക്കുക
+Windows Hello	Windows Hello
+Forgot it? Use the emergency sheet	മറന്നോ? എമർജൻസി ഷീറ്റ് ഉപയോഗിക്കുക
+Open another password file…	മറ്റൊരു പാസ്‌വേഡ് ഫയൽ തുറക്കുക…
+Open {0}	{0} തുറക്കുക
+Choose the key file too.	കീ ഫയലും തിരഞ്ഞെടുക്കുക.
+Unlocking…	തുറക്കുന്നു…
+A new password file	ഒരു പുതിയ പാസ്‌വേഡ് ഫയൽ
+Your passwords are kept in this one file, locked. To have them on all your PCs, keep it in your OneDrive folder (or another folder that's kept in step).	നിങ്ങളുടെ പാസ്‌വേഡുകൾ ഈ ഒരൊറ്റ ഫയലിൽ പൂട്ടി സൂക്ഷിക്കുന്നു. എല്ലാ PC-കളിലും ലഭിക്കാൻ, ഇത് നിങ്ങളുടെ OneDrive ഫോൾഡറിൽ (അല്ലെങ്കിൽ ഒരുപോലെ നിലനിർത്തുന്ന മറ്റൊരു ഫോൾഡറിൽ) സൂക്ഷിക്കുക.
+Where to keep it	എവിടെ സൂക്ഷിക്കണം
+Change…	മാറ്റുക…
+Where to keep the password file	പാസ്‌വേഡ് ഫയൽ എവിടെ സൂക്ഷിക്കണം
+Make the password file	പാസ്‌വേഡ് ഫയൽ ഉണ്ടാക്കുക
+Back	പിന്നോട്ട്
+There's already a file with that name. Choose another place or name.	ആ പേരിൽ ഇതിനകം ഒരു ഫയലുണ്ട്. മറ്റൊരു സ്ഥലമോ പേരോ തിരഞ്ഞെടുക്കുക.
+Locking the new file…	പുതിയ ഫയൽ പൂട്ടുന്നു…
+Your emergency sheet	നിങ്ങളുടെ എമർജൻസി ഷീറ്റ്
+Couldn't make the file: {0}	ഫയൽ ഉണ്ടാക്കാനായില്ല: {0}
+Open with the emergency sheet	എമർജൻസി ഷീറ്റ് ഉപയോഗിച്ച് തുറക്കുക
+Type the key from the emergency sheet you printed when you made {0}. Upper or lower case, with or without the dashes.	{0} ഉണ്ടാക്കിയപ്പോൾ പ്രിന്റ് ചെയ്ത എമർജൻസി ഷീറ്റിലെ കീ ടൈപ്പ് ചെയ്യുക. വലിയതോ ചെറിയതോ അക്ഷരങ്ങൾ, ഡാഷുകളോടെയോ അല്ലാതെയോ.
+Open	തുറക്കുക
+That isn't a whole emergency key, or a letter is mistyped. Check it against the sheet.	അത് പൂർണ്ണമായ ഒരു എമർജൻസി കീ അല്ല, അല്ലെങ്കിൽ ഒരക്ഷരം തെറ്റിയിരിക്കുന്നു. ഷീറ്റുമായി ഒത്തുനോക്കുക.
+Choose a new master password	ഒരു പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക
+The emergency sheet opened the file. Choose a new master password for it now; the emergency sheet keeps working.	എമർജൻസി ഷീറ്റ് ഫയൽ തുറന്നു. ഇപ്പോൾ അതിന് ഒരു പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് തിരഞ്ഞെടുക്കുക; എമർജൻസി ഷീറ്റ് തുടർന്നും പ്രവർത്തിക്കും.
+Save the new master password	പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് സേവ് ചെയ്യുക
+Couldn't save the password file: {0}	പാസ്‌വേഡ് ഫയൽ സേവ് ചെയ്യാനായില്ല: {0}
+KUDUPASS	KUDUPASS
+Lock	പൂട്ടുക
+Settings	ക്രമീകരണങ്ങൾ
+About	വിവരം
+KUDUPASS {0} is available	KUDUPASS {0} ലഭ്യമാണ്
+The password file was changed on another PC with another master password, so your changes were saved next to it, as {0}. Open that file there, or open the other one with its new master password.	പാസ്‌വേഡ് ഫയൽ മറ്റൊരു PC-യിൽ മറ്റൊരു മാസ്റ്റർ പാസ്‌വേഡോടെ മാറ്റിയതിനാൽ, നിങ്ങളുടെ മാറ്റങ്ങൾ അതിനടുത്ത് {0} എന്ന പേരിൽ സേവ് ചെയ്തു. ആ ഫയൽ അവിടെ തുറക്കുക, അല്ലെങ്കിൽ മറ്റേത് അതിന്റെ പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് കൊണ്ട് തുറക്കുക.
+The master password of this file was changed on another PC. KUDUPASS locks now: open it with the new master password.	ഈ ഫയലിന്റെ മാസ്റ്റർ പാസ്‌വേഡ് മറ്റൊരു PC-യിൽ മാറ്റി. KUDUPASS ഇപ്പോൾ പൂട്ടുന്നു: പുതിയ മാസ്റ്റർ പാസ്‌വേഡ് കൊണ്ട് തുറക്കുക.
+Copied.	കോപ്പി ചെയ്തു.
+The clipboard is busy. Try again.	ക്ലിപ്പ്ബോർഡ് തിരക്കിലാണ്. വീണ്ടും ശ്രമിക്കുക.
+Master password again	മാസ്റ്റർ പാസ്‌വേഡ് വീണ്ടും
+Also need a key file to open it (for extra safety)	തുറക്കാൻ ഒരു കീ ഫയലും വേണം (കൂടുതൽ സുരക്ഷയ്ക്ക്)
+Type it again	വീണ്ടും ടൈപ്പ് ചെയ്യുക
+Make one for me (five random words)	എനിക്കായി ഒന്ന് ഉണ്ടാക്കുക (ക്രമമില്ലാത്ത അഞ്ച് വാക്കുകൾ)
+It's the one password to remember, and it can't be looked up anywhere: not even KUDUPASS can open the file without it (or the emergency sheet). Four or more random words are strong and easy to remember.	ഓർക്കേണ്ട ഒരേയൊരു പാസ്‌വേഡാണിത്, അത് എവിടെയും നോക്കി കണ്ടെത്താനാവില്ല: അതില്ലാതെ (അല്ലെങ്കിൽ എമർജൻസി ഷീറ്റില്ലാതെ) KUDUPASS-നു പോലും ഫയൽ തുറക്കാനാവില്ല. നാലോ അതിലധികമോ ക്രമമില്ലാത്ത വാക്കുകൾ ശക്തവും ഓർക്കാൻ എളുപ്പവുമാണ്.
+Choose a file…	ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക…
+Make a new key file…	ഒരു പുതിയ കീ ഫയൽ ഉണ്ടാക്കുക…
+A key file is any file that never changes, such as one on a USB stick. Without it the file can't be opened, so keep a copy of it somewhere safe.	ഒരിക്കലും മാറാത്ത ഏത് ഫയലും കീ ഫയലാകാം, ഒരു USB സ്റ്റിക്കിലുള്ളത് പോലെ. അതില്ലാതെ ഫയൽ തുറക്കാനാവില്ല, അതിനാൽ അതിന്റെ ഒരു കോപ്പി സുരക്ഷിതമായി സൂക്ഷിക്കുക.
+At least {0} characters.	കുറഞ്ഞത് {0} അക്ഷരങ്ങൾ.
+A password file can't be its own key file: it changes each time it's saved. Choose a file that never changes.	ഒരു പാസ്‌വേഡ് ഫയൽ അതിന്റെ തന്നെ കീ ഫയലാകില്ല: സേവ് ചെയ്യുമ്പോഴെല്ലാം അത് മാറുന്നു. ഒരിക്കലും മാറാത്ത ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക.
+Make a new key file	ഒരു പുതിയ കീ ഫയൽ ഉണ്ടാക്കുക
+KUDUPASS key.key	KUDUPASS key.key
+Key files	കീ ഫയലുകൾ
+The two passwords aren't the same.	രണ്ട് പാസ്‌വേഡുകളും ഒന്നല്ല.
+Choose the key file, or untick it.	കീ ഫയൽ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ടിക്ക് മാറ്റുക.
+Couldn't read the key file: {0}	കീ ഫയൽ വായിക്കാനായില്ല: {0}
+All {0} passwords look fine.	എല്ലാ {0} പാസ്‌വേഡുകളും ശരിയാണെന്ന് തോന്നുന്നു.
+{0} of {1} passwords could be better. Change them on the website first, then here.	{1}-ൽ {0} പാസ്‌വേഡുകൾ മെച്ചപ്പെടുത്താം. ആദ്യം വെബ്സൈറ്റിൽ മാറ്റുക, പിന്നെ ഇവിടെ.
+Used more than once	ഒന്നിലധികം തവണ ഉപയോഗിച്ചത്
+Not changed for 3 years	3 വർഷമായി മാറ്റാത്തത്
+Found in leaks	ചോർച്ചകളിൽ കണ്ടെത്തിയത്
+Look for passwords that were found in leaks of other websites. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one go to the Have I Been Pwned service, which sends back hundreds of matches to compare here.	മറ്റ് വെബ്സൈറ്റുകളുടെ ചോർച്ചകളിൽ കണ്ടെത്തിയ പാസ്‌വേഡുകൾക്കായി നോക്കുക. നിങ്ങളുടെ പാസ്‌വേഡുകൾ അയക്കുന്നില്ല: ഓരോന്നിന്റെയും കലക്കിയ രൂപത്തിന്റെ ആദ്യ 5 അക്ഷരങ്ങൾ മാത്രം Have I Been Pwned സേവനത്തിലേക്ക് പോകുന്നു, അത് ഇവിടെ ഒത്തുനോക്കാൻ നൂറുകണക്കിന് പൊരുത്തങ്ങൾ തിരിച്ചയക്കുന്നു.
+Looked for leaks while this file is open. Leaked passwords are known to attackers: change them first.	ഈ ഫയൽ തുറന്നിരിക്കുമ്പോൾ ചോർച്ചകൾക്കായി നോക്കി. ചോർന്ന പാസ്‌വേഡുകൾ ആക്രമണകാരികൾക്ക് അറിയാം: അവ ആദ്യം മാറ്റുക.
+Look for leaks	ചോർച്ചകൾക്കായി നോക്കുക
+Look again	വീണ്ടും നോക്കുക
+Found in leaks {0} times	ചോർച്ചകളിൽ {0} തവണ കണ്ടെത്തി
+Also used for 1 other login	മറ്റൊരു ലോഗിനും ഉപയോഗിക്കുന്നു
+Also used for {0} other logins	മറ്റ് {0} ലോഗിനുകൾക്കും ഉപയോഗിക്കുന്നു
+Not changed since {0}	{0} മുതൽ മാറ്റിയിട്ടില്ല
+Open website	വെബ്സൈറ്റ് തുറക്കുക
+Change	മാറ്റുക
+KUDUPASS will look up your passwords in the Have I Been Pwned service, over the internet. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one. Go ahead?	KUDUPASS നിങ്ങളുടെ പാസ്‌വേഡുകൾ ഇന്റർനെറ്റിലൂടെ Have I Been Pwned സേവനത്തിൽ നോക്കും. നിങ്ങളുടെ പാസ്‌വേഡുകൾ അയക്കുന്നില്ല: ഓരോന്നിന്റെയും കലക്കിയ രൂപത്തിന്റെ ആദ്യ 5 അക്ഷരങ്ങൾ മാത്രം. തുടരണോ?
+Couldn't reach the Have I Been Pwned service. Check your internet connection and try again.	Have I Been Pwned സേവനത്തിൽ എത്താനായില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+{0} ran into a problem it couldn't get past, and has to close.	{0}-ന് മറികടക്കാനാകാത്ത ഒരു പ്രശ്നം നേരിട്ടു, അതിനാൽ അടയ്ക്കേണ്ടി വരുന്നു.
+Show or hide	കാണിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക
+Settings · KUDUPASS	ക്രമീകരണങ്ങൾ · KUDUPASS
+Locking	പൂട്ടൽ
+Lock when the PC isn't used for	PC ഉപയോഗിക്കാതിരിക്കുമ്പോൾ പൂട്ടുക, ഇത്ര സമയം കഴിഞ്ഞ്
+1 minute	1 മിനിറ്റ്
+{0} minutes	{0} മിനിറ്റ്
+KUDUPASS also locks when Windows is locked (Windows key + L) and before the PC sleeps.	Windows പൂട്ടുമ്പോഴും (Windows കീ + L) PC ഉറങ്ങുന്നതിന് മുമ്പും KUDUPASS പൂട്ടുന്നു.
+Take copied passwords off the clipboard after	കോപ്പി ചെയ്ത പാസ്‌വേഡുകൾ ക്ലിപ്ബോർഡിൽ നിന്ന് മാറ്റുക, ഇത്ര സമയം കഴിഞ്ഞ്
+{0} seconds	{0} സെക്കൻഡ്
+Copied passwords are also kept out of Windows' clipboard history and the clipboard shared with your other devices.	കോപ്പി ചെയ്ത പാസ്‌വേഡുകൾ Windows-ന്റെ ക്ലിപ്ബോർഡ് ചരിത്രത്തിലും നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങളുമായി പങ്കിടുന്ന ക്ലിപ്ബോർഡിലും പോകില്ല.
+Unlock this file with my face, fingerprint or Windows PIN on this PC	ഈ PC-യിൽ എന്റെ മുഖം, വിരലടയാളം അല്ലെങ്കിൽ Windows PIN കൊണ്ട് ഈ ഫയൽ തുറക്കുക
+Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.	കൂടുതൽ വേഗം; മറ്റ് PC-കളിലും അത് മാറ്റിയതിന് ശേഷവും മാസ്റ്റർ പാസ്‌വേഡ് വേണം. Windows Hello സൂക്ഷിക്കുന്ന കീ ഒരിക്കലും ഈ PC വിട്ടുപോകില്ല.
+Master password and emergency sheet	മാസ്റ്റർ പാസ്‌വേഡും എമർജൻസി ഷീറ്റും
+Change the master password…	മാസ്റ്റർ പാസ്‌വേഡ് മാറ്റുക…
+Print a new emergency sheet…	ഒരു പുതിയ എമർജൻസി ഷീറ്റ് പ്രിന്റ് ചെയ്യുക…
+The file is locked with the master password only (a key file can be added when changing it).	ഫയൽ മാസ്റ്റർ പാസ്‌വേഡ് കൊണ്ട് മാത്രം പൂട്ടിയിരിക്കുന്നു (അത് മാറ്റുമ്പോൾ ഒരു കീ ഫയൽ ചേർക്കാം).
+Bring in and save out	കൊണ്ടുവരികയും പുറത്തേക്ക് സേവ് ചെയ്യുകയും
+Save a copy for KeePass…	KeePass-നായി ഒരു കോപ്പി സേവ് ചെയ്യുക…
+Save as a CSV file…	ഒരു CSV ഫയലായി സേവ് ചെയ്യുക…
+Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.	Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass അല്ലെങ്കിൽ 1Password സേവ് ചെയ്ത CSV ഫയൽ കൊണ്ടുവരിക. KeePass-നുള്ള കോപ്പി അതിന്റേതായ ഒരു പാസ്‌വേഡ് കൊണ്ട് പൂട്ടിയതാണ്; CSV ഫയൽ ഒട്ടും പൂട്ടിയതല്ല.
+Spare copies	സ്പെയർ കോപ്പികൾ
+KUDUPASS keeps the last {0} versions of the file, locked like it, in a “{1}” folder next to it. {2} kept now.	KUDUPASS ഫയലിന്റെ അവസാന {0} പതിപ്പുകൾ, അതുപോലെ പൂട്ടി, അതിനടുത്തുള്ള “{1}” ഫോൾഡറിൽ സൂക്ഷിക്കുന്നു. ഇപ്പോൾ {2} എണ്ണം ഉണ്ട്.
+Go back to a spare copy…	ഒരു സ്പെയർ കോപ്പിയിലേക്ക് തിരികെ പോകുക…
+Open the folder	ഫോൾഡർ തുറക്കുക
+The file: {0}	ഫയൽ: {0}
+Appearance	രൂപം
+Same as Windows	Windows-ന്റേത് പോലെ
+Language	ഭാഷ
+Updates	അപ്ഡേറ്റുകൾ
+Check for a new KUDUPASS version when it starts	തുടങ്ങുമ്പോൾ KUDUPASS-ന്റെ പുതിയ പതിപ്പ് ഉണ്ടോ എന്ന് നോക്കുക
+Only asks GitHub for the latest version number. Nothing about you or your passwords is ever sent.	ഏറ്റവും പുതിയ പതിപ്പ് നമ്പർ മാത്രമേ GitHub-നോട് ചോദിക്കൂ. നിങ്ങളെക്കുറിച്ചോ നിങ്ങളുടെ പാസ്‌വേഡുകളെക്കുറിച്ചോ ഒന്നും ഒരിക്കലും അയക്കില്ല.
+About KUDUPASS	KUDUPASS-നെക്കുറിച്ച്
+Change the master password	മാസ്റ്റർ പാസ്‌വേഡ് മാറ്റുക
+The file and its spare copies are locked again with the new one: the old master password opens none of them. On your other PCs, KUDUPASS asks for the new one. The emergency sheet keeps working.	ഫയലും അതിന്റെ സ്പെയർ കോപ്പികളും പുതിയതുകൊണ്ട് വീണ്ടും പൂട്ടുന്നു: പഴയ മാസ്റ്റർ പാസ്‌വേഡ് അവയിലൊന്നും തുറക്കില്ല. നിങ്ങളുടെ മറ്റ് PC-കളിൽ KUDUPASS പുതിയത് ചോദിക്കും. എമർജൻസി ഷീറ്റ് തുടർന്നും പ്രവർത്തിക്കും.
+Change it	മാറ്റുക
+Locking it again…	വീണ്ടും പൂട്ടുന്നു…
+The master password was changed.	മാസ്റ്റർ പാസ്‌വേഡ് മാറ്റി.
+Make a new emergency key? The sheet you have now stops working, here and in the spare copies, so print the new one straight away.	ഒരു പുതിയ എമർജൻസി കീ ഉണ്ടാക്കണോ? ഇപ്പോഴുള്ള ഷീറ്റ്, ഇവിടെയും സ്പെയർ കോപ്പികളിലും, പ്രവർത്തിക്കാതാകും, അതിനാൽ പുതിയത് ഉടൻ പ്രിന്റ് ചെയ്യുക.
+New emergency sheet	പുതിയ എമർജൻസി ഷീറ്റ്
+Your new emergency sheet	നിങ്ങളുടെ പുതിയ എമർജൻസി ഷീറ്റ്
+Go back to a spare copy	ഒരു സ്പെയർ കോപ്പിയിലേക്ക് തിരികെ പോകുക
+Everything in the file becomes as it was then. The file as it is now is kept as a spare copy first, so this can be undone.	ഫയലിലെ എല്ലാം അന്നത്തെ പോലെയാകും. ഇപ്പോഴുള്ള ഫയൽ ആദ്യം ഒരു സ്പെയർ കോപ്പിയായി സൂക്ഷിക്കുന്നു, അതിനാൽ ഇത് തിരിച്ചെടുക്കാം.
+No spare copies yet. One is kept before saving, at most once an hour.	ഇതുവരെ സ്പെയർ കോപ്പികളില്ല. സേവ് ചെയ്യുന്നതിന് മുമ്പ് ഒന്ന് സൂക്ഷിക്കുന്നു, ഒരു മണിക്കൂറിൽ ഒരിക്കൽ വരെ.
+Go back to it	അതിലേക്ക് തിരികെ പോകുക
+That copy is locked with an earlier master password. Open it on its own with that password.	ആ കോപ്പി മുമ്പത്തെ ഒരു മാസ്റ്റർ പാസ്‌വേഡ് കൊണ്ട് പൂട്ടിയതാണ്. ആ പാസ്‌വേഡ് കൊണ്ട് അത് വേറെ തുറക്കുക.
+Done: the file is as it was then.	കഴിഞ്ഞു: ഫയൽ അന്നത്തെ പോലെയായി.
+Bring in passwords	പാസ്‌വേഡുകൾ കൊണ്ടുവരിക
+First save your passwords as a CSV file from the other app:	ആദ്യം മറ്റേ ആപ്പിൽ നിന്ന് നിങ്ങളുടെ പാസ്‌വേഡുകൾ ഒരു CSV ഫയലായി സേവ് ചെയ്യുക:
+Chrome: Google Password Manager › Settings › Export passwords.	Chrome: Google Password Manager › Settings › Export passwords.
+Edge: Settings › Passwords › … › Export passwords.	Edge: Settings › Passwords › … › Export passwords.
+Firefox: Passwords › … › Export passwords.	Firefox: Passwords › … › Export passwords.
+Bitwarden: Tools › Export vault, as .csv.	Bitwarden: Tools › Export vault, .csv ആയി.
+KeePass or KeePassXC: Database › Export to CSV.	KeePass അല്ലെങ്കിൽ KeePassXC: Database › Export to CSV.
+That file isn't locked: anyone can read it. Delete it (and empty the Recycle Bin) once your passwords are in KUDUPASS.	ആ ഫയൽ പൂട്ടിയതല്ല: ആർക്കും വായിക്കാം. നിങ്ങളുടെ പാസ്‌വേഡുകൾ KUDUPASS-ൽ എത്തിക്കഴിഞ്ഞാൽ അത് ഡിലീറ്റ് ചെയ്യുക (റീസൈക്കിൾ ബിന്നും കാലിയാക്കുക).
+Choose the CSV file…	CSV ഫയൽ തിരഞ്ഞെടുക്കുക…
+Choose the CSV file	CSV ഫയൽ തിരഞ്ഞെടുക്കുക
+CSV files	CSV ഫയലുകൾ
+{0} items brought in.	{0} ഇനങ്ങൾ കൊണ്ടുവന്നു.
+{0} were already there.	{0} എണ്ണം ഇതിനകം ഉണ്ടായിരുന്നു.
+Delete the CSV file now? It isn't locked, so anyone could read it. (It goes straight away, not to the Recycle Bin.)	CSV ഫയൽ ഇപ്പോൾ ഡിലീറ്റ് ചെയ്യണോ? അത് പൂട്ടിയതല്ല, അതിനാൽ ആർക്കും വായിക്കാം. (ഇത് ഉടൻ പോകും, റീസൈക്കിൾ ബിന്നിലേക്കല്ല.)
+Couldn't delete it: {0}	അത് ഡിലീറ്റ് ചെയ്യാനായില്ല: {0}
+Password for the copy	കോപ്പിക്കുള്ള പാസ്‌വേഡ്
+Password for the copy again	കോപ്പിക്കുള്ള പാസ്‌വേഡ് വീണ്ടും
+Save a copy for KeePass	KeePass-നായി ഒരു കോപ്പി സേവ് ചെയ്യുക
+A .kdbx file that KeePass, KeePassXC and other apps open (logins, old passwords, sign-in codes and folders; cards go in as notes). It's locked with the password you choose here.	KeePass, KeePassXC, മറ്റ് ആപ്പുകൾ എന്നിവ തുറക്കുന്ന ഒരു .kdbx ഫയൽ (ലോഗിനുകൾ, പഴയ പാസ്‌വേഡുകൾ, സൈൻ-ഇൻ കോഡുകൾ, ഫോൾഡറുകൾ; കാർഡുകൾ കുറിപ്പുകളായി). ഇവിടെ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന പാസ്‌വേഡ് കൊണ്ട് അത് പൂട്ടുന്നു.
+Save…	സേവ് ചെയ്യുക…
+{0}.kdbx	{0}.kdbx
+KeePass files	KeePass ഫയലുകൾ
+Couldn't save it: {0}	അത് സേവ് ചെയ്യാനായില്ല: {0}
+A CSV file isn't locked: anyone who gets it can read every password in it. Only save one to bring your passwords into another app, then delete it. Go ahead?	ഒരു CSV ഫയൽ പൂട്ടിയതല്ല: അത് കിട്ടുന്ന ആർക്കും അതിലെ എല്ലാ പാസ്‌വേഡുകളും വായിക്കാം. മറ്റൊരു ആപ്പിലേക്ക് പാസ്‌വേഡുകൾ കൊണ്ടുപോകാൻ മാത്രം ഒന്ന് സേവ് ചെയ്യുക, പിന്നെ അത് ഡിലീറ്റ് ചെയ്യുക. തുടരണോ?
+Save as a CSV file	ഒരു CSV ഫയലായി സേവ് ചെയ്യുക
+{0}.csv	{0}.csv
+Saved. Delete it once it's in the other app.	സേവ് ചെയ്തു. മറ്റേ ആപ്പിൽ എത്തിക്കഴിഞ്ഞാൽ അത് ഡിലീറ്റ് ചെയ്യുക.
+Version {0}	പതിപ്പ് {0}
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	ലൈസൻസ്
+MIT · free and open source	MIT · സൗജന്യവും ഓപ്പൺ സോഴ്സും
+View	കാണുക
+Source code	സോഴ്സ് കോഡ്
+Encryption	എൻക്രിപ്ഷൻ
+XChaCha20-Poly1305 and Argon2id, by libsodium {0}	XChaCha20-Poly1305, Argon2id, libsodium {0} വഴി
+Third-party	മൂന്നാം കക്ഷി
+Third-party notices	മൂന്നാം കക്ഷി അറിയിപ്പുകൾ
+KUDUPASS has no account and no server. Your password file stays where you keep it, and nothing about you or your passwords is ever sent anywhere.	KUDUPASS-ന് അക്കൗണ്ടോ സെർവറോ ഇല്ല. നിങ്ങളുടെ പാസ്‌വേഡ് ഫയൽ നിങ്ങൾ സൂക്ഷിക്കുന്നിടത്ത് തന്നെ ഇരിക്കും, നിങ്ങളെക്കുറിച്ചോ നിങ്ങളുടെ പാസ്‌വേഡുകളെക്കുറിച്ചോ ഒന്നും ഒരിക്കലും എവിടേക്കും അയക്കില്ല.
+Check for updates	അപ്ഡേറ്റുകൾ പരിശോധിക്കുക
+Couldn't find any published version yet.	പ്രസിദ്ധീകരിച്ച പതിപ്പൊന്നും ഇതുവരെ കണ്ടെത്തിയില്ല.
+KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} ലഭ്യമാണ്. ഡൗൺലോഡ് പേജ് തുറക്കണോ?
+You have the latest version.	നിങ്ങളുടെ കൈയിൽ ഏറ്റവും പുതിയ പതിപ്പാണ്.
+Couldn't check for updates. Check your internet connection and try again.	അപ്ഡേറ്റുകൾ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.

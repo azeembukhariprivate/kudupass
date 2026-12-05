@@ -1,0 +1,30 @@
+KUDUPASS uses these parts made by others:
+
+libsodium 1.0.22 (the encryption: XChaCha20-Poly1305, Argon2id, BLAKE2b and its random numbers)
+  Copyright (c) 2013-2026 Frank Denis <j at pureftpd dot org>
+  Licensed under the ISC licence (libsodium\LICENSE.txt next to the app, and below):
+
+  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+  granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+  INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+  AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+  PERFORMANCE OF THIS SOFTWARE.
+
+  Source: https://github.com/jedisct1/libsodium (the Windows files come from its own NuGet package, "libsodium").
+
+Word list for passwords made of words: the EFF's long word list (src/KUDUPASS/Assets/words.txt, used as it is)
+  By the Electronic Frontier Foundation (https://www.eff.org/dice). Licensed under the Creative Commons Attribution
+  3.0 United States licence: https://creativecommons.org/licenses/by/3.0/us/
+
+Windows SDK contracts (Microsoft.Windows.SDK.Contracts), used for Windows Hello
+  Copyright (C) Microsoft Corporation. Licensed under the MIT licence:
+  https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.19041.1/License
+
+Leak check: Pwned Passwords (https://haveibeenpwned.com/Passwords), by Troy Hunt. Only asked when you press
+  "Look for leaks"; only the first 5 characters of each password's SHA-1 code are sent.
+
+The KeePass file format (.kdbx) is written by KUDUPASS's own code from the format's public description; no KeePass
+code is used. KeePass is by Dominik Reichl (https://keepass.info).

@@ -1,0 +1,313 @@
+KUDUPASS can't start: its encryption part (libsodium) couldn't be loaded.\n\n{0}	لا يمكن تشغيل KUDUPASS: تعذّر تحميل جزء التشفير فيه (libsodium).\n\n{0}
+Something went wrong:	حدث خطأ ما:
+Azeem Bukhari	Azeem Bukhari
+less than a second	أقل من ثانية
+{0} h {1} min	{0} س {1} د
+{0} min {1} s	{0} د {1} ث
+This file doesn't have the columns of a passwords file (such as name, url, username and password).	هذا الملف لا يحتوي على أعمدة ملف كلمات المرور (مثل name و url و username و password).
+Very weak	ضعيفة جدًا
+Weak	ضعيفة
+Fair	مقبولة
+Strong	قوية
+Very strong	قوية جدًا
+The master password needs at least 10 characters.	تحتاج كلمة المرور الرئيسية إلى 10 أحرف على الأقل.
+That master password would be too easy to guess. Four or more random words make a strong one that's easy to remember.	من السهل جدًا تخمين كلمة المرور الرئيسية هذه. أربع كلمات عشوائية أو أكثر تصنع كلمة قوية يسهل تذكرها.
+Missing theme resource {0}	Missing theme resource {0}
+Light	فاتح
+Styles	Styles
+Dark	داكن
+Application	Application
+An empty file can't be a key file.	لا يمكن أن يكون الملف الفارغ ملف مفتاح.
+This isn't a KUDUPASS password file.	هذا ليس ملف كلمات مرور KUDUPASS.
+This file was made by a newer KUDUPASS. Update KUDUPASS to open it.	أُنشئ هذا الملف بإصدار أحدث من KUDUPASS. حدّث KUDUPASS لفتحه.
+This password file is damaged.	ملف كلمات المرور هذا تالف.
+This file also needs its key file.	يحتاج هذا الملف أيضًا إلى ملف المفتاح الخاص به.
+That isn't the master password, or not the right key file.	هذه ليست كلمة المرور الرئيسية، أو ليس ملف المفتاح الصحيح.
+That isn't the master password.	هذه ليست كلمة المرور الرئيسية.
+The master password was changed. Type it in.	تم تغيير كلمة المرور الرئيسية. اكتبها.
+That emergency key doesn't open this file.	مفتاح الطوارئ هذا لا يفتح هذا الملف.
+This password file is damaged or was changed by something other than KUDUPASS. Use a spare copy.	ملف كلمات المرور هذا تالف أو غيّره شيء آخر غير KUDUPASS. استخدم نسخة احتياطية.
+This password file is damaged. Use a spare copy.	ملف كلمات المرور هذا تالف. استخدم نسخة احتياطية.
+There's already a file with that name.	يوجد ملف بهذا الاسم بالفعل.
+Choose a new master password first.	اختر كلمة مرور رئيسية جديدة أولًا.
+Error message shown: {0}	Error message shown: {0}
+All files	كل الملفات
+Save	حفظ
+Cancel	إلغاء
+If you ever forget the master password, this key opens the file instead. Nobody else has it, not even KUDUPASS: print it or write it down now and keep it somewhere safe, like with your passport.	إذا نسيت كلمة المرور الرئيسية يومًا، فهذا المفتاح يفتح الملف بدلًا منها. لا أحد غيرك يملكه، ولا حتى KUDUPASS: اطبعه أو اكتبه الآن واحفظه في مكان آمن، مثلًا مع جواز سفرك.
+For the password file: {0}	لملف كلمات المرور: {0}
+Anyone with this key and your password file can open it, so keep it out of sight. Don't save it in a file on this PC or take a photo of it.	أي شخص لديه هذا المفتاح وملف كلمات المرور يمكنه فتحه، لذا أبقه بعيدًا عن الأنظار. لا تحفظه في ملف على هذا الكمبيوتر ولا تلتقط له صورة.
+Print the sheet	اطبع الورقة
+I've printed it or written it down, and kept it somewhere safe	طبعته أو كتبته، وحفظته في مكان آمن
+Continue	متابعة
+KUDUPASS emergency sheet	ورقة طوارئ KUDUPASS
+Made on {0}	أُنشئت في {0}
+If you forget your master password	إذا نسيت كلمة المرور الرئيسية
+Open KUDUPASS, choose “Forgot it? Use the emergency sheet”, and type the key above. Then choose a new master password.	افتح KUDUPASS، واختر «نسيتها؟ استخدم ورقة الطوارئ»، واكتب المفتاح أعلاه. ثم اختر كلمة مرور رئيسية جديدة.
+Keep this sheet safe	احفظ هذه الورقة في مكان آمن
+Anyone with this sheet and your password file can open it. Keep it somewhere safe and private, like with your passport. Making a new sheet in KUDUPASS's Settings stops this one working.	أي شخص لديه هذه الورقة وملف كلمات المرور يمكنه فتحه. احفظها في مكان آمن وخاص، مثلًا مع جواز سفرك. إنشاء ورقة جديدة في إعدادات KUDUPASS يوقف عمل هذه الورقة.
+card	بطاقة
+note	ملاحظة
+login	تسجيل دخول
+New {0}	جديد: {0}
+Change {0}	تغيير: {0}
+Name (such as the website's name)	الاسم (مثل اسم الموقع)
+Name	الاسم
+User name or email	اسم المستخدم أو البريد الإلكتروني
+Password	كلمة المرور
+Strength: {0}	القوة: {0}
+Make a strong password	أنشئ كلمة مرور قوية
+Website	الموقع
+Sign-in code key (optional)	مفتاح رموز تسجيل الدخول (اختياري)
+For two-step sign-in: the setup key the website shows (or its otpauth:// link) when you choose an authenticator app. KUDUPASS then shows the 6-digit codes.	لتسجيل الدخول بخطوتين: مفتاح الإعداد الذي يعرضه الموقع (أو رابط otpauth:// الخاص به) عند اختيار تطبيق مصادقة. بعدها يعرض KUDUPASS الرموز المكوّنة من 6 أرقام.
+Name on card	الاسم على البطاقة
+Card number	رقم البطاقة
+Expires (MM/YY)	تنتهي (MM/YY)
+Security code	رمز الأمان
+PIN	PIN
+Note	ملاحظة
+Notes	ملاحظات
+Folder (optional)	المجلد (اختياري)
+Favourite (shown first)	مفضّل (يظهر أولًا)
+That sign-in code key isn't one KUDUPASS can read. Copy the setup key the website shows, or leave it empty.	لا يستطيع KUDUPASS قراءة مفتاح الرموز هذا. انسخ مفتاح الإعداد الذي يعرضه الموقع، أو اتركه فارغًا.
+Give it a name first.	أعطه اسمًا أولًا.
+Password maker	صانع كلمات المرور
+Make another	أنشئ واحدة أخرى
+Copied. It's taken off the clipboard in {0} seconds.	تم النسخ. ستُزال من الحافظة بعد {0} ثانية.
+Copy	نسخ
+Letters, numbers and symbols	حروف وأرقام ورموز
+Words (easy to type)	كلمات (سهلة الكتابة)
+Length	المدة
+Small letters (a-z)	حروف صغيرة (a-z)
+Capital letters (A-Z)	حروف كبيرة (A-Z)
+Numbers (0-9)	أرقام (0-9)
+Symbols (!@#…)	رموز (!@#…)
+Leave out look-alikes (l, I, 1, O, 0)	استبعد المتشابهة (l, I, 1, O, 0)
+Words	الكلمات
+Capital first letters	الحرف الأول كبير
+Add a number	أضف رقمًا
+Close	إغلاق
+Use this	استخدم هذه
+Windows Hello isn't set up on this PC. Set it up in Windows' Settings › Accounts › Sign-in options.	Windows Hello غير مُعدّ على هذا الكمبيوتر. أعدّه من إعدادات Windows › الحسابات › خيارات تسجيل الدخول.
+Windows Hello didn't confirm it was you.	لم يؤكد Windows Hello أنك أنت.
+Windows Hello was cancelled.	تم إلغاء Windows Hello.
+Windows Hello didn't work: {0}	لم يعمل Windows Hello: {0}
+Search	بحث
+Search (Ctrl+F)	بحث (Ctrl+F)
+New	جديد
+Login	تسجيل دخول
+Bring in passwords from another app…	أحضر كلمات المرور من تطبيق آخر…
+All items	كل العناصر
+Favourites	المفضلة
+Logins	عمليات تسجيل الدخول
+Cards	البطاقات
+Password check	فحص كلمات المرور
+Deleted	المحذوفات
+Folders	المجلدات
+(no name)	(بلا اسم)
+Items moved to Deleted stay here for 30 days.	العناصر المنقولة إلى المحذوفات تبقى هنا 30 يومًا.
+Nothing matches.	لا شيء يطابق.
+No passwords yet	لا توجد كلمات مرور بعد
+Add your first login with New, or bring in the passwords you have in your browser or another password app.	أضف أول تسجيل دخول بزر «جديد»، أو أحضر كلمات المرور الموجودة في متصفحك أو في تطبيق كلمات مرور آخر.
+New login	تسجيل دخول جديد
+Bring in passwords…	أحضر كلمات المرور…
+Take off Favourites	أزل من المفضلة
+Add to Favourites	أضف إلى المفضلة
+User name	اسم المستخدم
+Sign-in code	رمز تسجيل الدخول
+The sign-in code key isn't one KUDUPASS can read.	لا يستطيع KUDUPASS قراءة مفتاح رموز تسجيل الدخول.
+Expires	تنتهي
+Folder	المجلد
+Used until {0}	استُخدمت حتى {0}
+Old passwords ({0})	كلمات المرور القديمة ({0})
+Made {0} · changed {1}	أُنشئ {0} · غُيّر {1}
+Edit	تعديل
+Type it in	اكتبه تلقائيًا
+Goes back to the window you were in, and types the user name, Tab, the password and Enter	يعود إلى النافذة التي كنت فيها، ويكتب اسم المستخدم ثم Tab ثم كلمة المرور ثم Enter
+Move to Deleted	انقل إلى المحذوفات
+Put back	إرجاع
+Put back.	أُعيد.
+Delete for good	احذف نهائيًا
+Delete “{0}” for good? This can't be undone.	حذف «{0}» نهائيًا؟ لا يمكن التراجع عن ذلك.
+In Deleted since {0}. It goes for good after 30 days.	في المحذوفات منذ {0}. يُحذف نهائيًا بعد 30 يومًا.
+Hide	إخفاء
+Show	إظهار
+Saved.	تم الحفظ.
+Moved to Deleted. It can be put back for 30 days.	نُقل إلى المحذوفات. يمكن إعادته خلال 30 يومًا.
+There was no other window to type into. Click in the login box of the other window first, then come back and try again.	لم تكن هناك نافذة أخرى للكتابة فيها. انقر أولًا في خانة تسجيل الدخول في النافذة الأخرى، ثم عد وحاول مرة أخرى.
+Typed into “{0}”.	تمت الكتابة في «{0}».
+Your passwords, locked on your own PC	كلمات مرورك، مقفلة على جهازك أنت
+KUDUPASS keeps your passwords, sign-in codes, cards and notes in one file, locked with a master password only you know. No account, no server: nothing is ever sent anywhere.	يحفظ KUDUPASS كلمات مرورك ورموز تسجيل الدخول والبطاقات والملاحظات في ملف واحد، مقفل بكلمة مرور رئيسية لا يعرفها غيرك. لا حساب ولا خادم: لا يُرسل أي شيء إلى أي مكان أبدًا.
+Locked with the strongest kind of encryption there is today, safe even against future quantum computers	مقفل بأقوى أنواع التشفير المتاحة اليوم، وآمن حتى أمام الحواسيب الكمومية المستقبلية
+Keep the file in your OneDrive folder to have it on all your PCs	احفظ الملف في مجلد OneDrive ليكون لديك على كل أجهزتك
+Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass	أحضر كلمات المرور من Chrome أو Edge أو Firefox أو Bitwarden أو KeePass
+Locks itself when you leave the PC	يقفل نفسه عندما تترك الكمبيوتر
+Make a new password file	أنشئ ملف كلمات مرور جديدًا
+Open a password file…	افتح ملف كلمات مرور…
+Open a password file	افتح ملف كلمات مرور
+KUDUPASS password files|*{0}	ملفات كلمات مرور KUDUPASS|*{0}
+Couldn't open {0}: {1}	تعذّر فتح {0}: {1}
+Master password	كلمة المرور الرئيسية
+No key file chosen	لم يُختر ملف مفتاح
+Key file	ملف المفتاح
+Choose the key file…	اختر ملف المفتاح…
+Choose the key file	اختر ملف المفتاح
+Unlock	فتح القفل
+Windows Hello	Windows Hello
+Forgot it? Use the emergency sheet	نسيتها؟ استخدم ورقة الطوارئ
+Open another password file…	افتح ملف كلمات مرور آخر…
+Open {0}	فتح {0}
+Choose the key file too.	اختر ملف المفتاح أيضًا.
+Unlocking…	جارٍ الفتح…
+A new password file	ملف كلمات مرور جديد
+Your passwords are kept in this one file, locked. To have them on all your PCs, keep it in your OneDrive folder (or another folder that's kept in step).	تُحفظ كلمات مرورك في هذا الملف الواحد، مقفلة. لتكون لديك على كل أجهزتك، احفظه في مجلد OneDrive (أو مجلد آخر تتم مزامنته).
+Where to keep it	أين تحفظه
+Change…	تغيير…
+Where to keep the password file	أين تحفظ ملف كلمات المرور
+Make the password file	أنشئ ملف كلمات المرور
+Back	رجوع
+There's already a file with that name. Choose another place or name.	يوجد ملف بهذا الاسم بالفعل. اختر مكانًا أو اسمًا آخر.
+Locking the new file…	جارٍ قفل الملف الجديد…
+Your emergency sheet	ورقة الطوارئ الخاصة بك
+Couldn't make the file: {0}	تعذّر إنشاء الملف: {0}
+Open with the emergency sheet	افتح بورقة الطوارئ
+Type the key from the emergency sheet you printed when you made {0}. Upper or lower case, with or without the dashes.	اكتب المفتاح من ورقة الطوارئ التي طبعتها عند إنشاء {0}. بأحرف كبيرة أو صغيرة، مع الشرطات أو بدونها.
+Open	فتح
+That isn't a whole emergency key, or a letter is mistyped. Check it against the sheet.	هذا ليس مفتاح طوارئ كاملًا، أو هناك حرف مكتوب خطأ. قارنه بالورقة.
+Choose a new master password	اختر كلمة مرور رئيسية جديدة
+The emergency sheet opened the file. Choose a new master password for it now; the emergency sheet keeps working.	فتحت ورقة الطوارئ الملف. اختر الآن كلمة مرور رئيسية جديدة له؛ ورقة الطوارئ تبقى صالحة.
+Save the new master password	احفظ كلمة المرور الرئيسية الجديدة
+Couldn't save the password file: {0}	تعذّر حفظ ملف كلمات المرور: {0}
+KUDUPASS	KUDUPASS
+Lock	قفل
+Settings	الإعدادات
+About	حول
+KUDUPASS {0} is available	KUDUPASS {0} متاح
+The password file was changed on another PC with another master password, so your changes were saved next to it, as {0}. Open that file there, or open the other one with its new master password.	تم تغيير ملف كلمات المرور على كمبيوتر آخر بكلمة مرور رئيسية أخرى، لذلك حُفظت تغييراتك بجانبه باسم {0}. افتح ذلك الملف هناك، أو افتح الآخر بكلمة المرور الرئيسية الجديدة.
+The master password of this file was changed on another PC. KUDUPASS locks now: open it with the new master password.	تم تغيير كلمة المرور الرئيسية لهذا الملف على كمبيوتر آخر. سيُقفل KUDUPASS الآن: افتحه بكلمة المرور الرئيسية الجديدة.
+Copied.	تم النسخ.
+The clipboard is busy. Try again.	الحافظة مشغولة. حاول مرة أخرى.
+Master password again	كلمة المرور الرئيسية مرة أخرى
+Also need a key file to open it (for extra safety)	اطلب ملف مفتاح أيضًا لفتحه (لأمان إضافي)
+Type it again	اكتبها مرة أخرى
+Make one for me (five random words)	أنشئ واحدة لي (خمس كلمات عشوائية)
+It's the one password to remember, and it can't be looked up anywhere: not even KUDUPASS can open the file without it (or the emergency sheet). Four or more random words are strong and easy to remember.	هي كلمة المرور الوحيدة التي عليك تذكرها، ولا يمكن البحث عنها في أي مكان: حتى KUDUPASS لا يستطيع فتح الملف بدونها (أو بدون ورقة الطوارئ). أربع كلمات عشوائية أو أكثر قوية وسهلة التذكر.
+Choose a file…	اختر ملفًا…
+Make a new key file…	أنشئ ملف مفتاح جديدًا…
+A key file is any file that never changes, such as one on a USB stick. Without it the file can't be opened, so keep a copy of it somewhere safe.	ملف المفتاح هو أي ملف لا يتغير أبدًا، مثل ملف على ذاكرة USB. بدونه لا يمكن فتح الملف، لذا احفظ نسخة منه في مكان آمن.
+At least {0} characters.	{0} أحرف على الأقل.
+A password file can't be its own key file: it changes each time it's saved. Choose a file that never changes.	لا يمكن أن يكون ملف كلمات المرور ملف مفتاح لنفسه: فهو يتغير مع كل حفظ. اختر ملفًا لا يتغير أبدًا.
+Make a new key file	أنشئ ملف مفتاح جديدًا
+KUDUPASS key.key	KUDUPASS key.key
+Key files	ملفات المفاتيح
+The two passwords aren't the same.	كلمتا المرور غير متطابقتين.
+Choose the key file, or untick it.	اختر ملف المفتاح، أو أزل العلامة.
+Couldn't read the key file: {0}	تعذّرت قراءة ملف المفتاح: {0}
+All {0} passwords look fine.	كل كلمات المرور الـ {0} تبدو جيدة.
+{0} of {1} passwords could be better. Change them on the website first, then here.	{0} من {1} كلمات مرور يمكن أن تكون أفضل. غيّرها في الموقع أولًا، ثم هنا.
+Used more than once	مستخدمة أكثر من مرة
+Not changed for 3 years	لم تُعدّل منذ 3 سنوات
+Found in leaks	وُجدت في تسريبات
+Look for passwords that were found in leaks of other websites. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one go to the Have I Been Pwned service, which sends back hundreds of matches to compare here.	ابحث عن كلمات المرور التي وُجدت في تسريبات مواقع أخرى. لا تُرسل كلمات مرورك: فقط أول 5 أحرف من صيغة مخلوطة لكل منها تذهب إلى خدمة Have I Been Pwned، التي تعيد مئات النتائج المطابقة للمقارنة هنا.
+Looked for leaks while this file is open. Leaked passwords are known to attackers: change them first.	تم البحث عن التسريبات أثناء فتح هذا الملف. المهاجمون يعرفون كلمات المرور المسرّبة: غيّرها أولًا.
+Look for leaks	ابحث عن التسريبات
+Look again	ابحث مرة أخرى
+Found in leaks {0} times	وُجدت في التسريبات {0} مرة
+Also used for 1 other login	تُستخدم أيضًا لتسجيل دخول واحد آخر
+Also used for {0} other logins	تُستخدم أيضًا لـ {0} عمليات تسجيل دخول أخرى
+Not changed since {0}	لم تتغير منذ {0}
+Open website	افتح الموقع
+Change	غيّر
+KUDUPASS will look up your passwords in the Have I Been Pwned service, over the internet. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one. Go ahead?	سيبحث KUDUPASS عن كلمات مرورك في خدمة Have I Been Pwned عبر الإنترنت. لا تُرسل كلمات مرورك: فقط أول 5 أحرف من صيغة مخلوطة لكل منها. هل تتابع؟
+Couldn't reach the Have I Been Pwned service. Check your internet connection and try again.	تعذّر الوصول إلى خدمة Have I Been Pwned. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.
+{0} ran into a problem it couldn't get past, and has to close.	واجه {0} مشكلة لم يستطع تجاوزها، ويجب أن يُغلق.
+Show or hide	إظهار أو إخفاء
+Settings · KUDUPASS	الإعدادات · KUDUPASS
+Locking	القفل
+Lock when the PC isn't used for	اقفل عندما لا يُستخدم الكمبيوتر لمدة
+1 minute	دقيقة واحدة
+{0} minutes	{0} دقائق
+KUDUPASS also locks when Windows is locked (Windows key + L) and before the PC sleeps.	يقفل KUDUPASS أيضًا عند قفل Windows (مفتاح Windows + L) وقبل أن ينام الكمبيوتر.
+Take copied passwords off the clipboard after	أزل كلمات المرور المنسوخة من الحافظة بعد
+{0} seconds	{0} ثانية
+Copied passwords are also kept out of Windows' clipboard history and the clipboard shared with your other devices.	كلمات المرور المنسوخة لا تدخل أيضًا سجل حافظة Windows ولا الحافظة المشتركة مع أجهزتك الأخرى.
+Unlock this file with my face, fingerprint or Windows PIN on this PC	افتح هذا الملف بوجهي أو بصمتي أو رمز PIN في Windows على هذا الكمبيوتر
+Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.	أسرع، وتبقى كلمة المرور الرئيسية مطلوبة على الأجهزة الأخرى وبعد تغييرها. المفتاح الذي يحفظه Windows Hello لا يغادر هذا الكمبيوتر أبدًا.
+Master password and emergency sheet	كلمة المرور الرئيسية وورقة الطوارئ
+Change the master password…	غيّر كلمة المرور الرئيسية…
+Print a new emergency sheet…	اطبع ورقة طوارئ جديدة…
+The file is locked with the master password only (a key file can be added when changing it).	الملف مقفل بكلمة المرور الرئيسية فقط (يمكن إضافة ملف مفتاح عند تغييرها).
+Bring in and save out	الإحضار والحفظ للخارج
+Save a copy for KeePass…	احفظ نسخة لـ KeePass…
+Save as a CSV file…	احفظ كملف CSV…
+Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.	أحضر ملف CSV الذي حفظه Chrome أو Edge أو Firefox أو Bitwarden أو KeePass أو KeePassXC أو LastPass أو 1Password. النسخة الخاصة بـ KeePass مقفلة بكلمة مرور خاصة بها؛ أما ملف CSV فغير مقفل إطلاقًا.
+Spare copies	النسخ الاحتياطية
+KUDUPASS keeps the last {0} versions of the file, locked like it, in a “{1}” folder next to it. {2} kept now.	يحفظ KUDUPASS آخر {0} إصدارات من الملف، مقفلة مثله، في مجلد «{1}» بجانبه. المحفوظ الآن: {2}.
+Go back to a spare copy…	ارجع إلى نسخة احتياطية…
+Open the folder	فتح المجلد
+The file: {0}	الملف: {0}
+Appearance	المظهر
+Same as Windows	مثل Windows
+Language	اللغة
+Updates	التحديثات
+Check for a new KUDUPASS version when it starts	ابحث عن إصدار جديد من KUDUPASS عند التشغيل
+Only asks GitHub for the latest version number. Nothing about you or your passwords is ever sent.	يسأل GitHub فقط عن رقم أحدث إصدار. لا يُرسل أي شيء عنك أو عن كلمات مرورك أبدًا.
+About KUDUPASS	حول KUDUPASS
+Change the master password	غيّر كلمة المرور الرئيسية
+The file and its spare copies are locked again with the new one: the old master password opens none of them. On your other PCs, KUDUPASS asks for the new one. The emergency sheet keeps working.	يُقفل الملف ونسخه الاحتياطية من جديد بالكلمة الجديدة: كلمة المرور الرئيسية القديمة لا تفتح أيًا منها. على أجهزتك الأخرى سيطلب KUDUPASS الكلمة الجديدة. ورقة الطوارئ تبقى صالحة.
+Change it	غيّرها
+Locking it again…	جارٍ القفل من جديد…
+The master password was changed.	تم تغيير كلمة المرور الرئيسية.
+Make a new emergency key? The sheet you have now stops working, here and in the spare copies, so print the new one straight away.	إنشاء مفتاح طوارئ جديد؟ الورقة التي لديك الآن تتوقف عن العمل، هنا وفي النسخ الاحتياطية، لذا اطبع الجديدة فورًا.
+New emergency sheet	ورقة طوارئ جديدة
+Your new emergency sheet	ورقة الطوارئ الجديدة الخاصة بك
+Go back to a spare copy	ارجع إلى نسخة احتياطية
+Everything in the file becomes as it was then. The file as it is now is kept as a spare copy first, so this can be undone.	كل ما في الملف يعود كما كان حينها. يُحفظ الملف بحالته الحالية أولًا كنسخة احتياطية، لذا يمكن التراجع عن ذلك.
+No spare copies yet. One is kept before saving, at most once an hour.	لا توجد نسخ احتياطية بعد. تُحفظ واحدة قبل الحفظ، مرة واحدة في الساعة على الأكثر.
+Go back to it	ارجع إليها
+That copy is locked with an earlier master password. Open it on its own with that password.	تلك النسخة مقفلة بكلمة مرور رئيسية سابقة. افتحها وحدها بتلك الكلمة.
+Done: the file is as it was then.	تم: الملف كما كان حينها.
+Bring in passwords	أحضر كلمات المرور
+First save your passwords as a CSV file from the other app:	احفظ كلمات مرورك أولًا كملف CSV من التطبيق الآخر:
+Chrome: Google Password Manager › Settings › Export passwords.	Chrome: Google Password Manager › Settings › Export passwords.
+Edge: Settings › Passwords › … › Export passwords.	Edge: Settings › Passwords › … › Export passwords.
+Firefox: Passwords › … › Export passwords.	Firefox: Passwords › … › Export passwords.
+Bitwarden: Tools › Export vault, as .csv.	Bitwarden: Tools › Export vault، بصيغة .csv.
+KeePass or KeePassXC: Database › Export to CSV.	KeePass أو KeePassXC: Database › Export to CSV.
+That file isn't locked: anyone can read it. Delete it (and empty the Recycle Bin) once your passwords are in KUDUPASS.	ذلك الملف غير مقفل: يمكن لأي شخص قراءته. احذفه (وأفرغ سلة المحذوفات) بعد أن تصبح كلمات مرورك في KUDUPASS.
+Choose the CSV file…	اختر ملف CSV…
+Choose the CSV file	اختر ملف CSV
+CSV files	ملفات CSV
+{0} items brought in.	تم إحضار {0} عنصر.
+{0} were already there.	{0} كانت موجودة من قبل.
+Delete the CSV file now? It isn't locked, so anyone could read it. (It goes straight away, not to the Recycle Bin.)	حذف ملف CSV الآن؟ إنه غير مقفل، لذا يمكن لأي شخص قراءته. (يُحذف فورًا، لا إلى سلة المحذوفات.)
+Couldn't delete it: {0}	تعذّر حذفه: {0}
+Password for the copy	كلمة مرور النسخة
+Password for the copy again	كلمة مرور النسخة مرة أخرى
+Save a copy for KeePass	احفظ نسخة لـ KeePass
+A .kdbx file that KeePass, KeePassXC and other apps open (logins, old passwords, sign-in codes and folders; cards go in as notes). It's locked with the password you choose here.	ملف .kdbx يفتحه KeePass و KeePassXC وتطبيقات أخرى (عمليات تسجيل الدخول وكلمات المرور القديمة ورموز تسجيل الدخول والمجلدات؛ البطاقات تدخل كملاحظات). يُقفل بكلمة المرور التي تختارها هنا.
+Save…	احفظ…
+{0}.kdbx	{0}.kdbx
+KeePass files	ملفات KeePass
+Couldn't save it: {0}	تعذّر حفظه: {0}
+A CSV file isn't locked: anyone who gets it can read every password in it. Only save one to bring your passwords into another app, then delete it. Go ahead?	ملف CSV غير مقفل: من يحصل عليه يستطيع قراءة كل كلمة مرور فيه. احفظ واحدًا فقط لنقل كلمات مرورك إلى تطبيق آخر، ثم احذفه. هل تتابع؟
+Save as a CSV file	احفظ كملف CSV
+{0}.csv	{0}.csv
+Saved. Delete it once it's in the other app.	تم الحفظ. احذفه بعد أن يصبح في التطبيق الآخر.
+Version {0}	الإصدار {0}
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	الترخيص
+MIT · free and open source	MIT · مجاني ومفتوح المصدر
+View	عرض
+Source code	الشيفرة المصدرية
+Encryption	التشفير
+XChaCha20-Poly1305 and Argon2id, by libsodium {0}	XChaCha20-Poly1305 و Argon2id، عبر libsodium {0}
+Third-party	أطراف أخرى
+Third-party notices	إشعارات الأطراف الأخرى
+KUDUPASS has no account and no server. Your password file stays where you keep it, and nothing about you or your passwords is ever sent anywhere.	ليس لدى KUDUPASS حساب ولا خادم. يبقى ملف كلمات مرورك حيث تحفظه، ولا يُرسل أي شيء عنك أو عن كلمات مرورك إلى أي مكان أبدًا.
+Check for updates	البحث عن تحديثات
+Couldn't find any published version yet.	لم يُعثر على أي إصدار منشور بعد.
+KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} متاح. هل تفتح صفحة التنزيل؟
+You have the latest version.	لديك أحدث إصدار.
+Couldn't check for updates. Check your internet connection and try again.	تعذّر البحث عن تحديثات. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.

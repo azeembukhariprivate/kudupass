@@ -1,0 +1,313 @@
+KUDUPASS can't start: its encryption part (libsodium) couldn't be loaded.\n\n{0}	KUDUPASS शुरू नहीं हो सकता: इसका एन्क्रिप्शन वाला हिस्सा (libsodium) लोड नहीं हो सका।\n\n{0}
+Something went wrong:	कुछ गड़बड़ हो गई:
+Azeem Bukhari	Azeem Bukhari
+less than a second	एक सेकंड से कम
+{0} h {1} min	{0} घं {1} मिनट
+{0} min {1} s	{0} मिनट {1} से
+This file doesn't have the columns of a passwords file (such as name, url, username and password).	इस फ़ाइल में पासवर्ड फ़ाइल वाले कॉलम (जैसे name, url, username और password) नहीं हैं।
+Very weak	बहुत कमज़ोर
+Weak	कमज़ोर
+Fair	ठीक-ठाक
+Strong	मज़बूत
+Very strong	बहुत मज़बूत
+The master password needs at least 10 characters.	मास्टर पासवर्ड में कम से कम 10 अक्षर होने चाहिए।
+That master password would be too easy to guess. Four or more random words make a strong one that's easy to remember.	उस मास्टर पासवर्ड का अंदाज़ा लगाना बहुत आसान होगा। चार या ज़्यादा बेतरतीब शब्द एक मज़बूत पासवर्ड बनाते हैं जो याद रखना आसान है।
+Missing theme resource {0}	Missing theme resource {0}
+Light	हल्का
+Styles	Styles
+Dark	गहरा
+Application	Application
+An empty file can't be a key file.	खाली फ़ाइल कुंजी फ़ाइल नहीं हो सकती।
+This isn't a KUDUPASS password file.	यह KUDUPASS पासवर्ड फ़ाइल नहीं है।
+This file was made by a newer KUDUPASS. Update KUDUPASS to open it.	यह फ़ाइल KUDUPASS के नए संस्करण ने बनाई है। इसे खोलने के लिए KUDUPASS अपडेट करें।
+This password file is damaged.	यह पासवर्ड फ़ाइल खराब हो गई है।
+This file also needs its key file.	इस फ़ाइल को अपनी कुंजी फ़ाइल भी चाहिए।
+That isn't the master password, or not the right key file.	यह मास्टर पासवर्ड नहीं है, या सही कुंजी फ़ाइल नहीं है।
+That isn't the master password.	यह मास्टर पासवर्ड नहीं है।
+The master password was changed. Type it in.	मास्टर पासवर्ड बदल दिया गया था। उसे लिखें।
+That emergency key doesn't open this file.	वह आपातकालीन कुंजी इस फ़ाइल को नहीं खोलती।
+This password file is damaged or was changed by something other than KUDUPASS. Use a spare copy.	यह पासवर्ड फ़ाइल खराब है या KUDUPASS के अलावा किसी और चीज़ ने इसे बदला है। एक अतिरिक्त कॉपी इस्तेमाल करें।
+This password file is damaged. Use a spare copy.	यह पासवर्ड फ़ाइल खराब है। एक अतिरिक्त कॉपी इस्तेमाल करें।
+There's already a file with that name.	उस नाम की फ़ाइल पहले से है।
+Choose a new master password first.	पहले नया मास्टर पासवर्ड चुनें।
+Error message shown: {0}	Error message shown: {0}
+All files	सभी फ़ाइलें
+Save	सहेजें
+Cancel	रद्द करें
+If you ever forget the master password, this key opens the file instead. Nobody else has it, not even KUDUPASS: print it or write it down now and keep it somewhere safe, like with your passport.	अगर आप कभी मास्टर पासवर्ड भूल जाएँ, तो यह कुंजी फ़ाइल खोल देगी। यह किसी और के पास नहीं है, KUDUPASS के पास भी नहीं: इसे अभी प्रिंट करें या लिख लें और किसी सुरक्षित जगह रखें, जैसे अपने पासपोर्ट के साथ।
+For the password file: {0}	पासवर्ड फ़ाइल के लिए: {0}
+Anyone with this key and your password file can open it, so keep it out of sight. Don't save it in a file on this PC or take a photo of it.	जिसके पास यह कुंजी और आपकी पासवर्ड फ़ाइल हो, वह उसे खोल सकता है, इसलिए इसे नज़रों से दूर रखें। इसे इस PC पर किसी फ़ाइल में न सहेजें और इसकी फ़ोटो न लें।
+Print the sheet	शीट प्रिंट करें
+I've printed it or written it down, and kept it somewhere safe	मैंने इसे प्रिंट कर लिया है या लिख लिया है, और सुरक्षित जगह रख दिया है
+Continue	जारी रखें
+KUDUPASS emergency sheet	KUDUPASS आपातकालीन शीट
+Made on {0}	{0} को बनाई गई
+If you forget your master password	अगर आप अपना मास्टर पासवर्ड भूल जाएँ
+Open KUDUPASS, choose “Forgot it? Use the emergency sheet”, and type the key above. Then choose a new master password.	KUDUPASS खोलें, “भूल गए? आपातकालीन शीट इस्तेमाल करें” चुनें, और ऊपर दी गई कुंजी लिखें। फिर नया मास्टर पासवर्ड चुनें।
+Keep this sheet safe	इस शीट को सुरक्षित रखें
+Anyone with this sheet and your password file can open it. Keep it somewhere safe and private, like with your passport. Making a new sheet in KUDUPASS's Settings stops this one working.	जिसके पास यह शीट और आपकी पासवर्ड फ़ाइल हो, वह उसे खोल सकता है। इसे किसी सुरक्षित और निजी जगह रखें, जैसे अपने पासपोर्ट के साथ। KUDUPASS की सेटिंग्स में नई शीट बनाने पर यह शीट काम करना बंद कर देती है।
+card	कार्ड
+note	टिप्पणी
+login	लॉगिन
+New {0}	नया {0}
+Change {0}	{0} बदलें
+Name (such as the website's name)	नाम (जैसे वेबसाइट का नाम)
+Name	नाम
+User name or email	यूज़र नेम या ईमेल
+Password	पासवर्ड
+Strength: {0}	मज़बूती: {0}
+Make a strong password	मज़बूत पासवर्ड बनाएँ
+Website	वेबसाइट
+Sign-in code key (optional)	साइन-इन कोड कुंजी (वैकल्पिक)
+For two-step sign-in: the setup key the website shows (or its otpauth:// link) when you choose an authenticator app. KUDUPASS then shows the 6-digit codes.	दो-चरण साइन-इन के लिए: वह सेटअप कुंजी (या उसका otpauth:// लिंक) जो वेबसाइट दिखाती है जब आप ऑथेंटिकेटर ऐप चुनते हैं। फिर KUDUPASS 6 अंकों वाले कोड दिखाता है।
+Name on card	कार्ड पर नाम
+Card number	कार्ड नंबर
+Expires (MM/YY)	समाप्ति (MM/YY)
+Security code	सुरक्षा कोड
+PIN	PIN
+Note	टिप्पणी
+Notes	टिप्पणियाँ
+Folder (optional)	फ़ोल्डर (वैकल्पिक)
+Favourite (shown first)	पसंदीदा (सबसे पहले दिखेगा)
+That sign-in code key isn't one KUDUPASS can read. Copy the setup key the website shows, or leave it empty.	वह साइन-इन कोड कुंजी KUDUPASS नहीं पढ़ सकता। वेबसाइट जो सेटअप कुंजी दिखाती है उसे कॉपी करें, या इसे खाली छोड़ दें।
+Give it a name first.	पहले इसे एक नाम दें।
+Password maker	पासवर्ड बनाने वाला
+Make another	एक और बनाएँ
+Copied. It's taken off the clipboard in {0} seconds.	कॉपी हो गया। {0} सेकंड में इसे क्लिपबोर्ड से हटा दिया जाएगा।
+Copy	कॉपी करें
+Letters, numbers and symbols	अक्षर, अंक और चिह्न
+Words (easy to type)	शब्द (लिखने में आसान)
+Length	लंबाई
+Small letters (a-z)	छोटे अक्षर (a-z)
+Capital letters (A-Z)	बड़े अक्षर (A-Z)
+Numbers (0-9)	अंक (0-9)
+Symbols (!@#…)	चिह्न (!@#…)
+Leave out look-alikes (l, I, 1, O, 0)	एक जैसे दिखने वाले छोड़ दें (l, I, 1, O, 0)
+Words	शब्द
+Capital first letters	पहले अक्षर बड़े
+Add a number	एक अंक जोड़ें
+Close	बंद करें
+Use this	यह इस्तेमाल करें
+Windows Hello isn't set up on this PC. Set it up in Windows' Settings › Accounts › Sign-in options.	इस PC पर Windows Hello सेट नहीं है। इसे Windows की Settings › Accounts › Sign-in options में सेट करें।
+Windows Hello didn't confirm it was you.	Windows Hello ने पुष्टि नहीं की कि यह आप हैं।
+Windows Hello was cancelled.	Windows Hello रद्द कर दिया गया।
+Windows Hello didn't work: {0}	Windows Hello काम नहीं किया: {0}
+Search	खोजें
+Search (Ctrl+F)	खोजें (Ctrl+F)
+New	नया
+Login	लॉगिन
+Bring in passwords from another app…	किसी और ऐप से पासवर्ड लाएँ…
+All items	सभी चीज़ें
+Favourites	पसंदीदा
+Logins	लॉगिन
+Cards	कार्ड
+Password check	पासवर्ड जाँच
+Deleted	हटाए गए
+Folders	फ़ोल्डर
+(no name)	(कोई नाम नहीं)
+Items moved to Deleted stay here for 30 days.	हटाए गए में भेजी गई चीज़ें 30 दिन तक यहाँ रहती हैं।
+Nothing matches.	कुछ मेल नहीं खाता।
+No passwords yet	अभी कोई पासवर्ड नहीं
+Add your first login with New, or bring in the passwords you have in your browser or another password app.	"नया" से अपना पहला लॉगिन जोड़ें, या अपने ब्राउज़र या किसी और पासवर्ड ऐप में रखे पासवर्ड ले आएँ।
+New login	नया लॉगिन
+Bring in passwords…	पासवर्ड लाएँ…
+Take off Favourites	पसंदीदा से हटाएँ
+Add to Favourites	पसंदीदा में जोड़ें
+User name	यूज़र नेम
+Sign-in code	साइन-इन कोड
+The sign-in code key isn't one KUDUPASS can read.	साइन-इन कोड कुंजी KUDUPASS नहीं पढ़ सकता।
+Expires	समाप्ति
+Folder	फ़ोल्डर
+Used until {0}	{0} तक इस्तेमाल हुआ
+Old passwords ({0})	पुराने पासवर्ड ({0})
+Made {0} · changed {1}	बनाया {0} · बदला {1}
+Edit	बदलें
+Type it in	लिख दें
+Goes back to the window you were in, and types the user name, Tab, the password and Enter	आप जिस विंडो में थे उसमें वापस जाता है, और यूज़र नेम, Tab, पासवर्ड और Enter लिखता है
+Move to Deleted	हटाए गए में भेजें
+Put back	वापस रखें
+Put back.	वापस रख दिया।
+Delete for good	हमेशा के लिए हटाएँ
+Delete “{0}” for good? This can't be undone.	“{0}” हमेशा के लिए हटाएँ? यह वापस नहीं हो सकता।
+In Deleted since {0}. It goes for good after 30 days.	{0} से हटाए गए में। 30 दिन बाद यह हमेशा के लिए चला जाता है।
+Hide	छिपाएँ
+Show	दिखाएँ
+Saved.	सहेज लिया।
+Moved to Deleted. It can be put back for 30 days.	हटाए गए में भेज दिया। 30 दिन तक वापस रखा जा सकता है।
+There was no other window to type into. Click in the login box of the other window first, then come back and try again.	लिखने के लिए कोई और विंडो नहीं थी। पहले दूसरी विंडो के लॉगिन बॉक्स में क्लिक करें, फिर वापस आकर दोबारा कोशिश करें।
+Typed into “{0}”.	“{0}” में लिख दिया।
+Your passwords, locked on your own PC	आपके पासवर्ड, आपके अपने PC पर लॉक
+KUDUPASS keeps your passwords, sign-in codes, cards and notes in one file, locked with a master password only you know. No account, no server: nothing is ever sent anywhere.	KUDUPASS आपके पासवर्ड, साइन-इन कोड, कार्ड और टिप्पणियाँ एक फ़ाइल में रखता है, जो एक ऐसे मास्टर पासवर्ड से लॉक है जिसे सिर्फ़ आप जानते हैं। कोई खाता नहीं, कोई सर्वर नहीं: कुछ भी कहीं नहीं भेजा जाता।
+Locked with the strongest kind of encryption there is today, safe even against future quantum computers	आज के सबसे मज़बूत एन्क्रिप्शन से लॉक, आने वाले क्वांटम कंप्यूटरों से भी सुरक्षित
+Keep the file in your OneDrive folder to have it on all your PCs	फ़ाइल को अपने OneDrive फ़ोल्डर में रखें ताकि वह आपके सभी PC पर रहे
+Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass	Chrome, Edge, Firefox, Bitwarden या KeePass से पासवर्ड लाएँ
+Locks itself when you leave the PC	PC छोड़कर जाने पर खुद लॉक हो जाता है
+Make a new password file	नई पासवर्ड फ़ाइल बनाएँ
+Open a password file…	पासवर्ड फ़ाइल खोलें…
+Open a password file	पासवर्ड फ़ाइल खोलें
+KUDUPASS password files|*{0}	KUDUPASS पासवर्ड फ़ाइलें|*{0}
+Couldn't open {0}: {1}	{0} नहीं खुल सकी: {1}
+Master password	मास्टर पासवर्ड
+No key file chosen	कोई कुंजी फ़ाइल नहीं चुनी
+Key file	कुंजी फ़ाइल
+Choose the key file…	कुंजी फ़ाइल चुनें…
+Choose the key file	कुंजी फ़ाइल चुनें
+Unlock	अनलॉक करें
+Windows Hello	Windows Hello
+Forgot it? Use the emergency sheet	भूल गए? आपातकालीन शीट इस्तेमाल करें
+Open another password file…	दूसरी पासवर्ड फ़ाइल खोलें…
+Open {0}	{0} खोलें
+Choose the key file too.	कुंजी फ़ाइल भी चुनें।
+Unlocking…	खोल रहा है…
+A new password file	नई पासवर्ड फ़ाइल
+Your passwords are kept in this one file, locked. To have them on all your PCs, keep it in your OneDrive folder (or another folder that's kept in step).	आपके पासवर्ड इसी एक फ़ाइल में लॉक करके रखे जाते हैं। उन्हें अपने सभी PC पर पाने के लिए, इसे अपने OneDrive फ़ोल्डर (या किसी और फ़ोल्डर जो एक जैसा रखा जाता है) में रखें।
+Where to keep it	इसे कहाँ रखें
+Change…	बदलें…
+Where to keep the password file	पासवर्ड फ़ाइल कहाँ रखें
+Make the password file	पासवर्ड फ़ाइल बनाएँ
+Back	वापस
+There's already a file with that name. Choose another place or name.	उस नाम की फ़ाइल पहले से है। कोई और जगह या नाम चुनें।
+Locking the new file…	नई फ़ाइल लॉक कर रहा है…
+Your emergency sheet	आपकी आपातकालीन शीट
+Couldn't make the file: {0}	फ़ाइल नहीं बन सकी: {0}
+Open with the emergency sheet	आपातकालीन शीट से खोलें
+Type the key from the emergency sheet you printed when you made {0}. Upper or lower case, with or without the dashes.	{0} बनाते समय जो आपातकालीन शीट प्रिंट की थी, उसकी कुंजी लिखें। बड़े या छोटे अक्षर, डैश के साथ या बिना।
+Open	खोलें
+That isn't a whole emergency key, or a letter is mistyped. Check it against the sheet.	यह पूरी आपातकालीन कुंजी नहीं है, या कोई अक्षर गलत लिखा है। इसे शीट से मिलाएँ।
+Choose a new master password	नया मास्टर पासवर्ड चुनें
+The emergency sheet opened the file. Choose a new master password for it now; the emergency sheet keeps working.	आपातकालीन शीट से फ़ाइल खुल गई। अब इसके लिए नया मास्टर पासवर्ड चुनें; आपातकालीन शीट काम करती रहेगी।
+Save the new master password	नया मास्टर पासवर्ड सहेजें
+Couldn't save the password file: {0}	पासवर्ड फ़ाइल सहेजी नहीं जा सकी: {0}
+KUDUPASS	KUDUPASS
+Lock	लॉक करें
+Settings	सेटिंग्स
+About	जानकारी
+KUDUPASS {0} is available	KUDUPASS {0} उपलब्ध है
+The password file was changed on another PC with another master password, so your changes were saved next to it, as {0}. Open that file there, or open the other one with its new master password.	पासवर्ड फ़ाइल किसी और PC पर दूसरे मास्टर पासवर्ड से बदली गई थी, इसलिए आपके बदलाव उसके पास {0} नाम से सहेजे गए। वहाँ वह फ़ाइल खोलें, या दूसरी फ़ाइल को उसके नए मास्टर पासवर्ड से खोलें।
+The master password of this file was changed on another PC. KUDUPASS locks now: open it with the new master password.	इस फ़ाइल का मास्टर पासवर्ड किसी और PC पर बदला गया। KUDUPASS अब लॉक हो रहा है: इसे नए मास्टर पासवर्ड से खोलें।
+Copied.	कॉपी हो गया।
+The clipboard is busy. Try again.	क्लिपबोर्ड व्यस्त है। फिर से कोशिश करें।
+Master password again	मास्टर पासवर्ड फिर से
+Also need a key file to open it (for extra safety)	इसे खोलने के लिए कुंजी फ़ाइल भी ज़रूरी हो (ज़्यादा सुरक्षा के लिए)
+Type it again	फिर से लिखें
+Make one for me (five random words)	मेरे लिए एक बनाएँ (पाँच बेतरतीब शब्द)
+It's the one password to remember, and it can't be looked up anywhere: not even KUDUPASS can open the file without it (or the emergency sheet). Four or more random words are strong and easy to remember.	यही एक पासवर्ड याद रखना है, और यह कहीं देखा नहीं जा सकता: इसके (या आपातकालीन शीट के) बिना KUDUPASS भी फ़ाइल नहीं खोल सकता। चार या ज़्यादा बेतरतीब शब्द मज़बूत और याद रखने में आसान होते हैं।
+Choose a file…	एक फ़ाइल चुनें…
+Make a new key file…	नई कुंजी फ़ाइल बनाएँ…
+A key file is any file that never changes, such as one on a USB stick. Without it the file can't be opened, so keep a copy of it somewhere safe.	कुंजी फ़ाइल कोई भी ऐसी फ़ाइल हो सकती है जो कभी नहीं बदलती, जैसे USB स्टिक पर रखी फ़ाइल। इसके बिना फ़ाइल नहीं खुल सकती, इसलिए इसकी एक कॉपी सुरक्षित जगह रखें।
+At least {0} characters.	कम से कम {0} अक्षर।
+A password file can't be its own key file: it changes each time it's saved. Choose a file that never changes.	पासवर्ड फ़ाइल अपनी ही कुंजी फ़ाइल नहीं हो सकती: हर बार सहेजने पर यह बदल जाती है। ऐसी फ़ाइल चुनें जो कभी नहीं बदलती।
+Make a new key file	नई कुंजी फ़ाइल बनाएँ
+KUDUPASS key.key	KUDUPASS key.key
+Key files	कुंजी फ़ाइलें
+The two passwords aren't the same.	दोनों पासवर्ड एक जैसे नहीं हैं।
+Choose the key file, or untick it.	कुंजी फ़ाइल चुनें, या टिक हटा दें।
+Couldn't read the key file: {0}	कुंजी फ़ाइल पढ़ी नहीं जा सकी: {0}
+All {0} passwords look fine.	सभी {0} पासवर्ड ठीक लगते हैं।
+{0} of {1} passwords could be better. Change them on the website first, then here.	{1} में से {0} पासवर्ड बेहतर हो सकते हैं। पहले वेबसाइट पर बदलें, फिर यहाँ।
+Used more than once	एक से ज़्यादा बार इस्तेमाल
+Not changed for 3 years	3 साल से नहीं बदली
+Found in leaks	लीक में मिले
+Look for passwords that were found in leaks of other websites. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one go to the Have I Been Pwned service, which sends back hundreds of matches to compare here.	ऐसे पासवर्ड ढूँढें जो दूसरी वेबसाइटों के लीक में मिले थे। आपके पासवर्ड नहीं भेजे जाते: हर एक के बदले हुए रूप के सिर्फ़ पहले 5 अक्षर Have I Been Pwned सेवा को जाते हैं, जो यहाँ मिलाने के लिए सैकड़ों मिलते-जुलते जवाब वापस भेजती है।
+Looked for leaks while this file is open. Leaked passwords are known to attackers: change them first.	इस फ़ाइल के खुले रहते लीक देखे गए। लीक हुए पासवर्ड हमलावरों को पता होते हैं: इन्हें सबसे पहले बदलें।
+Look for leaks	लीक देखें
+Look again	फिर से देखें
+Found in leaks {0} times	लीक में {0} बार मिला
+Also used for 1 other login	1 और लॉगिन के लिए भी इस्तेमाल
+Also used for {0} other logins	{0} और लॉगिन के लिए भी इस्तेमाल
+Not changed since {0}	{0} से नहीं बदला
+Open website	वेबसाइट खोलें
+Change	बदलें
+KUDUPASS will look up your passwords in the Have I Been Pwned service, over the internet. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one. Go ahead?	KUDUPASS इंटरनेट पर Have I Been Pwned सेवा में आपके पासवर्ड देखेगा। आपके पासवर्ड नहीं भेजे जाते: हर एक के बदले हुए रूप के सिर्फ़ पहले 5 अक्षर। आगे बढ़ें?
+Couldn't reach the Have I Been Pwned service. Check your internet connection and try again.	Have I Been Pwned सेवा तक नहीं पहुँच सके। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।
+{0} ran into a problem it couldn't get past, and has to close.	{0} को ऐसी समस्या आई जिससे वह आगे नहीं बढ़ सका, और उसे बंद होना होगा।
+Show or hide	दिखाएँ या छिपाएँ
+Settings · KUDUPASS	सेटिंग्स · KUDUPASS
+Locking	लॉक होना
+Lock when the PC isn't used for	PC इस्तेमाल न होने पर इतने समय बाद लॉक करें
+1 minute	1 मिनट
+{0} minutes	{0} मिनट
+KUDUPASS also locks when Windows is locked (Windows key + L) and before the PC sleeps.	Windows लॉक होने पर (Windows कुंजी + L) और PC के स्लीप में जाने से पहले भी KUDUPASS लॉक हो जाता है।
+Take copied passwords off the clipboard after	कॉपी किए पासवर्ड इतने समय बाद क्लिपबोर्ड से हटाएँ
+{0} seconds	{0} सेकंड
+Copied passwords are also kept out of Windows' clipboard history and the clipboard shared with your other devices.	कॉपी किए पासवर्ड Windows के क्लिपबोर्ड इतिहास में और आपके दूसरे डिवाइसों के साथ बाँटे गए क्लिपबोर्ड में भी नहीं जाते।
+Unlock this file with my face, fingerprint or Windows PIN on this PC	इस PC पर यह फ़ाइल मेरे चेहरे, फ़िंगरप्रिंट या Windows PIN से खोलें
+Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.	ज़्यादा तेज़; दूसरे PC पर और इसे बदलने के बाद मास्टर पासवर्ड फिर भी चाहिए। Windows Hello जो कुंजी रखता है वह कभी इस PC से बाहर नहीं जाती।
+Master password and emergency sheet	मास्टर पासवर्ड और आपातकालीन शीट
+Change the master password…	मास्टर पासवर्ड बदलें…
+Print a new emergency sheet…	नई आपातकालीन शीट प्रिंट करें…
+The file is locked with the master password only (a key file can be added when changing it).	फ़ाइल सिर्फ़ मास्टर पासवर्ड से लॉक है (इसे बदलते समय कुंजी फ़ाइल जोड़ी जा सकती है)।
+Bring in and save out	लाना और बाहर सहेजना
+Save a copy for KeePass…	KeePass के लिए कॉपी सहेजें…
+Save as a CSV file…	CSV फ़ाइल के रूप में सहेजें…
+Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.	Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass या 1Password की सहेजी CSV फ़ाइल लाएँ। KeePass वाली कॉपी अपने अलग पासवर्ड से लॉक होती है; CSV फ़ाइल बिल्कुल लॉक नहीं होती।
+Spare copies	अतिरिक्त कॉपियाँ
+KUDUPASS keeps the last {0} versions of the file, locked like it, in a “{1}” folder next to it. {2} kept now.	KUDUPASS फ़ाइल के आखिरी {0} संस्करण, उसी की तरह लॉक करके, उसके पास “{1}” फ़ोल्डर में रखता है। अभी {2} रखे हैं।
+Go back to a spare copy…	किसी अतिरिक्त कॉपी पर वापस जाएँ…
+Open the folder	फ़ोल्डर खोलें
+The file: {0}	फ़ाइल: {0}
+Appearance	रूप
+Same as Windows	Windows जैसा
+Language	भाषा
+Updates	अपडेट
+Check for a new KUDUPASS version when it starts	शुरू होने पर KUDUPASS का नया संस्करण देखें
+Only asks GitHub for the latest version number. Nothing about you or your passwords is ever sent.	GitHub से सिर्फ़ नवीनतम संस्करण नंबर पूछता है। आपके या आपके पासवर्ड के बारे में कभी कुछ नहीं भेजा जाता।
+About KUDUPASS	KUDUPASS के बारे में
+Change the master password	मास्टर पासवर्ड बदलें
+The file and its spare copies are locked again with the new one: the old master password opens none of them. On your other PCs, KUDUPASS asks for the new one. The emergency sheet keeps working.	फ़ाइल और उसकी अतिरिक्त कॉपियाँ नए पासवर्ड से फिर लॉक की जाती हैं: पुराना मास्टर पासवर्ड इनमें से कोई नहीं खोलता। आपके दूसरे PC पर KUDUPASS नया पासवर्ड माँगेगा। आपातकालीन शीट काम करती रहेगी।
+Change it	बदलें
+Locking it again…	फिर से लॉक कर रहा है…
+The master password was changed.	मास्टर पासवर्ड बदल दिया गया।
+Make a new emergency key? The sheet you have now stops working, here and in the spare copies, so print the new one straight away.	नई आपातकालीन कुंजी बनाएँ? अभी वाली शीट यहाँ और अतिरिक्त कॉपियों में काम करना बंद कर देगी, इसलिए नई शीट तुरंत प्रिंट करें।
+New emergency sheet	नई आपातकालीन शीट
+Your new emergency sheet	आपकी नई आपातकालीन शीट
+Go back to a spare copy	किसी अतिरिक्त कॉपी पर वापस जाएँ
+Everything in the file becomes as it was then. The file as it is now is kept as a spare copy first, so this can be undone.	फ़ाइल में सब कुछ वैसा हो जाएगा जैसा तब था। अभी की फ़ाइल पहले एक अतिरिक्त कॉपी के रूप में रखी जाती है, इसलिए इसे पलटा जा सकता है।
+No spare copies yet. One is kept before saving, at most once an hour.	अभी कोई अतिरिक्त कॉपी नहीं। सहेजने से पहले एक रखी जाती है, घंटे में ज़्यादा से ज़्यादा एक बार।
+Go back to it	उस पर वापस जाएँ
+That copy is locked with an earlier master password. Open it on its own with that password.	वह कॉपी पहले वाले मास्टर पासवर्ड से लॉक है। उसे उसी पासवर्ड से अलग से खोलें।
+Done: the file is as it was then.	हो गया: फ़ाइल वैसी है जैसी तब थी।
+Bring in passwords	पासवर्ड लाएँ
+First save your passwords as a CSV file from the other app:	पहले दूसरे ऐप से अपने पासवर्ड CSV फ़ाइल के रूप में सहेजें:
+Chrome: Google Password Manager › Settings › Export passwords.	Chrome: Google Password Manager › Settings › Export passwords.
+Edge: Settings › Passwords › … › Export passwords.	Edge: Settings › Passwords › … › Export passwords.
+Firefox: Passwords › … › Export passwords.	Firefox: Passwords › … › Export passwords.
+Bitwarden: Tools › Export vault, as .csv.	Bitwarden: Tools › Export vault, .csv के रूप में।
+KeePass or KeePassXC: Database › Export to CSV.	KeePass या KeePassXC: Database › Export to CSV.
+That file isn't locked: anyone can read it. Delete it (and empty the Recycle Bin) once your passwords are in KUDUPASS.	वह फ़ाइल लॉक नहीं है: कोई भी उसे पढ़ सकता है। जब आपके पासवर्ड KUDUPASS में आ जाएँ, तो उसे हटा दें (और रीसायकल बिन खाली करें)।
+Choose the CSV file…	CSV फ़ाइल चुनें…
+Choose the CSV file	CSV फ़ाइल चुनें
+CSV files	CSV फ़ाइलें
+{0} items brought in.	{0} चीज़ें लाई गईं।
+{0} were already there.	{0} पहले से मौजूद थीं।
+Delete the CSV file now? It isn't locked, so anyone could read it. (It goes straight away, not to the Recycle Bin.)	CSV फ़ाइल अभी हटाएँ? यह लॉक नहीं है, इसलिए कोई भी इसे पढ़ सकता है। (यह सीधे चली जाती है, रीसायकल बिन में नहीं।)
+Couldn't delete it: {0}	इसे हटाया नहीं जा सका: {0}
+Password for the copy	कॉपी का पासवर्ड
+Password for the copy again	कॉपी का पासवर्ड फिर से
+Save a copy for KeePass	KeePass के लिए कॉपी सहेजें
+A .kdbx file that KeePass, KeePassXC and other apps open (logins, old passwords, sign-in codes and folders; cards go in as notes). It's locked with the password you choose here.	एक .kdbx फ़ाइल जिसे KeePass, KeePassXC और दूसरे ऐप खोलते हैं (लॉगिन, पुराने पासवर्ड, साइन-इन कोड और फ़ोल्डर; कार्ड टिप्पणियों के रूप में जाते हैं)। यह उस पासवर्ड से लॉक होती है जो आप यहाँ चुनते हैं।
+Save…	सहेजें…
+{0}.kdbx	{0}.kdbx
+KeePass files	KeePass फ़ाइलें
+Couldn't save it: {0}	इसे सहेजा नहीं जा सका: {0}
+A CSV file isn't locked: anyone who gets it can read every password in it. Only save one to bring your passwords into another app, then delete it. Go ahead?	CSV फ़ाइल लॉक नहीं होती: जिसे भी यह मिले वह इसका हर पासवर्ड पढ़ सकता है। इसे सिर्फ़ अपने पासवर्ड किसी और ऐप में ले जाने के लिए सहेजें, फिर हटा दें। आगे बढ़ें?
+Save as a CSV file	CSV फ़ाइल के रूप में सहेजें
+{0}.csv	{0}.csv
+Saved. Delete it once it's in the other app.	सहेज लिया। दूसरे ऐप में आ जाने के बाद इसे हटा दें।
+Version {0}	संस्करण {0}
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	लाइसेंस
+MIT · free and open source	MIT · मुफ़्त और ओपन सोर्स
+View	देखें
+Source code	सोर्स कोड
+Encryption	एन्क्रिप्शन
+XChaCha20-Poly1305 and Argon2id, by libsodium {0}	XChaCha20-Poly1305 और Argon2id, libsodium {0} द्वारा
+Third-party	तृतीय पक्ष
+Third-party notices	तृतीय पक्ष सूचनाएँ
+KUDUPASS has no account and no server. Your password file stays where you keep it, and nothing about you or your passwords is ever sent anywhere.	KUDUPASS का कोई खाता और कोई सर्वर नहीं है। आपकी पासवर्ड फ़ाइल वहीं रहती है जहाँ आप उसे रखते हैं, और आपके या आपके पासवर्ड के बारे में कभी कुछ कहीं नहीं भेजा जाता।
+Check for updates	अपडेट देखें
+Couldn't find any published version yet.	अभी तक कोई प्रकाशित संस्करण नहीं मिला।
+KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} उपलब्ध है। डाउनलोड पेज खोलें?
+You have the latest version.	आपके पास नवीनतम संस्करण है।
+Couldn't check for updates. Check your internet connection and try again.	अपडेट नहीं देखे जा सके। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।

@@ -1,0 +1,17 @@
+# Shared code copied from https://github.com/azeembukhariprivate/kudu-common by its sync.py.
+commit 6e3a2513e96a41df2f20c374b2cb99f0ffe02619
+folder src/KUDUPASS
+- Views/Dialogs.cs
+- Views/LangUi.cs
+- Views/SafetyNet.cs
+- Views/Screenshots.cs
+- Core/Admin.cs
+- Core/AppInfo.cs
+- Core/Args.cs
+- Core/Lang.cs
+- Core/LangCommon.cs
+- Core/ThemeManager.cs
+- Core/Unelevated.cs
+- Core/UpdateChecker.cs
+- Controls/Glyph.cs
+- Controls/Ui.cs

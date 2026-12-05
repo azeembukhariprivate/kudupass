@@ -1,0 +1,313 @@
+KUDUPASS can't start: its encryption part (libsodium) couldn't be loaded.\n\n{0}	KUDUPASS தொடங்க முடியவில்லை: அதன் மறையாக்கப் பகுதி (libsodium) ஏற்றப்படவில்லை.\n\n{0}
+Something went wrong:	ஏதோ தவறு நடந்தது:
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+This file doesn't have the columns of a passwords file (such as name, url, username and password).	இந்தக் கோப்பில் கடவுச்சொல் கோப்பின் நெடுவரிசைகள் (name, url, username, password போன்றவை) இல்லை.
+Very weak	மிகவும் பலவீனம்
+Weak	பலவீனம்
+Fair	பரவாயில்லை
+Strong	வலுவானது
+Very strong	மிகவும் வலுவானது
+The master password needs at least 10 characters.	முதன்மைக் கடவுச்சொல்லுக்குக் குறைந்தது 10 எழுத்துகள் வேண்டும்.
+That master password would be too easy to guess. Four or more random words make a strong one that's easy to remember.	அந்த முதன்மைக் கடவுச்சொல்லை ஊகிப்பது மிக எளிது. நான்கு அல்லது அதற்கு மேற்பட்ட சீரற்ற சொற்கள் நினைவில் வைக்க எளிதான வலுவான ஒன்றை உருவாக்கும்.
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+An empty file can't be a key file.	காலியான கோப்பு சாவிக் கோப்பாக இருக்க முடியாது.
+This isn't a KUDUPASS password file.	இது KUDUPASS கடவுச்சொல் கோப்பு அல்ல.
+This file was made by a newer KUDUPASS. Update KUDUPASS to open it.	இந்தக் கோப்பு புதிய KUDUPASS-ஆல் உருவாக்கப்பட்டது. இதைத் திறக்க KUDUPASS-ஐப் புதுப்பிக்கவும்.
+This password file is damaged.	இந்தக் கடவுச்சொல் கோப்பு சேதமடைந்துள்ளது.
+This file also needs its key file.	இந்தக் கோப்புக்கு அதன் சாவிக் கோப்பும் வேண்டும்.
+That isn't the master password, or not the right key file.	அது முதன்மைக் கடவுச்சொல் அல்ல, அல்லது சரியான சாவிக் கோப்பு அல்ல.
+That isn't the master password.	அது முதன்மைக் கடவுச்சொல் அல்ல.
+The master password was changed. Type it in.	முதன்மைக் கடவுச்சொல் மாற்றப்பட்டது. அதைத் தட்டச்சு செய்யவும்.
+That emergency key doesn't open this file.	அந்த அவசரச் சாவி இந்தக் கோப்பைத் திறக்கவில்லை.
+This password file is damaged or was changed by something other than KUDUPASS. Use a spare copy.	இந்தக் கடவுச்சொல் கோப்பு சேதமடைந்துள்ளது அல்லது KUDUPASS அல்லாத ஏதோ ஒன்று அதை மாற்றியுள்ளது. ஒரு உதிரி நகலைப் பயன்படுத்தவும்.
+This password file is damaged. Use a spare copy.	இந்தக் கடவுச்சொல் கோப்பு சேதமடைந்துள்ளது. ஒரு உதிரி நகலைப் பயன்படுத்தவும்.
+There's already a file with that name.	அந்தப் பெயரில் ஏற்கெனவே ஒரு கோப்பு உள்ளது.
+Choose a new master password first.	முதலில் புதிய முதன்மைக் கடவுச்சொல்லைத் தேர்ந்தெடுக்கவும்.
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Save	சேமி
+Cancel	ரத்துசெய்
+If you ever forget the master password, this key opens the file instead. Nobody else has it, not even KUDUPASS: print it or write it down now and keep it somewhere safe, like with your passport.	முதன்மைக் கடவுச்சொல்லை எப்போதாவது மறந்தால், இந்தச் சாவி அதற்குப் பதிலாகக் கோப்பைத் திறக்கும். வேறு யாரிடமும் இது இல்லை, KUDUPASS-இடம் கூட இல்லை: இப்போதே இதை அச்சிடுங்கள் அல்லது எழுதி வையுங்கள், உங்கள் கடவுச்சீட்டுடன் போல பாதுகாப்பான இடத்தில் வையுங்கள்.
+For the password file: {0}	கடவுச்சொல் கோப்புக்கு: {0}
+Anyone with this key and your password file can open it, so keep it out of sight. Don't save it in a file on this PC or take a photo of it.	இந்தச் சாவியும் உங்கள் கடவுச்சொல் கோப்பும் உள்ள எவரும் அதைத் திறக்கலாம், எனவே இதை யார் கண்ணிலும் படாமல் வையுங்கள். இந்த PC-யில் ஒரு கோப்பாகச் சேமிக்கவோ இதைப் புகைப்படம் எடுக்கவோ வேண்டாம்.
+Print the sheet	தாளை அச்சிடு
+I've printed it or written it down, and kept it somewhere safe	இதை அச்சிட்டேன் அல்லது எழுதி வைத்தேன், பாதுகாப்பான இடத்தில் வைத்தேன்
+Continue	தொடர்
+KUDUPASS emergency sheet	KUDUPASS அவசரத் தாள்
+Made on {0}	{0} அன்று உருவாக்கப்பட்டது
+If you forget your master password	உங்கள் முதன்மைக் கடவுச்சொல்லை மறந்தால்
+Open KUDUPASS, choose “Forgot it? Use the emergency sheet”, and type the key above. Then choose a new master password.	KUDUPASS-ஐத் திறந்து, “மறந்துவிட்டீர்களா? அவசரத் தாளைப் பயன்படுத்துங்கள்” என்பதைத் தேர்ந்தெடுத்து, மேலே உள்ள சாவியைத் தட்டச்சு செய்யுங்கள். பிறகு புதிய முதன்மைக் கடவுச்சொல்லைத் தேர்ந்தெடுங்கள்.
+Keep this sheet safe	இந்தத் தாளைப் பாதுகாப்பாக வையுங்கள்
+Anyone with this sheet and your password file can open it. Keep it somewhere safe and private, like with your passport. Making a new sheet in KUDUPASS's Settings stops this one working.	இந்தத் தாளும் உங்கள் கடவுச்சொல் கோப்பும் உள்ள எவரும் அதைத் திறக்கலாம். உங்கள் கடவுச்சீட்டுடன் போல பாதுகாப்பான, தனிப்பட்ட இடத்தில் வையுங்கள். KUDUPASS அமைப்புகளில் புதிய தாளை உருவாக்கினால் இந்தத் தாள் வேலை செய்யாது.
+card	அட்டை
+note	குறிப்பு
+login	உள்நுழைவு
+New {0}	புதிய {0}
+Change {0}	{0} மாற்று
+Name (such as the website's name)	பெயர் (இணையதளத்தின் பெயர் போல)
+Name	பெயர்
+User name or email	பயனர் பெயர் அல்லது மின்னஞ்சல்
+Password	கடவுச்சொல்
+Strength: {0}	வலிமை: {0}
+Make a strong password	வலுவான கடவுச்சொல்லை உருவாக்கு
+Website	இணையதளம்
+Sign-in code key (optional)	உள்நுழைவுக் குறியீட்டுச் சாவி (விருப்பம்)
+For two-step sign-in: the setup key the website shows (or its otpauth:// link) when you choose an authenticator app. KUDUPASS then shows the 6-digit codes.	இரண்டு-படி உள்நுழைவுக்கு: அங்கீகரிப்புச் செயலியைத் தேர்ந்தெடுக்கும்போது இணையதளம் காட்டும் அமைவுச் சாவி (அல்லது அதன் otpauth:// இணைப்பு). பிறகு KUDUPASS 6 இலக்கக் குறியீடுகளைக் காட்டும்.
+Name on card	அட்டையிலுள்ள பெயர்
+Card number	அட்டை எண்
+Expires (MM/YY)	காலாவதி (MM/YY)
+Security code	பாதுகாப்புக் குறியீடு
+PIN	PIN
+Note	குறிப்பு
+Notes	குறிப்புகள்
+Folder (optional)	கோப்புறை (விருப்பம்)
+Favourite (shown first)	பிடித்தது (முதலில் காட்டப்படும்)
+That sign-in code key isn't one KUDUPASS can read. Copy the setup key the website shows, or leave it empty.	அந்த உள்நுழைவுக் குறியீட்டுச் சாவியை KUDUPASS-ஆல் படிக்க முடியாது. இணையதளம் காட்டும் அமைவுச் சாவியை நகலெடுங்கள், அல்லது காலியாக விடுங்கள்.
+Give it a name first.	முதலில் இதற்கு ஒரு பெயர் கொடுங்கள்.
+Password maker	கடவுச்சொல் உருவாக்கி
+Make another	இன்னொன்று உருவாக்கு
+Copied. It's taken off the clipboard in {0} seconds.	நகலெடுக்கப்பட்டது. {0} விநாடிகளில் இது கிளிப்போர்டிலிருந்து நீக்கப்படும்.
+Copy	நகலெடு
+Letters, numbers and symbols	எழுத்துகள், எண்கள், குறியீடுகள்
+Words (easy to type)	சொற்கள் (தட்டச்சு செய்ய எளிது)
+Length	நீளம்
+Small letters (a-z)	சிற்றெழுத்துகள் (a-z)
+Capital letters (A-Z)	பேரெழுத்துகள் (A-Z)
+Numbers (0-9)	எண்கள் (0-9)
+Symbols (!@#…)	குறியீடுகள் (!@#…)
+Leave out look-alikes (l, I, 1, O, 0)	ஒன்றுபோல் தெரிபவற்றை விடு (l, I, 1, O, 0)
+Words	சொற்கள்
+Capital first letters	முதல் எழுத்துகள் பேரெழுத்தில்
+Add a number	ஒரு எண்ணைச் சேர்
+Close	மூடு
+Use this	இதைப் பயன்படுத்து
+Windows Hello isn't set up on this PC. Set it up in Windows' Settings › Accounts › Sign-in options.	இந்த PC-யில் Windows Hello அமைக்கப்படவில்லை. Windows-இன் Settings › Accounts › Sign-in options-இல் அதை அமையுங்கள்.
+Windows Hello didn't confirm it was you.	அது நீங்கள்தான் என்று Windows Hello உறுதிப்படுத்தவில்லை.
+Windows Hello was cancelled.	Windows Hello ரத்து செய்யப்பட்டது.
+Windows Hello didn't work: {0}	Windows Hello வேலை செய்யவில்லை: {0}
+Search	தேடு
+Search (Ctrl+F)	தேடு (Ctrl+F)
+New	புதியது
+Login	உள்நுழைவு
+Bring in passwords from another app…	வேறொரு செயலியிலிருந்து கடவுச்சொற்களைக் கொண்டு வா…
+All items	எல்லா உருப்படிகளும்
+Favourites	பிடித்தவை
+Logins	உள்நுழைவுகள்
+Cards	அட்டைகள்
+Password check	கடவுச்சொல் சோதனை
+Deleted	நீக்கப்பட்டவை
+Folders	கோப்புறைகள்
+(no name)	(பெயர் இல்லை)
+Items moved to Deleted stay here for 30 days.	நீக்கப்பட்டவைக்கு நகர்த்தியவை 30 நாட்கள் இங்கே இருக்கும்.
+Nothing matches.	எதுவும் பொருந்தவில்லை.
+No passwords yet	இன்னும் கடவுச்சொற்கள் இல்லை
+Add your first login with New, or bring in the passwords you have in your browser or another password app.	"புதியது" மூலம் உங்கள் முதல் உள்நுழைவைச் சேருங்கள், அல்லது உங்கள் உலாவியிலோ வேறொரு கடவுச்சொல் செயலியிலோ உள்ள கடவுச்சொற்களைக் கொண்டு வாருங்கள்.
+New login	புதிய உள்நுழைவு
+Bring in passwords…	கடவுச்சொற்களைக் கொண்டு வா…
+Take off Favourites	பிடித்தவையிலிருந்து நீக்கு
+Add to Favourites	பிடித்தவையில் சேர்
+User name	பயனர் பெயர்
+Sign-in code	உள்நுழைவுக் குறியீடு
+The sign-in code key isn't one KUDUPASS can read.	உள்நுழைவுக் குறியீட்டுச் சாவியை KUDUPASS-ஆல் படிக்க முடியாது.
+Expires	காலாவதி
+Folder	கோப்புறை
+Used until {0}	{0} வரை பயன்படுத்தப்பட்டது
+Old passwords ({0})	பழைய கடவுச்சொற்கள் ({0})
+Made {0} · changed {1}	உருவாக்கியது {0} · மாற்றியது {1}
+Edit	திருத்து
+Type it in	தட்டச்சு செய்
+Goes back to the window you were in, and types the user name, Tab, the password and Enter	நீங்கள் இருந்த சாளரத்துக்குத் திரும்பிச் சென்று, பயனர் பெயர், Tab, கடவுச்சொல், Enter ஆகியவற்றைத் தட்டச்சு செய்யும்
+Move to Deleted	நீக்கப்பட்டவைக்கு நகர்த்து
+Put back	திரும்ப வை
+Put back.	திரும்ப வைக்கப்பட்டது.
+Delete for good	நிரந்தரமாக நீக்கு
+Delete “{0}” for good? This can't be undone.	“{0}”-ஐ நிரந்தரமாக நீக்கவா? இதைத் திரும்பப் பெற முடியாது.
+In Deleted since {0}. It goes for good after 30 days.	{0} முதல் நீக்கப்பட்டவையில். 30 நாட்களுக்குப் பிறகு நிரந்தரமாகப் போய்விடும்.
+Hide	மறை
+Show	காட்டு
+Saved.	சேமிக்கப்பட்டது.
+Moved to Deleted. It can be put back for 30 days.	நீக்கப்பட்டவைக்கு நகர்த்தப்பட்டது. 30 நாட்கள் வரை திரும்ப வைக்கலாம்.
+There was no other window to type into. Click in the login box of the other window first, then come back and try again.	தட்டச்சு செய்ய வேறு சாளரம் இல்லை. முதலில் மற்ற சாளரத்தின் உள்நுழைவுப் பெட்டியில் கிளிக் செய்து, பிறகு திரும்பி வந்து மீண்டும் முயலுங்கள்.
+Typed into “{0}”.	“{0}”-இல் தட்டச்சு செய்யப்பட்டது.
+Your passwords, locked on your own PC	உங்கள் கடவுச்சொற்கள், உங்கள் சொந்த PC-யில் பூட்டப்பட்டு
+KUDUPASS keeps your passwords, sign-in codes, cards and notes in one file, locked with a master password only you know. No account, no server: nothing is ever sent anywhere.	KUDUPASS உங்கள் கடவுச்சொற்கள், உள்நுழைவுக் குறியீடுகள், அட்டைகள், குறிப்புகளை ஒரே கோப்பில், உங்களுக்கு மட்டுமே தெரிந்த முதன்மைக் கடவுச்சொல்லால் பூட்டி வைக்கிறது. கணக்கு இல்லை, சேவையகம் இல்லை: எதுவும் எங்கும் அனுப்பப்படுவதில்லை.
+Locked with the strongest kind of encryption there is today, safe even against future quantum computers	இன்று இருப்பதிலேயே வலுவான மறையாக்கத்தால் பூட்டப்பட்டது, எதிர்கால குவாண்டம் கணினிகளுக்கு எதிராகக் கூடப் பாதுகாப்பானது
+Keep the file in your OneDrive folder to have it on all your PCs	எல்லா PC-களிலும் கிடைக்க, கோப்பை உங்கள் OneDrive கோப்புறையில் வையுங்கள்
+Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass	Chrome, Edge, Firefox, Bitwarden அல்லது KeePass-இலிருந்து கடவுச்சொற்களைக் கொண்டு வாருங்கள்
+Locks itself when you leave the PC	நீங்கள் PC-ஐ விட்டுச் செல்லும்போது தானே பூட்டிக்கொள்ளும்
+Make a new password file	புதிய கடவுச்சொல் கோப்பை உருவாக்கு
+Open a password file…	கடவுச்சொல் கோப்பைத் திற…
+Open a password file	கடவுச்சொல் கோப்பைத் திற
+KUDUPASS password files|*{0}	KUDUPASS கடவுச்சொல் கோப்புகள்|*{0}
+Couldn't open {0}: {1}	{0}-ஐத் திறக்க முடியவில்லை: {1}
+Master password	முதன்மைக் கடவுச்சொல்
+No key file chosen	சாவிக் கோப்பு தேர்ந்தெடுக்கப்படவில்லை
+Key file	சாவிக் கோப்பு
+Choose the key file…	சாவிக் கோப்பைத் தேர்ந்தெடு…
+Choose the key file	சாவிக் கோப்பைத் தேர்ந்தெடு
+Unlock	திற
+Windows Hello	Windows Hello
+Forgot it? Use the emergency sheet	மறந்துவிட்டீர்களா? அவசரத் தாளைப் பயன்படுத்துங்கள்
+Open another password file…	வேறொரு கடவுச்சொல் கோப்பைத் திற…
+Open {0}	{0}-ஐத் திற
+Choose the key file too.	சாவிக் கோப்பையும் தேர்ந்தெடுங்கள்.
+Unlocking…	திறக்கிறது…
+A new password file	புதிய கடவுச்சொல் கோப்பு
+Your passwords are kept in this one file, locked. To have them on all your PCs, keep it in your OneDrive folder (or another folder that's kept in step).	உங்கள் கடவுச்சொற்கள் இந்த ஒரே கோப்பில் பூட்டி வைக்கப்படுகின்றன. எல்லா PC-களிலும் கிடைக்க, இதை உங்கள் OneDrive கோப்புறையில் (அல்லது ஒத்திசைக்கப்படும் வேறொரு கோப்புறையில்) வையுங்கள்.
+Where to keep it	எங்கே வைப்பது
+Change…	மாற்று…
+Where to keep the password file	கடவுச்சொல் கோப்பை எங்கே வைப்பது
+Make the password file	கடவுச்சொல் கோப்பை உருவாக்கு
+Back	பின்செல்
+There's already a file with that name. Choose another place or name.	அந்தப் பெயரில் ஏற்கெனவே ஒரு கோப்பு உள்ளது. வேறு இடம் அல்லது பெயரைத் தேர்ந்தெடுங்கள்.
+Locking the new file…	புதிய கோப்பைப் பூட்டுகிறது…
+Your emergency sheet	உங்கள் அவசரத் தாள்
+Couldn't make the file: {0}	கோப்பை உருவாக்க முடியவில்லை: {0}
+Open with the emergency sheet	அவசரத் தாள் மூலம் திற
+Type the key from the emergency sheet you printed when you made {0}. Upper or lower case, with or without the dashes.	{0}-ஐ உருவாக்கியபோது அச்சிட்ட அவசரத் தாளிலுள்ள சாவியைத் தட்டச்சு செய்யுங்கள். பேரெழுத்து அல்லது சிற்றெழுத்து, கோடுகளுடன் அல்லது இல்லாமல்.
+Open	திற
+That isn't a whole emergency key, or a letter is mistyped. Check it against the sheet.	அது முழுமையான அவசரச் சாவி அல்ல, அல்லது ஓர் எழுத்து தவறாகத் தட்டச்சானது. தாளுடன் ஒப்பிட்டுப் பாருங்கள்.
+Choose a new master password	புதிய முதன்மைக் கடவுச்சொல்லைத் தேர்ந்தெடுங்கள்
+The emergency sheet opened the file. Choose a new master password for it now; the emergency sheet keeps working.	அவசரத் தாள் கோப்பைத் திறந்தது. இப்போது அதற்குப் புதிய முதன்மைக் கடவுச்சொல்லைத் தேர்ந்தெடுங்கள்; அவசரத் தாள் தொடர்ந்து வேலை செய்யும்.
+Save the new master password	புதிய முதன்மைக் கடவுச்சொல்லைச் சேமி
+Couldn't save the password file: {0}	கடவுச்சொல் கோப்பைச் சேமிக்க முடியவில்லை: {0}
+KUDUPASS	KUDUPASS
+Lock	பூட்டு
+Settings	அமைப்புகள்
+About	பற்றி
+KUDUPASS {0} is available	KUDUPASS {0} கிடைக்கிறது
+The password file was changed on another PC with another master password, so your changes were saved next to it, as {0}. Open that file there, or open the other one with its new master password.	கடவுச்சொல் கோப்பு வேறொரு PC-யில் வேறு முதன்மைக் கடவுச்சொல்லுடன் மாற்றப்பட்டது, எனவே உங்கள் மாற்றங்கள் அதன் அருகில் {0} என்ற பெயரில் சேமிக்கப்பட்டன. அந்தக் கோப்பை அங்கே திறங்கள், அல்லது மற்றதை அதன் புதிய முதன்மைக் கடவுச்சொல்லால் திறங்கள்.
+The master password of this file was changed on another PC. KUDUPASS locks now: open it with the new master password.	இந்தக் கோப்பின் முதன்மைக் கடவுச்சொல் வேறொரு PC-யில் மாற்றப்பட்டது. KUDUPASS இப்போது பூட்டுகிறது: புதிய முதன்மைக் கடவுச்சொல்லால் திறங்கள்.
+Copied.	நகலெடுக்கப்பட்டது.
+The clipboard is busy. Try again.	கிளிப்போர்டு பயன்பாட்டில் உள்ளது. மீண்டும் முயற்சிக்கவும்.
+Master password again	முதன்மைக் கடவுச்சொல் மீண்டும்
+Also need a key file to open it (for extra safety)	திறக்க ஒரு சாவிக் கோப்பும் தேவை (கூடுதல் பாதுகாப்புக்கு)
+Type it again	மீண்டும் தட்டச்சு செய்
+Make one for me (five random words)	எனக்காக ஒன்று உருவாக்கு (ஐந்து சீரற்ற சொற்கள்)
+It's the one password to remember, and it can't be looked up anywhere: not even KUDUPASS can open the file without it (or the emergency sheet). Four or more random words are strong and easy to remember.	நினைவில் வைக்க வேண்டிய ஒரே கடவுச்சொல் இது, இதை எங்கும் தேடிக் கண்டுபிடிக்க முடியாது: இது (அல்லது அவசரத் தாள்) இல்லாமல் KUDUPASS-ஆல் கூடக் கோப்பைத் திறக்க முடியாது. நான்கு அல்லது அதற்கு மேற்பட்ட சீரற்ற சொற்கள் வலுவானவை, நினைவில் வைக்க எளிதானவை.
+Choose a file…	ஒரு கோப்பைத் தேர்ந்தெடு…
+Make a new key file…	புதிய சாவிக் கோப்பை உருவாக்கு…
+A key file is any file that never changes, such as one on a USB stick. Without it the file can't be opened, so keep a copy of it somewhere safe.	ஒருபோதும் மாறாத எந்தக் கோப்பும் சாவிக் கோப்பாகலாம், USB ஸ்டிக்கில் உள்ளது போல. அது இல்லாமல் கோப்பைத் திறக்க முடியாது, எனவே அதன் ஒரு நகலைப் பாதுகாப்பான இடத்தில் வையுங்கள்.
+At least {0} characters.	குறைந்தது {0} எழுத்துகள்.
+A password file can't be its own key file: it changes each time it's saved. Choose a file that never changes.	ஒரு கடவுச்சொல் கோப்பு தனக்குத் தானே சாவிக் கோப்பாக இருக்க முடியாது: ஒவ்வொரு முறை சேமிக்கும்போதும் அது மாறும். ஒருபோதும் மாறாத ஒரு கோப்பைத் தேர்ந்தெடுங்கள்.
+Make a new key file	புதிய சாவிக் கோப்பை உருவாக்கு
+KUDUPASS key.key	KUDUPASS key.key
+Key files	சாவிக் கோப்புகள்
+The two passwords aren't the same.	இரண்டு கடவுச்சொற்களும் ஒன்றாக இல்லை.
+Choose the key file, or untick it.	சாவிக் கோப்பைத் தேர்ந்தெடுங்கள், அல்லது டிக்கை நீக்குங்கள்.
+Couldn't read the key file: {0}	சாவிக் கோப்பைப் படிக்க முடியவில்லை: {0}
+All {0} passwords look fine.	எல்லா {0} கடவுச்சொற்களும் சரியாகத் தெரிகின்றன.
+{0} of {1} passwords could be better. Change them on the website first, then here.	{1}-இல் {0} கடவுச்சொற்கள் இன்னும் சிறப்பாக இருக்கலாம். முதலில் இணையதளத்தில் மாற்றுங்கள், பிறகு இங்கே.
+Used more than once	ஒன்றுக்கு மேற்பட்ட முறை பயன்படுத்தப்பட்டது
+Not changed for 3 years	3 வருடங்களாக மாற்றப்படவில்லை
+Found in leaks	கசிவுகளில் கண்டறியப்பட்டது
+Look for passwords that were found in leaks of other websites. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one go to the Have I Been Pwned service, which sends back hundreds of matches to compare here.	வேறு இணையதளங்களின் கசிவுகளில் கண்டறியப்பட்ட கடவுச்சொற்களைத் தேடுங்கள். உங்கள் கடவுச்சொற்கள் அனுப்பப்படுவதில்லை: ஒவ்வொன்றின் குழப்பப்பட்ட வடிவத்தின் முதல் 5 எழுத்துகள் மட்டுமே Have I Been Pwned சேவைக்குச் செல்கின்றன, அது இங்கே ஒப்பிட நூற்றுக்கணக்கான பொருத்தங்களைத் திருப்பி அனுப்புகிறது.
+Looked for leaks while this file is open. Leaked passwords are known to attackers: change them first.	இந்தக் கோப்பு திறந்திருக்கும்போது கசிவுகள் தேடப்பட்டன. கசிந்த கடவுச்சொற்கள் தாக்குபவர்களுக்குத் தெரியும்: அவற்றை முதலில் மாற்றுங்கள்.
+Look for leaks	கசிவுகளைத் தேடு
+Look again	மீண்டும் தேடு
+Found in leaks {0} times	கசிவுகளில் {0} முறை கண்டறியப்பட்டது
+Also used for 1 other login	மேலும் 1 உள்நுழைவுக்கும் பயன்படுத்தப்படுகிறது
+Also used for {0} other logins	மேலும் {0} உள்நுழைவுகளுக்கும் பயன்படுத்தப்படுகிறது
+Not changed since {0}	{0} முதல் மாற்றப்படவில்லை
+Open website	இணையதளத்தைத் திற
+Change	மாற்று
+KUDUPASS will look up your passwords in the Have I Been Pwned service, over the internet. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one. Go ahead?	KUDUPASS உங்கள் கடவுச்சொற்களை இணையம் வழியாக Have I Been Pwned சேவையில் தேடும். உங்கள் கடவுச்சொற்கள் அனுப்பப்படுவதில்லை: ஒவ்வொன்றின் குழப்பப்பட்ட வடிவத்தின் முதல் 5 எழுத்துகள் மட்டுமே. தொடரவா?
+Couldn't reach the Have I Been Pwned service. Check your internet connection and try again.	Have I Been Pwned சேவையை அடைய முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலுங்கள்.
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+Show or hide	காட்டு அல்லது மறை
+Settings · KUDUPASS	அமைப்புகள் · KUDUPASS
+Locking	பூட்டுதல்
+Lock when the PC isn't used for	PC பயன்படுத்தப்படாதபோது இவ்வளவு நேரத்துக்குப் பின் பூட்டு
+1 minute	1 நிமிடம்
+{0} minutes	{0} நிமிடங்கள்
+KUDUPASS also locks when Windows is locked (Windows key + L) and before the PC sleeps.	Windows பூட்டப்படும்போதும் (Windows விசை + L) PC உறங்குவதற்கு முன்பும் KUDUPASS பூட்டிக்கொள்ளும்.
+Take copied passwords off the clipboard after	நகலெடுத்த கடவுச்சொற்களை இவ்வளவு நேரத்துக்குப் பின் கிளிப்போர்டிலிருந்து நீக்கு
+{0} seconds	{0} வினாடிகள்
+Copied passwords are also kept out of Windows' clipboard history and the clipboard shared with your other devices.	நகலெடுத்த கடவுச்சொற்கள் Windows-இன் கிளிப்போர்டு வரலாற்றிலும் உங்கள் மற்ற சாதனங்களுடன் பகிரப்படும் கிளிப்போர்டிலும் சேராது.
+Unlock this file with my face, fingerprint or Windows PIN on this PC	இந்த PC-யில் என் முகம், கைரேகை அல்லது Windows PIN மூலம் இந்தக் கோப்பைத் திற
+Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.	விரைவானது; மற்ற PC-களிலும் மாற்றிய பிறகும் முதன்மைக் கடவுச்சொல் இன்னும் தேவை. Windows Hello வைத்திருக்கும் சாவி ஒருபோதும் இந்த PC-ஐ விட்டு வெளியேறாது.
+Master password and emergency sheet	முதன்மைக் கடவுச்சொல்லும் அவசரத் தாளும்
+Change the master password…	முதன்மைக் கடவுச்சொல்லை மாற்று…
+Print a new emergency sheet…	புதிய அவசரத் தாளை அச்சிடு…
+The file is locked with the master password only (a key file can be added when changing it).	கோப்பு முதன்மைக் கடவுச்சொல்லால் மட்டுமே பூட்டப்பட்டுள்ளது (அதை மாற்றும்போது சாவிக் கோப்பைச் சேர்க்கலாம்).
+Bring in and save out	கொண்டு வருதலும் வெளியே சேமித்தலும்
+Save a copy for KeePass…	KeePass-க்கு ஒரு நகலைச் சேமி…
+Save as a CSV file…	CSV கோப்பாகச் சேமி…
+Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.	Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass அல்லது 1Password சேமித்த CSV கோப்பைக் கொண்டு வாருங்கள். KeePass-க்கான நகல் அதற்கென ஒரு கடவுச்சொல்லால் பூட்டப்படும்; CSV கோப்பு பூட்டப்படுவதே இல்லை.
+Spare copies	உதிரி நகல்கள்
+KUDUPASS keeps the last {0} versions of the file, locked like it, in a “{1}” folder next to it. {2} kept now.	KUDUPASS கோப்பின் கடைசி {0} பதிப்புகளை, அதைப் போலவே பூட்டி, அதன் அருகில் “{1}” கோப்புறையில் வைக்கிறது. இப்போது {2} உள்ளன.
+Go back to a spare copy…	ஒரு உதிரி நகலுக்குத் திரும்பு…
+Open the folder	கோப்புறையைத் திற
+The file: {0}	கோப்பு: {0}
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+Updates	புதுப்பிப்புகள்
+Check for a new KUDUPASS version when it starts	தொடங்கும்போது KUDUPASS-இன் புதிய பதிப்பு உள்ளதா எனப் பார்
+Only asks GitHub for the latest version number. Nothing about you or your passwords is ever sent.	GitHub-இடம் சமீபத்திய பதிப்பு எண்ணை மட்டுமே கேட்கும். உங்களைப் பற்றியோ உங்கள் கடவுச்சொற்களைப் பற்றியோ எதுவும் ஒருபோதும் அனுப்பப்படாது.
+About KUDUPASS	KUDUPASS பற்றி
+Change the master password	முதன்மைக் கடவுச்சொல்லை மாற்று
+The file and its spare copies are locked again with the new one: the old master password opens none of them. On your other PCs, KUDUPASS asks for the new one. The emergency sheet keeps working.	கோப்பும் அதன் உதிரி நகல்களும் புதியதால் மீண்டும் பூட்டப்படும்: பழைய முதன்மைக் கடவுச்சொல் அவற்றில் எதையும் திறக்காது. உங்கள் மற்ற PC-களில் KUDUPASS புதியதைக் கேட்கும். அவசரத் தாள் தொடர்ந்து வேலை செய்யும்.
+Change it	மாற்று
+Locking it again…	மீண்டும் பூட்டுகிறது…
+The master password was changed.	முதன்மைக் கடவுச்சொல் மாற்றப்பட்டது.
+Make a new emergency key? The sheet you have now stops working, here and in the spare copies, so print the new one straight away.	புதிய அவசரச் சாவியை உருவாக்கவா? இப்போதுள்ள தாள், இங்கேயும் உதிரி நகல்களிலும், வேலை செய்யாது, எனவே புதியதை உடனே அச்சிடுங்கள்.
+New emergency sheet	புதிய அவசரத் தாள்
+Your new emergency sheet	உங்கள் புதிய அவசரத் தாள்
+Go back to a spare copy	ஒரு உதிரி நகலுக்குத் திரும்பு
+Everything in the file becomes as it was then. The file as it is now is kept as a spare copy first, so this can be undone.	கோப்பிலுள்ள அனைத்தும் அப்போது இருந்தது போல ஆகும். இப்போதுள்ள கோப்பு முதலில் ஒரு உதிரி நகலாக வைக்கப்படும், எனவே இதைத் திரும்பப் பெறலாம்.
+No spare copies yet. One is kept before saving, at most once an hour.	இன்னும் உதிரி நகல்கள் இல்லை. சேமிப்பதற்கு முன் ஒன்று வைக்கப்படும், மணிக்கு ஒருமுறைக்கு மேல் இல்லை.
+Go back to it	அதற்குத் திரும்பு
+That copy is locked with an earlier master password. Open it on its own with that password.	அந்த நகல் முந்தைய முதன்மைக் கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது. அந்தக் கடவுச்சொல்லால் அதைத் தனியாகத் திறங்கள்.
+Done: the file is as it was then.	முடிந்தது: கோப்பு அப்போது இருந்தது போல உள்ளது.
+Bring in passwords	கடவுச்சொற்களைக் கொண்டு வா
+First save your passwords as a CSV file from the other app:	முதலில் மற்ற செயலியிலிருந்து உங்கள் கடவுச்சொற்களை CSV கோப்பாகச் சேமியுங்கள்:
+Chrome: Google Password Manager › Settings › Export passwords.	Chrome: Google Password Manager › Settings › Export passwords.
+Edge: Settings › Passwords › … › Export passwords.	Edge: Settings › Passwords › … › Export passwords.
+Firefox: Passwords › … › Export passwords.	Firefox: Passwords › … › Export passwords.
+Bitwarden: Tools › Export vault, as .csv.	Bitwarden: Tools › Export vault, .csv ஆக.
+KeePass or KeePassXC: Database › Export to CSV.	KeePass அல்லது KeePassXC: Database › Export to CSV.
+That file isn't locked: anyone can read it. Delete it (and empty the Recycle Bin) once your passwords are in KUDUPASS.	அந்தக் கோப்பு பூட்டப்படவில்லை: யார் வேண்டுமானாலும் படிக்கலாம். உங்கள் கடவுச்சொற்கள் KUDUPASS-இல் வந்தவுடன் அதை நீக்குங்கள் (மறுசுழற்சித் தொட்டியையும் காலி செய்யுங்கள்).
+Choose the CSV file…	CSV கோப்பைத் தேர்ந்தெடு…
+Choose the CSV file	CSV கோப்பைத் தேர்ந்தெடு
+CSV files	CSV கோப்புகள்
+{0} items brought in.	{0} உருப்படிகள் கொண்டு வரப்பட்டன.
+{0} were already there.	{0} ஏற்கெனவே இருந்தன.
+Delete the CSV file now? It isn't locked, so anyone could read it. (It goes straight away, not to the Recycle Bin.)	CSV கோப்பை இப்போது நீக்கவா? அது பூட்டப்படவில்லை, எனவே யார் வேண்டுமானாலும் படிக்கலாம். (அது உடனே போய்விடும், மறுசுழற்சித் தொட்டிக்கு அல்ல.)
+Couldn't delete it: {0}	அதை நீக்க முடியவில்லை: {0}
+Password for the copy	நகலுக்கான கடவுச்சொல்
+Password for the copy again	நகலுக்கான கடவுச்சொல் மீண்டும்
+Save a copy for KeePass	KeePass-க்கு ஒரு நகலைச் சேமி
+A .kdbx file that KeePass, KeePassXC and other apps open (logins, old passwords, sign-in codes and folders; cards go in as notes). It's locked with the password you choose here.	KeePass, KeePassXC மற்றும் பிற செயலிகள் திறக்கும் ஒரு .kdbx கோப்பு (உள்நுழைவுகள், பழைய கடவுச்சொற்கள், உள்நுழைவுக் குறியீடுகள், கோப்புறைகள்; அட்டைகள் குறிப்புகளாகச் செல்லும்). இங்கே நீங்கள் தேர்ந்தெடுக்கும் கடவுச்சொல்லால் அது பூட்டப்படும்.
+Save…	சேமி…
+{0}.kdbx	{0}.kdbx
+KeePass files	KeePass கோப்புகள்
+Couldn't save it: {0}	அதைச் சேமிக்க முடியவில்லை: {0}
+A CSV file isn't locked: anyone who gets it can read every password in it. Only save one to bring your passwords into another app, then delete it. Go ahead?	CSV கோப்பு பூட்டப்படுவதில்லை: அதைப் பெறும் எவரும் அதிலுள்ள ஒவ்வொரு கடவுச்சொல்லையும் படிக்கலாம். உங்கள் கடவுச்சொற்களை வேறொரு செயலிக்குக் கொண்டு செல்ல மட்டும் ஒன்றைச் சேமித்து, பிறகு நீக்குங்கள். தொடரவா?
+Save as a CSV file	CSV கோப்பாகச் சேமி
+{0}.csv	{0}.csv
+Saved. Delete it once it's in the other app.	சேமிக்கப்பட்டது. மற்ற செயலியில் வந்தவுடன் அதை நீக்குங்கள்.
+Version {0}	பதிப்பு {0}
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+MIT · free and open source	MIT · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Encryption	மறையாக்கம்
+XChaCha20-Poly1305 and Argon2id, by libsodium {0}	XChaCha20-Poly1305, Argon2id, libsodium {0} மூலம்
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+KUDUPASS has no account and no server. Your password file stays where you keep it, and nothing about you or your passwords is ever sent anywhere.	KUDUPASS-க்குக் கணக்கும் இல்லை, சேவையகமும் இல்லை. உங்கள் கடவுச்சொல் கோப்பு நீங்கள் வைக்கும் இடத்திலேயே இருக்கும், உங்களைப் பற்றியோ உங்கள் கடவுச்சொற்களைப் பற்றியோ எதுவும் ஒருபோதும் எங்கும் அனுப்பப்படாது.
+Check for updates	புதுப்பிப்புகளைச் சரிபார்
+Couldn't find any published version yet.	இன்னும் வெளியிடப்பட்ட பதிப்பு எதுவும் கிடைக்கவில்லை.
+KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.

@@ -1,0 +1,313 @@
+KUDUPASS can't start: its encryption part (libsodium) couldn't be loaded.\n\n{0}	KUDUPASS ne peut pas démarrer : sa partie de chiffrement (libsodium) n'a pas pu être chargée.\n\n{0}
+Something went wrong:	Un problème est survenu :
+Azeem Bukhari	Azeem Bukhari
+less than a second	moins d'une seconde
+{0} h {1} min	{0} h {1} min
+{0} min {1} s	{0} min {1} s
+This file doesn't have the columns of a passwords file (such as name, url, username and password).	Ce fichier n'a pas les colonnes d'un fichier de mots de passe (comme name, url, username et password).
+Very weak	Très faible
+Weak	Faible
+Fair	Moyen
+Strong	Fort
+Very strong	Très fort
+The master password needs at least 10 characters.	Le mot de passe principal doit avoir au moins 10 caractères.
+That master password would be too easy to guess. Four or more random words make a strong one that's easy to remember.	Ce mot de passe principal serait trop facile à deviner. Quatre mots au hasard ou plus en font un solide et facile à retenir.
+Missing theme resource {0}	Missing theme resource {0}
+Light	Clair
+Styles	Styles
+Dark	Sombre
+Application	Application
+An empty file can't be a key file.	Un fichier vide ne peut pas être un fichier clé.
+This isn't a KUDUPASS password file.	Ce n'est pas un fichier de mots de passe KUDUPASS.
+This file was made by a newer KUDUPASS. Update KUDUPASS to open it.	Ce fichier a été créé par un KUDUPASS plus récent. Mettez KUDUPASS à jour pour l'ouvrir.
+This password file is damaged.	Ce fichier de mots de passe est abîmé.
+This file also needs its key file.	Ce fichier a aussi besoin de son fichier clé.
+That isn't the master password, or not the right key file.	Ce n'est pas le mot de passe principal, ou pas le bon fichier clé.
+That isn't the master password.	Ce n'est pas le mot de passe principal.
+The master password was changed. Type it in.	Le mot de passe principal a été changé. Tapez-le.
+That emergency key doesn't open this file.	Cette clé de secours n'ouvre pas ce fichier.
+This password file is damaged or was changed by something other than KUDUPASS. Use a spare copy.	Ce fichier de mots de passe est abîmé ou a été modifié par autre chose que KUDUPASS. Utilisez une copie de réserve.
+This password file is damaged. Use a spare copy.	Ce fichier de mots de passe est abîmé. Utilisez une copie de réserve.
+There's already a file with that name.	Un fichier porte déjà ce nom.
+Choose a new master password first.	Choisissez d'abord un nouveau mot de passe principal.
+Error message shown: {0}	Error message shown: {0}
+All files	Tous les fichiers
+Save	Enregistrer
+Cancel	Annuler
+If you ever forget the master password, this key opens the file instead. Nobody else has it, not even KUDUPASS: print it or write it down now and keep it somewhere safe, like with your passport.	Si vous oubliez un jour le mot de passe principal, cette clé ouvre le fichier à sa place. Personne d'autre ne l'a, pas même KUDUPASS : imprimez-la ou notez-la maintenant et gardez-la en lieu sûr, par exemple avec votre passeport.
+For the password file: {0}	Pour le fichier de mots de passe : {0}
+Anyone with this key and your password file can open it, so keep it out of sight. Don't save it in a file on this PC or take a photo of it.	Quiconque a cette clé et votre fichier de mots de passe peut l'ouvrir, alors gardez-la hors de vue. Ne l'enregistrez pas dans un fichier sur ce PC et ne la prenez pas en photo.
+Print the sheet	Imprimer la feuille
+I've printed it or written it down, and kept it somewhere safe	Je l'ai imprimée ou notée, et rangée en lieu sûr
+Continue	Continuer
+KUDUPASS emergency sheet	Feuille de secours KUDUPASS
+Made on {0}	Faite le {0}
+If you forget your master password	Si vous oubliez votre mot de passe principal
+Open KUDUPASS, choose “Forgot it? Use the emergency sheet”, and type the key above. Then choose a new master password.	Ouvrez KUDUPASS, choisissez « Oublié ? Utiliser la feuille de secours », et tapez la clé ci-dessus. Choisissez ensuite un nouveau mot de passe principal.
+Keep this sheet safe	Gardez cette feuille en lieu sûr
+Anyone with this sheet and your password file can open it. Keep it somewhere safe and private, like with your passport. Making a new sheet in KUDUPASS's Settings stops this one working.	Quiconque a cette feuille et votre fichier de mots de passe peut l'ouvrir. Gardez-la dans un endroit sûr et privé, par exemple avec votre passeport. Faire une nouvelle feuille dans les Paramètres de KUDUPASS rend celle-ci inutilisable.
+card	carte
+note	note
+login	identifiant
+New {0}	Nouveau : {0}
+Change {0}	Modifier : {0}
+Name (such as the website's name)	Nom (comme le nom du site web)
+Name	Nom
+User name or email	Nom d'utilisateur ou e-mail
+Password	Mot de passe
+Strength: {0}	Solidité : {0}
+Make a strong password	Créer un mot de passe solide
+Website	Site web
+Sign-in code key (optional)	Clé des codes de connexion (facultatif)
+For two-step sign-in: the setup key the website shows (or its otpauth:// link) when you choose an authenticator app. KUDUPASS then shows the 6-digit codes.	Pour la connexion en deux étapes : la clé de configuration que le site web affiche (ou son lien otpauth://) quand vous choisissez une appli d'authentification. KUDUPASS affiche alors les codes à 6 chiffres.
+Name on card	Nom sur la carte
+Card number	Numéro de carte
+Expires (MM/YY)	Expire (MM/AA)
+Security code	Code de sécurité
+PIN	PIN
+Note	Note
+Notes	Notes
+Folder (optional)	Dossier (facultatif)
+Favourite (shown first)	Favori (affiché en premier)
+That sign-in code key isn't one KUDUPASS can read. Copy the setup key the website shows, or leave it empty.	KUDUPASS ne peut pas lire cette clé de codes. Copiez la clé de configuration que le site web affiche, ou laissez vide.
+Give it a name first.	Donnez-lui d'abord un nom.
+Password maker	Générateur de mots de passe
+Make another	En créer un autre
+Copied. It's taken off the clipboard in {0} seconds.	Copié. Il sera retiré du presse-papiers dans {0} secondes.
+Copy	Copier
+Letters, numbers and symbols	Lettres, chiffres et symboles
+Words (easy to type)	Mots (faciles à taper)
+Length	Durée
+Small letters (a-z)	Minuscules (a-z)
+Capital letters (A-Z)	Majuscules (A-Z)
+Numbers (0-9)	Chiffres (0-9)
+Symbols (!@#…)	Symboles (!@#…)
+Leave out look-alikes (l, I, 1, O, 0)	Écarter les caractères qui se ressemblent (l, I, 1, O, 0)
+Words	Mots
+Capital first letters	Premières lettres en majuscule
+Add a number	Ajouter un chiffre
+Close	Fermer
+Use this	Utiliser celui-ci
+Windows Hello isn't set up on this PC. Set it up in Windows' Settings › Accounts › Sign-in options.	Windows Hello n'est pas configuré sur ce PC. Configurez-le dans Paramètres Windows › Comptes › Options de connexion.
+Windows Hello didn't confirm it was you.	Windows Hello n'a pas confirmé que c'était vous.
+Windows Hello was cancelled.	Windows Hello a été annulé.
+Windows Hello didn't work: {0}	Windows Hello n'a pas fonctionné : {0}
+Search	Rechercher
+Search (Ctrl+F)	Rechercher (Ctrl+F)
+New	Nouveau
+Login	Identifiant
+Bring in passwords from another app…	Importer des mots de passe d'une autre appli…
+All items	Tous les éléments
+Favourites	Favoris
+Logins	Identifiants
+Cards	Cartes
+Password check	Vérification des mots de passe
+Deleted	Supprimés
+Folders	Dossiers
+(no name)	(sans nom)
+Items moved to Deleted stay here for 30 days.	Les éléments mis dans Supprimés y restent 30 jours.
+Nothing matches.	Rien ne correspond.
+No passwords yet	Pas encore de mots de passe
+Add your first login with New, or bring in the passwords you have in your browser or another password app.	Ajoutez votre premier identifiant avec Nouveau, ou importez les mots de passe de votre navigateur ou d'une autre appli de mots de passe.
+New login	Nouvel identifiant
+Bring in passwords…	Importer des mots de passe…
+Take off Favourites	Retirer des Favoris
+Add to Favourites	Ajouter aux Favoris
+User name	Nom d'utilisateur
+Sign-in code	Code de connexion
+The sign-in code key isn't one KUDUPASS can read.	KUDUPASS ne peut pas lire la clé des codes de connexion.
+Expires	Expire
+Folder	Dossier
+Used until {0}	Utilisé jusqu'au {0}
+Old passwords ({0})	Anciens mots de passe ({0})
+Made {0} · changed {1}	Créé {0} · modifié {1}
+Edit	Modifier
+Type it in	Le taper
+Goes back to the window you were in, and types the user name, Tab, the password and Enter	Revient à la fenêtre où vous étiez et tape le nom d'utilisateur, Tab, le mot de passe et Entrée
+Move to Deleted	Mettre dans Supprimés
+Put back	Remettre
+Put back.	Remis en place.
+Delete for good	Supprimer définitivement
+Delete “{0}” for good? This can't be undone.	Supprimer « {0} » définitivement ? Impossible de revenir en arrière.
+In Deleted since {0}. It goes for good after 30 days.	Dans Supprimés depuis le {0}. Supprimé définitivement après 30 jours.
+Hide	Masquer
+Show	Afficher
+Saved.	Enregistré.
+Moved to Deleted. It can be put back for 30 days.	Mis dans Supprimés. Peut être remis en place pendant 30 jours.
+There was no other window to type into. Click in the login box of the other window first, then come back and try again.	Il n'y avait pas d'autre fenêtre où taper. Cliquez d'abord dans la case de connexion de l'autre fenêtre, puis revenez et réessayez.
+Typed into “{0}”.	Tapé dans « {0} ».
+Your passwords, locked on your own PC	Vos mots de passe, sous clé sur votre propre PC
+KUDUPASS keeps your passwords, sign-in codes, cards and notes in one file, locked with a master password only you know. No account, no server: nothing is ever sent anywhere.	KUDUPASS garde vos mots de passe, codes de connexion, cartes et notes dans un fichier, verrouillé par un mot de passe principal que vous seul connaissez. Pas de compte, pas de serveur : rien n'est jamais envoyé nulle part.
+Locked with the strongest kind of encryption there is today, safe even against future quantum computers	Verrouillé avec le chiffrement le plus solide qui existe aujourd'hui, sûr même face aux futurs ordinateurs quantiques
+Keep the file in your OneDrive folder to have it on all your PCs	Gardez le fichier dans votre dossier OneDrive pour l'avoir sur tous vos PC
+Bring in passwords from Chrome, Edge, Firefox, Bitwarden or KeePass	Importez des mots de passe de Chrome, Edge, Firefox, Bitwarden ou KeePass
+Locks itself when you leave the PC	Se verrouille tout seul quand vous quittez le PC
+Make a new password file	Créer un nouveau fichier de mots de passe
+Open a password file…	Ouvrir un fichier de mots de passe…
+Open a password file	Ouvrir un fichier de mots de passe
+KUDUPASS password files|*{0}	Fichiers de mots de passe KUDUPASS|*{0}
+Couldn't open {0}: {1}	Impossible d'ouvrir {0} : {1}
+Master password	Mot de passe principal
+No key file chosen	Aucun fichier clé choisi
+Key file	Fichier clé
+Choose the key file…	Choisir le fichier clé…
+Choose the key file	Choisir le fichier clé
+Unlock	Déverrouiller
+Windows Hello	Windows Hello
+Forgot it? Use the emergency sheet	Oublié ? Utiliser la feuille de secours
+Open another password file…	Ouvrir un autre fichier de mots de passe…
+Open {0}	Ouvrir {0}
+Choose the key file too.	Choisissez aussi le fichier clé.
+Unlocking…	Ouverture…
+A new password file	Un nouveau fichier de mots de passe
+Your passwords are kept in this one file, locked. To have them on all your PCs, keep it in your OneDrive folder (or another folder that's kept in step).	Vos mots de passe sont gardés dans ce seul fichier, verrouillé. Pour les avoir sur tous vos PC, gardez-le dans votre dossier OneDrive (ou un autre dossier tenu à jour partout).
+Where to keep it	Où le garder
+Change…	Modifier…
+Where to keep the password file	Où garder le fichier de mots de passe
+Make the password file	Créer le fichier de mots de passe
+Back	Retour
+There's already a file with that name. Choose another place or name.	Un fichier porte déjà ce nom. Choisissez un autre endroit ou un autre nom.
+Locking the new file…	Verrouillage du nouveau fichier…
+Your emergency sheet	Votre feuille de secours
+Couldn't make the file: {0}	Impossible de créer le fichier : {0}
+Open with the emergency sheet	Ouvrir avec la feuille de secours
+Type the key from the emergency sheet you printed when you made {0}. Upper or lower case, with or without the dashes.	Tapez la clé de la feuille de secours imprimée lors de la création de {0}. En majuscules ou minuscules, avec ou sans les tirets.
+Open	Ouvrir
+That isn't a whole emergency key, or a letter is mistyped. Check it against the sheet.	Ce n'est pas une clé de secours complète, ou une lettre est mal tapée. Comparez-la avec la feuille.
+Choose a new master password	Choisissez un nouveau mot de passe principal
+The emergency sheet opened the file. Choose a new master password for it now; the emergency sheet keeps working.	La feuille de secours a ouvert le fichier. Choisissez maintenant un nouveau mot de passe principal ; la feuille de secours continue de fonctionner.
+Save the new master password	Enregistrer le nouveau mot de passe principal
+Couldn't save the password file: {0}	Impossible d'enregistrer le fichier de mots de passe : {0}
+KUDUPASS	KUDUPASS
+Lock	Verrouiller
+Settings	Paramètres
+About	À propos
+KUDUPASS {0} is available	KUDUPASS {0} est disponible
+The password file was changed on another PC with another master password, so your changes were saved next to it, as {0}. Open that file there, or open the other one with its new master password.	Le fichier de mots de passe a été modifié sur un autre PC avec un autre mot de passe principal, donc vos changements ont été enregistrés à côté, sous le nom {0}. Ouvrez ce fichier-là, ou ouvrez l'autre avec son nouveau mot de passe principal.
+The master password of this file was changed on another PC. KUDUPASS locks now: open it with the new master password.	Le mot de passe principal de ce fichier a été changé sur un autre PC. KUDUPASS se verrouille : ouvrez-le avec le nouveau mot de passe principal.
+Copied.	Copié.
+The clipboard is busy. Try again.	Le presse-papiers est occupé. Réessayez.
+Master password again	Mot de passe principal, encore
+Also need a key file to open it (for extra safety)	Exiger aussi un fichier clé pour l'ouvrir (plus de sécurité)
+Type it again	Saisissez-le à nouveau
+Make one for me (five random words)	En créer un pour moi (cinq mots au hasard)
+It's the one password to remember, and it can't be looked up anywhere: not even KUDUPASS can open the file without it (or the emergency sheet). Four or more random words are strong and easy to remember.	C'est le seul mot de passe à retenir, et il ne peut être retrouvé nulle part : même KUDUPASS ne peut pas ouvrir le fichier sans lui (ou sans la feuille de secours). Quatre mots au hasard ou plus sont solides et faciles à retenir.
+Choose a file…	Choisir un fichier…
+Make a new key file…	Créer un nouveau fichier clé…
+A key file is any file that never changes, such as one on a USB stick. Without it the file can't be opened, so keep a copy of it somewhere safe.	Un fichier clé est n'importe quel fichier qui ne change jamais, comme un fichier sur une clé USB. Sans lui, le fichier ne peut pas être ouvert, alors gardez-en une copie en lieu sûr.
+At least {0} characters.	Au moins {0} caractères.
+A password file can't be its own key file: it changes each time it's saved. Choose a file that never changes.	Un fichier de mots de passe ne peut pas être son propre fichier clé : il change à chaque enregistrement. Choisissez un fichier qui ne change jamais.
+Make a new key file	Créer un nouveau fichier clé
+KUDUPASS key.key	KUDUPASS key.key
+Key files	Fichiers clés
+The two passwords aren't the same.	Les deux mots de passe ne sont pas identiques.
+Choose the key file, or untick it.	Choisissez le fichier clé, ou décochez la case.
+Couldn't read the key file: {0}	Impossible de lire le fichier clé : {0}
+All {0} passwords look fine.	Les {0} mots de passe semblent bons.
+{0} of {1} passwords could be better. Change them on the website first, then here.	{0} mots de passe sur {1} pourraient être meilleurs. Changez-les d'abord sur le site web, puis ici.
+Used more than once	Utilisé plus d'une fois
+Not changed for 3 years	Pas modifiés depuis 3 ans
+Found in leaks	Trouvé dans des fuites
+Look for passwords that were found in leaks of other websites. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one go to the Have I Been Pwned service, which sends back hundreds of matches to compare here.	Cherchez les mots de passe trouvés dans des fuites d'autres sites web. Vos mots de passe ne sont pas envoyés : seuls les 5 premiers caractères d'une forme brouillée de chacun vont au service Have I Been Pwned, qui renvoie des centaines de correspondances à comparer ici.
+Looked for leaks while this file is open. Leaked passwords are known to attackers: change them first.	Fuites recherchées pendant que ce fichier est ouvert. Les mots de passe divulgués sont connus des pirates : changez-les en premier.
+Look for leaks	Chercher les fuites
+Look again	Chercher à nouveau
+Found in leaks {0} times	Trouvé {0} fois dans des fuites
+Also used for 1 other login	Aussi utilisé pour 1 autre identifiant
+Also used for {0} other logins	Aussi utilisé pour {0} autres identifiants
+Not changed since {0}	Pas changé depuis le {0}
+Open website	Ouvrir le site web
+Change	Changer
+KUDUPASS will look up your passwords in the Have I Been Pwned service, over the internet. Your passwords aren't sent: only the first 5 characters of a scrambled form of each one. Go ahead?	KUDUPASS va chercher vos mots de passe dans le service Have I Been Pwned, par internet. Vos mots de passe ne sont pas envoyés : seuls les 5 premiers caractères d'une forme brouillée de chacun. Continuer ?
+Couldn't reach the Have I Been Pwned service. Check your internet connection and try again.	Impossible de joindre le service Have I Been Pwned. Vérifiez votre connexion internet et réessayez.
+{0} ran into a problem it couldn't get past, and has to close.	{0} a rencontré un problème qu'il n'a pas pu surmonter et doit se fermer.
+Show or hide	Afficher ou masquer
+Settings · KUDUPASS	Paramètres · KUDUPASS
+Locking	Verrouillage
+Lock when the PC isn't used for	Verrouiller quand le PC n'est pas utilisé pendant
+1 minute	1 minute
+{0} minutes	{0} minutes
+KUDUPASS also locks when Windows is locked (Windows key + L) and before the PC sleeps.	KUDUPASS se verrouille aussi quand Windows est verrouillé (touche Windows + L) et avant la mise en veille du PC.
+Take copied passwords off the clipboard after	Retirer les mots de passe copiés du presse-papiers après
+{0} seconds	{0} secondes
+Copied passwords are also kept out of Windows' clipboard history and the clipboard shared with your other devices.	Les mots de passe copiés restent aussi hors de l'historique du presse-papiers de Windows et du presse-papiers partagé avec vos autres appareils.
+Unlock this file with my face, fingerprint or Windows PIN on this PC	Ouvrir ce fichier avec mon visage, mon empreinte ou mon code PIN Windows sur ce PC
+Quicker, and the master password is still needed on other PCs and after it's changed. The key Windows Hello keeps never leaves this PC.	Plus rapide, et le mot de passe principal reste nécessaire sur les autres PC et après l'avoir changé. La clé que garde Windows Hello ne quitte jamais ce PC.
+Master password and emergency sheet	Mot de passe principal et feuille de secours
+Change the master password…	Changer le mot de passe principal…
+Print a new emergency sheet…	Imprimer une nouvelle feuille de secours…
+The file is locked with the master password only (a key file can be added when changing it).	Le fichier est verrouillé seulement par le mot de passe principal (un fichier clé peut être ajouté en le changeant).
+Bring in and save out	Importer et exporter
+Save a copy for KeePass…	Enregistrer une copie pour KeePass…
+Save as a CSV file…	Enregistrer en fichier CSV…
+Bring in the CSV file saved by Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password. A copy for KeePass is locked with a password of its own; a CSV file isn't locked at all.	Importez le fichier CSV enregistré par Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass ou 1Password. Une copie pour KeePass est verrouillée par son propre mot de passe ; un fichier CSV n'est pas verrouillé du tout.
+Spare copies	Copies de réserve
+KUDUPASS keeps the last {0} versions of the file, locked like it, in a “{1}” folder next to it. {2} kept now.	KUDUPASS garde les {0} dernières versions du fichier, verrouillées comme lui, dans un dossier « {1} » à côté. {2} gardées maintenant.
+Go back to a spare copy…	Revenir à une copie de réserve…
+Open the folder	Ouvrir le dossier
+The file: {0}	Le fichier : {0}
+Appearance	Apparence
+Same as Windows	Comme Windows
+Language	Langue
+Updates	Mises à jour
+Check for a new KUDUPASS version when it starts	Chercher une nouvelle version de KUDUPASS au démarrage
+Only asks GitHub for the latest version number. Nothing about you or your passwords is ever sent.	Demande seulement à GitHub le dernier numéro de version. Rien sur vous ou vos mots de passe n'est jamais envoyé.
+About KUDUPASS	À propos de KUDUPASS
+Change the master password	Changer le mot de passe principal
+The file and its spare copies are locked again with the new one: the old master password opens none of them. On your other PCs, KUDUPASS asks for the new one. The emergency sheet keeps working.	Le fichier et ses copies de réserve sont reverrouillés avec le nouveau : l'ancien mot de passe principal n'en ouvre aucun. Sur vos autres PC, KUDUPASS demandera le nouveau. La feuille de secours continue de fonctionner.
+Change it	Le changer
+Locking it again…	Nouveau verrouillage…
+The master password was changed.	Le mot de passe principal a été changé.
+Make a new emergency key? The sheet you have now stops working, here and in the spare copies, so print the new one straight away.	Créer une nouvelle clé de secours ? La feuille que vous avez maintenant ne fonctionnera plus, ici et dans les copies de réserve, alors imprimez la nouvelle tout de suite.
+New emergency sheet	Nouvelle feuille de secours
+Your new emergency sheet	Votre nouvelle feuille de secours
+Go back to a spare copy	Revenir à une copie de réserve
+Everything in the file becomes as it was then. The file as it is now is kept as a spare copy first, so this can be undone.	Tout dans le fichier redevient comme à ce moment-là. Le fichier actuel est d'abord gardé comme copie de réserve, donc on peut revenir en arrière.
+No spare copies yet. One is kept before saving, at most once an hour.	Pas encore de copies de réserve. Une est gardée avant d'enregistrer, au plus une fois par heure.
+Go back to it	Y revenir
+That copy is locked with an earlier master password. Open it on its own with that password.	Cette copie est verrouillée par un ancien mot de passe principal. Ouvrez-la à part avec ce mot de passe.
+Done: the file is as it was then.	Fait : le fichier est comme à ce moment-là.
+Bring in passwords	Importer des mots de passe
+First save your passwords as a CSV file from the other app:	Enregistrez d'abord vos mots de passe en fichier CSV depuis l'autre appli :
+Chrome: Google Password Manager › Settings › Export passwords.	Chrome : Gestionnaire de mots de passe de Google › Paramètres › Exporter les mots de passe.
+Edge: Settings › Passwords › … › Export passwords.	Edge : Paramètres › Mots de passe › … › Exporter les mots de passe.
+Firefox: Passwords › … › Export passwords.	Firefox : Mots de passe › … › Exporter les mots de passe.
+Bitwarden: Tools › Export vault, as .csv.	Bitwarden : Outils › Exporter le coffre, en .csv.
+KeePass or KeePassXC: Database › Export to CSV.	KeePass ou KeePassXC : Database › Export to CSV.
+That file isn't locked: anyone can read it. Delete it (and empty the Recycle Bin) once your passwords are in KUDUPASS.	Ce fichier n'est pas verrouillé : n'importe qui peut le lire. Supprimez-le (et videz la Corbeille) une fois vos mots de passe dans KUDUPASS.
+Choose the CSV file…	Choisir le fichier CSV…
+Choose the CSV file	Choisir le fichier CSV
+CSV files	Fichiers CSV
+{0} items brought in.	{0} éléments importés.
+{0} were already there.	{0} étaient déjà là.
+Delete the CSV file now? It isn't locked, so anyone could read it. (It goes straight away, not to the Recycle Bin.)	Supprimer le fichier CSV maintenant ? Il n'est pas verrouillé, donc n'importe qui pourrait le lire. (Il est supprimé tout de suite, pas mis à la Corbeille.)
+Couldn't delete it: {0}	Impossible de le supprimer : {0}
+Password for the copy	Mot de passe de la copie
+Password for the copy again	Mot de passe de la copie, encore
+Save a copy for KeePass	Enregistrer une copie pour KeePass
+A .kdbx file that KeePass, KeePassXC and other apps open (logins, old passwords, sign-in codes and folders; cards go in as notes). It's locked with the password you choose here.	Un fichier .kdbx que KeePass, KeePassXC et d'autres applis ouvrent (identifiants, anciens mots de passe, codes de connexion et dossiers ; les cartes deviennent des notes). Il est verrouillé par le mot de passe choisi ici.
+Save…	Enregistrer…
+{0}.kdbx	{0}.kdbx
+KeePass files	Fichiers KeePass
+Couldn't save it: {0}	Impossible de l'enregistrer : {0}
+A CSV file isn't locked: anyone who gets it can read every password in it. Only save one to bring your passwords into another app, then delete it. Go ahead?	Un fichier CSV n'est pas verrouillé : quiconque le récupère peut lire tous ses mots de passe. N'en enregistrez un que pour importer vos mots de passe dans une autre appli, puis supprimez-le. Continuer ?
+Save as a CSV file	Enregistrer en fichier CSV
+{0}.csv	{0}.csv
+Saved. Delete it once it's in the other app.	Enregistré. Supprimez-le une fois dans l'autre appli.
+Version {0}	Version {0}
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Licence
+MIT · free and open source	MIT · libre et open source
+View	Voir
+Source code	Code source
+Encryption	Chiffrement
+XChaCha20-Poly1305 and Argon2id, by libsodium {0}	XChaCha20-Poly1305 et Argon2id, par libsodium {0}
+Third-party	Tiers
+Third-party notices	Mentions des tiers
+KUDUPASS has no account and no server. Your password file stays where you keep it, and nothing about you or your passwords is ever sent anywhere.	KUDUPASS n'a ni compte ni serveur. Votre fichier de mots de passe reste là où vous le gardez, et rien sur vous ou vos mots de passe n'est jamais envoyé nulle part.
+Check for updates	Rechercher des mises à jour
+Couldn't find any published version yet.	Aucune version publiée trouvée pour l'instant.
+KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} est disponible. Ouvrir la page de téléchargement ?
+You have the latest version.	Vous avez la dernière version.
+Couldn't check for updates. Check your internet connection and try again.	Impossible de rechercher des mises à jour. Vérifiez votre connexion internet et réessayez.

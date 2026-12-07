@@ -53,9 +53,7 @@ namespace Kudupass.Tests
         private static void TestLanguages() => LangTests.Run();
 
         /// <summary>Portable mode: settings and files next to the app.</summary>
-
         private static void TestPortable() => PortableTests.Run();
-
 
         private static void Check(bool ok, string what)
         {

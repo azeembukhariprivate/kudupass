@@ -46,10 +46,30 @@
 - **Bring your passwords in** from Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC, LastPass or 1Password (their
   CSV files). **Take them out** whenever you like: a copy for KeePass (`.kdbx`, locked with a password of its own) or
   a CSV file.
+- **For scripts**: `kudupass --generate` makes new passwords or passphrases without a window (see
+  [Command line](#command-line-for-scripts)). It never opens a password file.
 - **In your language**: English, Malayalam (മലയാളം), Hindi (हिन्दी), Tamil (தமிழ்), Spanish, French, German and Arabic
   (with the windows mirrored for right-to-left). KUDUPASS starts in the same language as Windows when it has it;
   choose another in Settings.
 - Light and dark themes, following Windows.
+
+## Command line, for scripts
+
+`KUDUPASS.com`, next to `KUDUPASS.exe`, makes new passwords without opening a window, one a line, with the same
+password maker as the app, so a script can set up a new account or a service with a strong password. In a console,
+typing `kudupass` in its folder finds it first (installed: `"%LOCALAPPDATA%\Programs\KUDUPASS\kudupass"`). The
+command line never opens your password file, and never takes a password.
+
+```
+kudupass --generate                                     a password of 20 characters
+kudupass --generate --length 32 --no-symbols --count 5  five of 32 letters and digits
+kudupass --generate --passphrase --words 6              six random words, like Crust-Mango7-Ladle-...
+kudupass --generate --passphrase --strength             a passphrase, then how strong it is
+kudupass --help                                         every option
+```
+
+The exit code is 0 when done, 2 when the command line was wrong and 3 when it couldn't be done. What it prints is in
+English, whatever language KUDUPASS is in, so scripts can read it.
 
 ## How it keeps your passwords safe
 

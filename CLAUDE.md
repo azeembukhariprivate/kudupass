@@ -72,6 +72,13 @@ out\KUDUPASS\KUDUPASS.exe --self-test        (Windows only)
   `GeneratorWindow`, `PasswordCheckView`, `SettingsWindow`, `EmergencySheet` (printed black on white),
   `AutoType` (SendInput as Unicode letters; never into KUDUPASS, the desktop or the taskbar), `AutoLock` (idle time,
   Windows locked, sleep), `SecretClipboard` (out of clipboard history and cloud clipboard, cleared after 30 s).
+- Command line for scripts (1.1): `Core/Commands.cs` (`--generate`: `Options` turns the command line into
+  `GeneratorOptions`; characters with `--length`, `--no-symbols/digits/upper/lower`, `--look-alikes`, or `--passphrase`
+  with `--words`, `--separator`, `--lowercase`, `--no-number`; `--count`, `--strength`). It never opens a password file
+  and takes no password. Exit 0 done, 2 wrong command line, 3 couldn't. Built on the shared `ScriptArgs`/`ScriptOutput`
+  (kudu-common's `Core/Scripting.cs`); `Program.Main` runs it before libsodium's start-up message box. `cli/` is
+  kudu-common's console helper, built in the workflow as `KUDUPASS.com` and tried from PowerShell and a batch file.
+  Output stays in English.
 
 ## Other languages
 

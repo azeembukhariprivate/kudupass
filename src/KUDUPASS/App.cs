@@ -15,10 +15,13 @@ namespace Kudupass
         /// KUDUPASS.exe                       open (the last password file, or the welcome page)
         /// KUDUPASS.exe "D:\Passwords.kudupass"   open that file (also when it's double-clicked)
         /// KUDUPASS.exe --self-test           automated checks for the build
+        /// KUDUPASS.exe --generate [options]   new passwords for scripts, no window (Core/Commands.cs)
         /// </summary>
         [STAThread]
         public static int Main(string[] args)
         {
+            // Commands for scripts (--generate): no window, and no password file opened.
+            if (Commands.IsScript(args)) return Commands.Run(args);
             try
             {
                 Sodium.Init();

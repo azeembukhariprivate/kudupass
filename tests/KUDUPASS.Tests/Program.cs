@@ -14,7 +14,7 @@ using Kudupass.Core;
 
 namespace Kudupass.Tests
 {
-    public static class Program
+    public static partial class Program
     {
         private static int _failed;
         private static int _passed;

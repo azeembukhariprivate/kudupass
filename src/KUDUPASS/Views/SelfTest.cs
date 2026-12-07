@@ -193,6 +193,17 @@ namespace Kudupass.Views
                 Screenshots.One(g, "Password maker (words)");
                 g.Close();
             });
+            Step("Commands for scripts (kudupass --generate)", () =>
+            {
+                var output = new System.IO.StringWriter();
+                ScriptOutput.Capture = output;
+                int code;
+                try { code = Commands.Run(new[] { "--generate", "--count", "3", "--length", "16" }); }
+                finally { ScriptOutput.Capture = null; }
+                var lines = output.ToString().Replace("\r\n", "\n").TrimEnd('\n').Split('\n');
+                Expect(code == 0 && lines.Length == 3 && lines.All(l => l.Length == 16), "three passwords of 16 characters");
+                Note("three passwords made (not written here)");
+            });
             Step("Settings and About", () =>
             {
                 var s = new SettingsWindow(_main);

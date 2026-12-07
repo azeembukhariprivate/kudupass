@@ -16,7 +16,7 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <RestoreLockedMode Condition="'$(CI)' == 'true'">true</RestoreLockedMode>
 
-    <Version>1.0.1</Version>
+    <Version>1.1.0</Version>
     <Product>KUDUPASS</Product>
     <Company>Azeem Bukhari</Company>
     <Authors>Azeem Bukhari</Authors>

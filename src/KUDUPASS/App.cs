@@ -20,6 +20,7 @@ namespace Kudupass
         [STAThread]
         public static int Main(string[] args)
         {
+            Portable.Start(); // a portable copy keeps everything next to itself
             // Commands for scripts (--generate): no window, and no password file opened.
             if (Commands.IsScript(args)) return Commands.Run(args);
             try

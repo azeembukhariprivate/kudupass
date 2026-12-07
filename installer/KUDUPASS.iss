@@ -3,7 +3,7 @@
 ; Password files are the user's own and are never touched by installing or uninstalling.
 
 #ifndef MyAppVersion
-  #define MyAppVersion "1.1.0"
+  #define MyAppVersion "1.2.0"
 #endif
 #ifndef SourceDir
   #define SourceDir "..\out\KUDUPASS"

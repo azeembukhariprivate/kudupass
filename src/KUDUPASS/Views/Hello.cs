@@ -19,7 +19,8 @@ namespace Kudupass.Views
     {
         /// <summary>The name of KUDUPASS's key in Windows Hello.</summary>
         private const string KeyName = "KUDUPASS";
-        /// <summary>Where the locked keys are kept (the self-test uses its own folder).</summary>
+        /// <summary>Where the locked keys are kept (the self-test uses its own folder). They belong to this PC, so a portable
+        /// copy keeps them here too, and never takes them along.</summary>
         public static string Folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KUDUPASS", "Hello");
 
         /// <summary>The kept key's file for a password file.</summary>

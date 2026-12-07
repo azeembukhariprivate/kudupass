@@ -1,9 +1,9 @@
-// KUDUPASS's settings, kept in the registry for the current user. No password, key or part of the list is ever kept here.
+// KUDUPASS's settings, kept in the registry for the current user (next to the app when portable, Core/Portable.cs).
+// No password, key or part of the list is ever kept here.
 // lang.py: only Lang.T texts
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Microsoft.Win32;
 
 namespace Kudupass.Core
 {
@@ -17,28 +17,12 @@ namespace Kudupass.Core
 
         private static string Get(string name, string fallback)
         {
-            try
-            {
-                using (var key = Registry.CurrentUser.OpenSubKey(KeyPath))
-                    return key?.GetValue(name) as string ?? fallback;
-            }
-            catch
-            {
-                return fallback;
-            }
+            return SettingsStore.Get(KeyPath, name) ?? fallback;
         }
 
         private static void Set(string name, string value)
         {
-            try
-            {
-                using (var key = Registry.CurrentUser.CreateSubKey(KeyPath))
-                    key?.SetValue(name, value ?? string.Empty);
-            }
-            catch
-            {
-                // Settings are best-effort.
-            }
+            SettingsStore.Set(KeyPath, name, value);
         }
 
         private static bool GetBool(string name, bool fallback) => Get(name, fallback ? "1" : "0") == "1";

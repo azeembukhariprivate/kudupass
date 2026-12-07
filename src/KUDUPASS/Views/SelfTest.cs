@@ -14,7 +14,6 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using Kudupass.Core;
-using Microsoft.Win32;
 
 namespace Kudupass.Views
 {
@@ -204,6 +203,25 @@ namespace Kudupass.Views
                 Expect(code == 0 && lines.Length == 3 && lines.All(l => l.Length == 16), "three passwords of 16 characters");
                 Note("three passwords made (not written here)");
             });
+            Step("Portable mode: settings kept next to the app, and brought from this PC by a new portable copy", () =>
+            {
+                // What this PC has in the registry goes into a new portable copy's settings file.
+                Settings.Theme = Settings.Theme; // so there's one to bring
+                var copy = Path.Combine(_temp, "Portable copy");
+                Portable.BringIn(Path.Combine(_temp, "no files"), copy, Settings.KeyPath); // the self-test's own key
+                var brought = File.Exists(Path.Combine(copy, "settings.txt")) ? File.ReadAllText(Path.Combine(copy, "settings.txt")) : string.Empty;
+                Expect(brought.Contains("\tTheme\t"), "the settings came along: " + brought.Replace("\n", " | "));
+                // In portable mode settings go to the file, not the registry.
+                var before = Settings.Theme;
+                Portable.UseForTests(Path.Combine(_temp, "Portable data"));
+                try
+                {
+                    Settings.Theme = ThemeMode.Dark;
+                    Expect(Settings.Theme == ThemeMode.Dark && File.ReadAllText(Portable.SettingsFile).Contains("\tTheme\tDark"), "kept in the Data folder");
+                }
+                finally { Portable.UseForTests(null); }
+                Expect(Settings.Theme == before, "the registry's own setting untouched");
+            });
             Step("Settings and About", () =>
             {
                 var s = new SettingsWindow(_main);
@@ -323,8 +341,7 @@ namespace Kudupass.Views
             _log.AppendLine(Errors.Count == 0 ? "SELF-TEST PASSED" : $"SELF-TEST FAILED ({Errors.Count})");
             try { File.WriteAllText(Path.Combine(Path.GetDirectoryName(AppInfo.ExePath) ?? ".", "self-test.log"), _log.ToString()); }
             catch { /* read-only folder */ }
-            try { Registry.CurrentUser.DeleteSubKeyTree(Settings.KeyPath, false); }
-            catch { /* ignore */ }
+            SettingsStore.DeleteKey(Settings.KeyPath);
             try { Directory.Delete(_temp, true); }
             catch { /* ignore */ }
             return Errors.Count == 0 ? 0 : 1;

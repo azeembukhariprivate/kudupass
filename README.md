@@ -90,7 +90,7 @@ password manager until you're happy with it.
 **[Download the installer](https://github.com/azeembukhariprivate/kudupass/releases/latest/download/KUDUPASS-setup.exe)** (`KUDUPASS-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kudupass/releases/latest):
 
 - `KUDUPASS-x.y.z-setup.exe` installs KUDUPASS for your Windows account (no administrator rights needed).
-- `KUDUPASS-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUPASS.exe`.
+- `KUDUPASS-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUPASS.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUPASS already has on that PC. Unlocking with Windows Hello belongs to the PC it was turned on for, so it stays on that PC and isn't taken along. (Delete `KUDUPASS.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11 (the .NET Framework 4.8 it uses is already part of Windows).
 

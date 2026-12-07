@@ -26,8 +26,12 @@ Part of the KUDU family of free, open-source (MIT) Windows apps by Azeem Bukhari
 - `KUDUPASS.exe --self-test` drives the real app on Windows with its own settings key (`Software\KUDUPASS\SelfTest`)
   and Windows Hello folder (GitHub Actions runs it, keeping screenshots as a build download). Add a self-test step for
   new screens and features.
-- Settings live in `HKEY_CURRENT_USER\Software\KUDUPASS`. The Inno Setup installer (`installer/KUDUPASS.iss`) installs per
-  user, without administrator rights, and makes `.kudupass` files open in KUDUPASS.
+- Settings live in `HKEY_CURRENT_USER\Software\KUDUPASS`; a portable copy (1.2: `KUDUPASS.portable` next to the exe, put
+  in the portable zip by the workflow) keeps them in `Data\settings.txt` and its files in `Data\` (shared
+  `Core/Portable.cs`: `SettingsStore`, `Portable.Place`; its first start brings this PC's settings and files, leaving
+  out `AppInfo.PortableLeaveOut`: Windows Hello's locked keys, which belong to this PC (`Hello.Folder` stays in
+  %LocalAppData%)). The Inno Setup installer (`installer/KUDUPASS.iss`) installs per user, without administrator rights,
+  and makes `.kudupass` files open in KUDUPASS.
 - Packages are pinned by checksum (`packages.lock.json`, locked mode in CI).
 
 ```

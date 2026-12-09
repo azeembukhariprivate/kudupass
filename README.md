@@ -77,11 +77,15 @@ English, whatever language KUDUPASS is in, so scripts can read it.
 
 ## How it keeps your passwords safe
 
-- The file is locked with **XChaCha20-Poly1305**, with a random 256-bit key. 256-bit keys are also safe against the
-  quantum computers people expect in future, so nothing more is needed for that.
+- The file is locked with **XChaCha20-Poly1305**, with a random 256-bit key.
 - Your master password is turned into the key with **Argon2id** (3 passes over 256 MB of memory), which makes every
   guess slow and costly, even on special hardware.
 - Both come from **libsodium**, a widely used and well-checked encryption library; KUDUPASS doesn't make its own.
+- **Already safe against future quantum computers.** Quantum computers are expected to break the kind of encryption
+  that lets strangers lock messages for each other (used by websites and email), not the kind that locks a file with
+  your own key. Every part of the KUDUPASS file (the 256-bit lock, Argon2id and the checks) is of that second kind, so
+  a quantum computer would gain little against it. The thing that matters most stays the same: a strong master
+  password.
 - Every part of the file is checked when it's opened, so a damaged or changed file is noticed, never half read.
 - Nothing is ever sent anywhere: no account, no server, no tracking. The only times KUDUPASS goes online are the
   optional leak check and the check for a new version, which asks GitHub for the latest version number only.

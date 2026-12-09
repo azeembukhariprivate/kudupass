@@ -311,3 +311,15 @@ Couldn't find any published version yet.	अभी तक कोई प्रक
 KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} उपलब्ध है। डाउनलोड पेज खोलें?
 You have the latest version.	आपके पास नवीनतम संस्करण है।
 Couldn't check for updates. Check your internet connection and try again.	अपडेट नहीं देखे जा सके। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।
+In your word list	आपकी शब्द सूची में
+Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.	अपने पासवर्ड इस पीसी पर रखी किसी शब्द सूची से मिलाएँ, जैसे आम या लीक हुए पासवर्डों की सूची (एक टेक्स्ट फ़ाइल जिसकी हर पंक्ति में एक पासवर्ड हो)। हमलावर सबसे पहले यही शब्द आज़माते हैं, बड़े अक्षरों, जोड़े गए अंकों या चिह्नों और मिलते-जुलते अक्षरों के साथ भी, जैसे o की जगह 0। कुछ भी भेजा या रखा नहीं जाता।
+Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.	इस फ़ाइल के खुले रहते {0} ({1} शब्द) से मिलाया गया। हमलावर इन्हें सबसे पहले आज़माते हैं: इन्हें बदलें।
+Check a word list	शब्द सूची से जाँचें
+Check another list	दूसरी सूची से जाँचें
+Choose a word list	शब्द सूची चुनें
+Text files	टेक्स्ट फ़ाइलें
+A word from your list, slightly changed	आपकी सूची का एक शब्द, थोड़ा बदला हुआ
+Stop	रोकें
+Reading the word list…	शब्द सूची पढ़ी जा रही है…
+Reading the word list… {0}%	शब्द सूची पढ़ी जा रही है… {0}%
+Couldn't read the word list: {0}	शब्द सूची पढ़ी नहीं जा सकी: {0}

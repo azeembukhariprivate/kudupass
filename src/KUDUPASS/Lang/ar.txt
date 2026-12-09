@@ -311,3 +311,15 @@ Couldn't find any published version yet.	لم يُعثر على أي إصدار 
 KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} متاح. هل تفتح صفحة التنزيل؟
 You have the latest version.	لديك أحدث إصدار.
 Couldn't check for updates. Check your internet connection and try again.	تعذّر البحث عن تحديثات. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.
+In your word list	في قائمة كلماتك
+Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.	قارن كلمات مرورك بقائمة كلمات على هذا الكمبيوتر، مثل قائمة بكلمات المرور الشائعة أو المسرّبة (ملف نصي فيه كلمة مرور واحدة في كل سطر). يجرّب المهاجمون هذه الكلمات أولًا، وأيضًا مع أحرف كبيرة وأرقام أو رموز مضافة وأحرف متشابهة، مثل 0 بدل o. لا يُرسل شيء ولا يُحفظ شيء.
+Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.	تمت المقارنة مع {0} ({1} كلمة) أثناء فتح هذا الملف. يجرّب المهاجمون هذه أولًا: غيّرها.
+Check a word list	المقارنة بقائمة كلمات
+Check another list	المقارنة بقائمة أخرى
+Choose a word list	اختر قائمة كلمات
+Text files	ملفات نصية
+A word from your list, slightly changed	كلمة من قائمتك مع تغيير بسيط
+Stop	إيقاف
+Reading the word list…	جارٍ قراءة قائمة الكلمات…
+Reading the word list… {0}%	جارٍ قراءة قائمة الكلمات… {0}%
+Couldn't read the word list: {0}	تعذّرت قراءة قائمة الكلمات: {0}

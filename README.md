@@ -31,6 +31,10 @@
 - **Password check**: weak passwords, ones used more than once, ones not changed for three years, and (only if you ask)
   ones found in leaks of other websites. For that, only the first 5 characters of a scrambled form of each password are
   sent to the Have I Been Pwned service; your passwords never are.
+- **Check against a word list** (1.3): pick a list of common or leaked passwords on your PC (a text file with one per
+  line, of any size) and see which of your passwords an attacker would guess first: ones in the list as they are, and
+  list words with small changes, the kind attackers' tools try: capitals, numbers or symbols added, look-alike letters
+  such as 0 for o. It all happens on your PC; nothing is sent and nothing is kept.
 - **Copying is careful**: a copied password is kept out of Windows' clipboard history and the clipboard shared with
   your other devices, and taken off the clipboard after 30 seconds.
 - **Type it in**: KUDUPASS steps aside and types the user name, Tab, the password and Enter into the window you were

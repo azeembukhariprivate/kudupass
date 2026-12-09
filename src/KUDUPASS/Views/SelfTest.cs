@@ -156,6 +156,19 @@ namespace Kudupass.Views
                 Expect(view.Found.Any(c => c.Entry.Title == "Old forum" && (c.Issues & PasswordIssue.Weak) != 0), "the weak password is found");
                 Expect(view.Found.All(c => c.Entry.Title != "Bank"), "the strong one isn't");
             });
+            Step("Password check against a word list", () =>
+            {
+                var view = FindAll<PasswordCheckView>(_main).Single();
+                var list = Path.Combine(Path.GetTempPath(), "kudupass-self-test-words.txt");
+                File.WriteAllText(list, "123456\npassword1\nqwerty\nbrand-new-shop-password\n");
+                try { Wait(view.CheckWordList(list), 30, "reading the word list"); }
+                finally { File.Delete(list); }
+                Pump();
+                Expect(view.Found.Any(c => c.Entry.Title == "Old forum" && c.ListMatch == WordMatch.Exact), "a password in the list as it is");
+                Expect(view.Found.Any(c => c.Entry.Title == "Shop" && c.ListMatch == WordMatch.Close), "a list word with small changes");
+                Expect(view.Found.All(c => c.Entry.Title != "Bank"), "the strong one still isn't");
+                Screenshots.One(_main, "Password check (word list)");
+            });
             Step("Cards, notes, favourites and folders", () =>
             {
                 foreach (var v in new[] { "card", "note", MainWindow.FolderView + "Shopping", "favourites", "all" })

@@ -311,3 +311,15 @@ Couldn't find any published version yet.	Aún no se ha encontrado ninguna versi�
 KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} está disponible. ¿Abrir la página de descarga?
 You have the latest version.	Tienes la última versión.
 Couldn't check for updates. Check your internet connection and try again.	No se pudieron buscar actualizaciones. Revisa tu conexión a internet e inténtalo de nuevo.
+In your word list	En tu lista de palabras
+Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.	Compara tus contraseñas con una lista de palabras de este PC, como una lista de contraseñas comunes o filtradas (un archivo de texto con una contraseña por línea). Los atacantes prueban esas palabras primero, también con mayúsculas, números o símbolos añadidos y letras parecidas, como 0 en lugar de o. No se envía nada ni se guarda nada.
+Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.	Comparadas con {0} ({1} palabras) mientras este archivo está abierto. Los atacantes prueban estas primero: cámbialas.
+Check a word list	Comparar con una lista
+Check another list	Comparar con otra lista
+Choose a word list	Elige una lista de palabras
+Text files	Archivos de texto
+A word from your list, slightly changed	Una palabra de tu lista, un poco cambiada
+Stop	Detener
+Reading the word list…	Leyendo la lista de palabras…
+Reading the word list… {0}%	Leyendo la lista de palabras… {0}%
+Couldn't read the word list: {0}	No se pudo leer la lista de palabras: {0}

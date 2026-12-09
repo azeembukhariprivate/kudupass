@@ -72,6 +72,11 @@ out\KUDUPASS\KUDUPASS.exe --self-test        (Windows only)
   (KeePass KDBX 4 with Argon2id and ChaCha20, checked by hand with pykeepass; set `KUDUPASS_KEEP_KDBX` to a path
   when running the tests to keep a copy; and CSV), `Core/SignInCodes.cs` (RFC 6238), `Core/Generator.cs` (EFF word list in
   `Assets/words.txt`), `Core/Strength.cs`, `Core/PasswordCheck.cs`, `Core/LeakCheck.cs`, `Core/Sites.cs`.
+- Word list check (1.3): `Core/WordList.cs` (`PlainWords`: a password in lower case, without numbers and symbols at its
+  ends, with look-alikes turned back (1 as i and as l), 4 letters or more; `Check`: the list read once, a line at a
+  time, only lines of a length that could match looked at; `Exact` when a line is the password, `Close` when it is one
+  of its plain words, any case). `PasswordCheckView.CheckWordList` reads it in the background (progress, Stop); the
+  result (`PasswordIssue.InWordList`, `CheckedLogin.ListMatch`) is kept in memory while the file is open, like leaks.
 - Views: `MainWindow` (Start: welcome, unlock, new file, emergency sheet; List: the items and details), `EntryEditor`,
   `GeneratorWindow`, `PasswordCheckView`, `SettingsWindow`, `EmergencySheet` (printed black on white),
   `AutoType` (SendInput as Unicode letters; never into KUDUPASS, the desktop or the taskbar), `AutoLock` (idle time,

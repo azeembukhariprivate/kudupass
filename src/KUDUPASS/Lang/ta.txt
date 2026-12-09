@@ -311,3 +311,15 @@ Couldn't find any published version yet.	இன்னும் வெளிய�
 KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
 You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
 Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+In your word list	உங்கள் சொல் பட்டியலில்
+Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.	உங்கள் கடவுச்சொற்களை இந்த கணினியில் உள்ள ஒரு சொல் பட்டியலுடன் ஒப்பிடுங்கள், எடுத்துக்காட்டாக பொதுவான அல்லது கசிந்த கடவுச்சொற்களின் பட்டியல் (ஒவ்வொரு வரியிலும் ஒரு கடவுச்சொல் உள்ள உரைக் கோப்பு). தாக்குபவர்கள் அந்தச் சொற்களையே முதலில் முயல்வார்கள், பெரிய எழுத்துகள், சேர்க்கப்பட்ட எண்கள் அல்லது குறியீடுகள், o-க்குப் பதில் 0 போன்ற ஒத்த எழுத்துகளுடனும். எதுவும் அனுப்பப்படுவதில்லை, எதுவும் வைக்கப்படுவதில்லை.
+Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.	இந்தக் கோப்பு திறந்திருக்கும்போது {0} ({1} சொற்கள்) உடன் ஒப்பிடப்பட்டது. தாக்குபவர்கள் இவற்றை முதலில் முயல்வார்கள்: இவற்றை மாற்றுங்கள்.
+Check a word list	சொல் பட்டியலுடன் ஒப்பிடு
+Check another list	வேறு பட்டியலுடன் ஒப்பிடு
+Choose a word list	சொல் பட்டியலைத் தேர்ந்தெடுங்கள்
+Text files	உரைக் கோப்புகள்
+A word from your list, slightly changed	உங்கள் பட்டியலில் உள்ள ஒரு சொல், சிறிது மாற்றப்பட்டது
+Stop	நிறுத்து
+Reading the word list…	சொல் பட்டியல் படிக்கப்படுகிறது…
+Reading the word list… {0}%	சொல் பட்டியல் படிக்கப்படுகிறது… {0}%
+Couldn't read the word list: {0}	சொல் பட்டியலைப் படிக்க முடியவில்லை: {0}

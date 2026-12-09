@@ -1,11 +1,14 @@
 // The password check page: weak, reused and old passwords, and (when asked) passwords found in leaks, looked up without
-// sending them: only the first 5 characters of each password's SHA-1 go to the Have I Been Pwned service.
+// sending them: only the first 5 characters of each password's SHA-1 go to the Have I Been Pwned service; and passwords
+// in a word list the user picks on this PC (Core/WordList.cs), as they are or slightly changed.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Net;
 using System.Net.Http;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -23,6 +26,14 @@ namespace Kudupass.Views
         private static Dictionary<string, int> _leaks;
         /// <summary>The store the counts are for.</summary>
         private static VaultStore _leaksFor;
+        /// <summary>What the last word list check found, kept while unlocked (never saved), and the list's name.</summary>
+        private static WordListResult _wordList;
+        private static string _wordListName;
+        private static VaultStore _wordListFor;
+        /// <summary>Stops a word list check that is under way (also when the file is locked).</summary>
+        private static CancellationTokenSource _reading;
+        /// <summary>Goes up when the file is locked, so a check that finishes afterwards is thrown away.</summary>
+        private static int _locks;
         private readonly StackPanel _panel = new StackPanel { Margin = new Thickness(28, 22, 28, 28), MaxWidth = 860, HorizontalAlignment = HorizontalAlignment.Left };
 
         /// <summary>The rows shown (for the self-test).</summary>
@@ -33,6 +44,7 @@ namespace Kudupass.Views
             _main = main;
             _store = store;
             if (!ReferenceEquals(_leaksFor, store)) _leaks = null;
+            if (!ReferenceEquals(_wordListFor, store)) _wordList = null;
             VerticalScrollBarVisibility = ScrollBarVisibility.Auto;
             Focusable = false;
             Content = _panel;
@@ -43,18 +55,26 @@ namespace Kudupass.Views
         {
             _panel.Children.Clear();
             var leaks = _leaks;
-            Found = PasswordCheck.Run(_store.Data, DateTime.UtcNow, leaks == null ? (Func<string, int?>)null : pw => leaks.TryGetValue(pw, out var n) ? n : 0);
+            var words = _wordList;
+            Found = PasswordCheck.Run(_store.Data, DateTime.UtcNow, leaks == null ? (Func<string, int?>)null : pw => leaks.TryGetValue(pw, out var n) ? n : 0,
+                words == null ? (Func<string, WordMatch>)null : pw => words.Found.TryGetValue(pw, out var m) ? m : WordMatch.None);
             _panel.Children.Add(Ui.Heading("Password check", 22));
             var logins = _store.Data.Live.Count(e => e.Kind == EntryKind.Login && e.Password.Length > 0);
             _panel.Children.Add(Ui.Subtle(Found.Count == 0
                 ? Lang.T("All {0} passwords look fine.", logins)
                 : Lang.T("{0} of {1} passwords could be better. Change them on the website first, then here.", Found.Count, logins), 13).Margin(0, 6, 0, 14));
 
-            var stats = Ui.Row(
+            // A wrapping row, so the five fit in a narrow window too.
+            var stats = new WrapPanel { Margin = new Thickness(0, 0, 0, -8) };
+            foreach (var stat in new[]
+            {
                 Ui.Stat(Found.Count(c => (c.Issues & PasswordIssue.Weak) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Weak"), "BadText"),
-                Ui.Stat(Found.Count(c => (c.Issues & PasswordIssue.Reused) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Used more than once"), "WarnText").Margin(32, 0, 0, 0),
-                Ui.Stat(Found.Count(c => (c.Issues & PasswordIssue.Old) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Not changed for 3 years"), "Text").Margin(32, 0, 0, 0),
-                Ui.Stat(leaks == null ? "–" : Found.Count(c => (c.Issues & PasswordIssue.Leaked) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Found in leaks"), "BadText").Margin(32, 0, 0, 0));
+                Ui.Stat(Found.Count(c => (c.Issues & PasswordIssue.Reused) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Used more than once"), "WarnText"),
+                Ui.Stat(Found.Count(c => (c.Issues & PasswordIssue.Old) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Not changed for 3 years"), "Text"),
+                Ui.Stat(leaks == null ? "–" : Found.Count(c => (c.Issues & PasswordIssue.Leaked) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("Found in leaks"), "BadText"),
+                Ui.Stat(words == null ? "–" : Found.Count(c => (c.Issues & PasswordIssue.InWordList) != 0).ToString(CultureInfo.CurrentCulture), Lang.T("In your word list"), "BadText")
+            })
+                stats.Children.Add(stat.Margin(0, 0, 32, 8));
             _panel.Children.Add(Ui.Card(stats, 16));
 
             var leakRow = Ui.Columns(Ui.Star(), Ui.Auto);
@@ -64,7 +84,25 @@ namespace Kudupass.Views
             var look = Ui.Button(leaks == null ? "Look for leaks" : "Look again", "IconGlobe", "SecondaryButton");
             look.Click += async (s, e) => await LookForLeaks(look);
             leakRow.Children.Add(look.Margin(14, 0, 0, 0).At(0, 1));
-            _panel.Children.Add(leakRow.Margin(0, 14, 0, 18));
+            _panel.Children.Add(leakRow.Margin(0, 14, 0, 0));
+
+            var listRow = Ui.Columns(Ui.Star(), Ui.Auto);
+            var listNote = Ui.Subtle(string.Empty, 12.5);
+            listNote.Visibility = Visibility.Collapsed;
+            listRow.Children.Add(Ui.Subtle(words == null
+                ? Lang.T("Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.")
+                : Lang.T("Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.", _wordListName, words.Words.ToString("N0", CultureInfo.CurrentCulture)), 12.5).At(0, 0));
+            var pick = Ui.Button(words == null ? "Check a word list" : "Check another list", "IconSearch", "SecondaryButton");
+            pick.Click += async (s, e) =>
+            {
+                if (_reading != null) { _reading.Cancel(); return; }
+                var path = Dialogs.PickFile(_main, "Choose a word list", "Text files|*.txt;*.lst;*.dic|All files|*.*");
+                if (path != null) await CheckWordList(path, pick, listNote);
+            };
+            listRow.Children.Add(pick.Margin(14, 0, 0, 0).At(0, 1));
+            _panel.Children.Add(listRow.Margin(0, 12, 0, 0));
+            _panel.Children.Add(listNote.Margin(0, 6, 0, 0));
+            _panel.Children.Add(new Border { Height = 18 });
 
             foreach (var c in Found) _panel.Children.Add(Row(c));
         }
@@ -78,6 +116,8 @@ namespace Kudupass.Views
                 if ((c.Issues & issue) != 0) chips.Children.Add(Ui.Chip(text, tone).Margin(0, 0, 6, 0));
             }
             Chip(PasswordIssue.Leaked, Lang.T("Found in leaks {0} times", c.LeakCount.ToString("N0", CultureInfo.CurrentCulture)), Tone.Bad);
+            Chip(PasswordIssue.InWordList, c.ListMatch == WordMatch.Exact ? Lang.T("In your word list") : Lang.T("A word from your list, slightly changed"),
+                c.ListMatch == WordMatch.Exact ? Tone.Bad : Tone.Warn);
             Chip(PasswordIssue.Weak, Lang.T("Weak"), Tone.Bad);
             Chip(PasswordIssue.Reused, c.SameAs == 1 ? Lang.T("Also used for 1 other login") : Lang.T("Also used for {0} other logins", c.SameAs), Tone.Warn);
             Chip(PasswordIssue.Old, Lang.T("Not changed since {0}", PasswordCheck.PasswordSince(c.Entry).ToLocalTime().ToString("Y", CultureInfo.CurrentCulture)), Tone.Neutral);
@@ -141,11 +181,64 @@ namespace Kudupass.Views
             return counts;
         }
 
-        /// <summary>Forgets the counts (when locking).</summary>
+        /// <summary>
+        /// Reads the word list at <paramref name="path"/> (in the background, any size) and shows which passwords are in
+        /// it. While it reads, the button stops it and the note shows how far it is.
+        /// </summary>
+        public async Task CheckWordList(string path, Button pick = null, TextBlock note = null)
+        {
+            var passwords = _store.Data.Live.Where(e => e.Kind == EntryKind.Login && e.Password.Length > 0).Select(e => e.Password).Distinct(StringComparer.Ordinal).ToList();
+            _reading = new CancellationTokenSource();
+            var cancel = _reading.Token;
+            var locks = _locks;
+            if (pick != null) pick.Content = Ui.Label("IconClose", Lang.T("Stop"));
+            void Show(string text)
+            {
+                if (note == null) return;
+                note.Text = text;
+                note.Visibility = Visibility.Visible;
+            }
+            Show(Lang.T("Reading the word list…"));
+            try
+            {
+                var result = await Task.Run(() =>
+                {
+                    using (var file = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite, 1 << 16, FileOptions.SequentialScan))
+                        return WordList.Check(passwords, file, cancel, done => Dispatcher.BeginInvoke(new Action(() =>
+                            Show(Lang.T("Reading the word list… {0}%", ((int)(done * 100)).ToString(CultureInfo.CurrentCulture))))));
+                });
+                _reading = null;
+                if (locks != _locks) return; // locked while reading: nothing is kept
+                _wordList = result;
+                _wordListName = Path.GetFileName(path);
+                _wordListFor = _store;
+                Fill();
+            }
+            catch (OperationCanceledException)
+            {
+                _reading = null;
+                if (locks == _locks) Fill();
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+            {
+                _reading = null;
+                if (locks != _locks) return;
+                Dialogs.Error(_main, Lang.T("Couldn't read the word list: {0}", ex.Message));
+                Fill();
+            }
+        }
+
+        /// <summary>Forgets the counts and the word list check (when locking).</summary>
         public static void Forget()
         {
+            _locks++;
+            _reading?.Cancel();
+            _reading = null;
             _leaks = null;
             _leaksFor = null;
+            _wordList = null;
+            _wordListName = null;
+            _wordListFor = null;
         }
     }
 }

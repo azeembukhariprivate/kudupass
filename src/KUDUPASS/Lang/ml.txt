@@ -311,3 +311,15 @@ Couldn't find any published version yet.	പ്രസിദ്ധീകരിച
 KUDUPASS {0} is available. Open the download page?	KUDUPASS {0} ലഭ്യമാണ്. ഡൗൺലോഡ് പേജ് തുറക്കണോ?
 You have the latest version.	നിങ്ങളുടെ കൈയിൽ ഏറ്റവും പുതിയ പതിപ്പാണ്.
 Couldn't check for updates. Check your internet connection and try again.	അപ്ഡേറ്റുകൾ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.
+In your word list	നിങ്ങളുടെ വാക്കുപട്ടികയിൽ
+Check your passwords against a word list on this PC, such as a list of common or leaked passwords (a text file with one password per line). Attackers try those words first, also with capitals, numbers or symbols added and look-alike letters, like 0 for o. Nothing is sent and nothing is kept.	ഈ പിസിയിലെ ഒരു വാക്കുപട്ടികയുമായി നിങ്ങളുടെ പാസ്‌വേഡുകൾ ഒത്തുനോക്കുക, ഉദാഹരണത്തിന് സാധാരണമോ ചോർന്നതോ ആയ പാസ്‌വേഡുകളുടെ പട്ടിക (ഓരോ വരിയിലും ഒരു പാസ്‌വേഡുള്ള ടെക്സ്റ്റ് ഫയൽ). ആക്രമണകാരികൾ ആദ്യം ആ വാക്കുകൾ പരീക്ഷിക്കുന്നു, വലിയക്ഷരങ്ങളും ചേർത്ത അക്കങ്ങളോ ചിഹ്നങ്ങളോ, o-യ്ക്ക് പകരം 0 പോലെ സാമ്യമുള്ള അക്ഷരങ്ങളും ചേർത്തും. ഒന്നും അയക്കുന്നില്ല, ഒന്നും സൂക്ഷിക്കുന്നില്ല.
+Checked against {0} ({1} words) while this file is open. Attackers try these first: change them.	ഈ ഫയൽ തുറന്നിരിക്കുമ്പോൾ {0} ({1} വാക്കുകൾ) ഉപയോഗിച്ച് ഒത്തുനോക്കി. ആക്രമണകാരികൾ ഇവ ആദ്യം പരീക്ഷിക്കും: ഇവ മാറ്റുക.
+Check a word list	ഒരു വാക്കുപട്ടിക ഒത്തുനോക്കുക
+Check another list	മറ്റൊരു പട്ടിക ഒത്തുനോക്കുക
+Choose a word list	ഒരു വാക്കുപട്ടിക തിരഞ്ഞെടുക്കുക
+Text files	ടെക്സ്റ്റ് ഫയലുകൾ
+A word from your list, slightly changed	നിങ്ങളുടെ പട്ടികയിലെ ഒരു വാക്ക്, ചെറിയ മാറ്റത്തോടെ
+Stop	നിർത്തുക
+Reading the word list…	വാക്കുപട്ടിക വായിക്കുന്നു…
+Reading the word list… {0}%	വാക്കുപട്ടിക വായിക്കുന്നു… {0}%
+Couldn't read the word list: {0}	വാക്കുപട്ടിക വായിക്കാനായില്ല: {0}
